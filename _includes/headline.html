@@ -1,0 +1,9 @@
+<h1 class="page-heading">
+{% if include.adapter-needed == "yes" %}
+  You need an adapter to use plugs from {{ include.from-country }} in {{ include.to-country }}
+{% elsif include.adapter-needed == "sometimes" %}
+  You need an adapter to use plugs from {{ include.from-country }} in some {{ include.to-country-demonym }} power sockets
+{% else %}
+  You don’t need an adapter to use plugs from {{ include.from-country }} in {{ include.to-country }}
+{% endif %}
+</h1>

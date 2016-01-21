@@ -22,3 +22,10 @@ markdown: kramdown
 exclude: ["CNAME", "README.md"]
 include: ["_pages"]
 permalink: /:title/
+
+defaults:
+  -
+    scope:
+      path: "_pages" # an empty string here means all files in the project
+    values:
+      layout: "country-combo"
