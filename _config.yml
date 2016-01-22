@@ -19,7 +19,7 @@ github_username:  jekyll
 
 # Build settings
 markdown: kramdown
-exclude: ["CNAME", "README.md"]
+exclude: ["CNAME", "README.md", ".ruby-version", "Gemfile", "Gemfile.lock"]
 include: ["_pages"]
 permalink: /:title/
 
