@@ -34,3 +34,4 @@ The frontend is built on jekyll and will be hosted on Github Pages
 - [ ] scss reset, etc
 - [ ] Favicons
 - [ ] Remove rss functionality
+- [X] Google Analytics tracking?
