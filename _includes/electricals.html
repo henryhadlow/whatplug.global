@@ -2,15 +2,15 @@
   <div class="electricals-inner wrapper">
 
     <div class="plugs">
-      <p>{{ page.from-name | remove_first: "the " }} plugs
-        {% for from-voltage in page.from-voltages %}
-          <span class="voltage">{{ from-voltage }}V</span>
+      <p>{{ from.name }} plugs
+        {% for voltage in from.voltages %}
+          <span class="voltage">{{ voltage }}V</span>
         {% endfor %}
       </p>
       <ul>
-        {% for from-plug-type in page.from-plug-types %}
+        {% for plug in from.plugs %}
           <li class="plug">
-            {% include plugs/plug-{{ from-plug-type | downcase }}.svg %}
+            {% include plugs/plug-{{ plug | downcase }}.svg %}
           </li>
         {% endfor %}
       </ul>
@@ -18,15 +18,15 @@
 
     <div class="sockets">
       <p>
-        {{ page.to-name | remove_first: "the " }} sockets
-        {% for to-voltage in page.to-voltages %}
-          <span class="voltage">{{ to-voltage }}V</span>
+        {{ to.name }} sockets
+        {% for voltage in to.voltages %}
+          <span class="voltage">{{ voltage }}V</span>
         {% endfor %}
       </p>
       <ul>
-        {% for to-plug-type in page.to-plug-types %}
+        {% for plug in to.plugs %}
           <li class="socket">
-            {% include sockets/socket-{{ to-plug-type | downcase }}.svg %}
+            {% include sockets/socket-{{ plug | downcase }}.svg %}
           </li>
         {% endfor %}
       </ul>
