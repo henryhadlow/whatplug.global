@@ -1,0 +1,28 @@
+{% assign upsell-item = site.data.upsell-items[page.upsell-item] %}
+{% comment %}
+  {% assign upsell-item = upsell-item[1] %}
+{% endcomment %}
+
+{% if upsell-item %}
+  <section class="upsell wrapper">
+    <h2>{{ upsell-item.heading }}</h2>
+
+    <p>
+      We recommend {{ upsell-item.determiner }} <a href="{{ upsell-item.link }}">{{ upsell-item.name | replace:' ','&nbsp;' | replace_first:'&nbsp;',' ' }}</a>
+    </p>
+
+    <div class="upsell-image">
+      <a href="{{ upsell-item.link }}">
+        <img src="/img/{{ upsell-item.name | slugify }}.png" />
+      </a>
+    </div>
+
+    <p>
+      {{ upsell-item.description }}
+    </p>
+
+    <p class="upsell-link">
+      <a href="{{ upsell-item.link }}" class="button">Buy on Amazon</a>
+    </p>
+  </section>
+{% endif %}
