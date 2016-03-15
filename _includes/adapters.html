@@ -1,0 +1,36 @@
+<section class="adapters wrapper">
+
+  {% if page.plug-match-situation != 'exact-match' %}
+    {% if page.adapters.size == 1 %}
+      <h2>Get the right adapter now</h2>
+      {% for adapter in page.adapters %}
+        {% assign this-adapter = site.data.adapters[adapter] %}
+        <p><a href="{{ this-adapter.link }}">{{ this-adapter.name }} adapter &ndash; on Amazon</a></p>
+      {% endfor %}
+
+    {% elsif page.adapters.size > 1 %}
+      <h2>Get the right adapters now</h2>
+      <ul>
+        {% for adapter in page.adapters %}
+          {% assign this-adapter = site.data.adapters[adapter] %}
+          <li class="adapter"><a href="{{ this-adapter.link }}">{{ this-adapter.name }} adapter &ndash; on Amazon</a></li>
+        {% endfor %}
+      </ul>
+
+    {% else %}
+      <h2>Find for the right adapter now</h2>
+      <p>There will be some search links here</p>
+
+    {% endif %}
+
+    {% comment %}
+      {% if page.plug-match-situation == 'partial-match' %}
+        <p>
+          Some sockets in {{ page.to-name }} are the same as those in {{ page.from-name }}, but you might not always be able to find one
+        </p>
+      {% endif %}
+    {% endcomment %}
+
+  {% endif %}
+
+</section>
