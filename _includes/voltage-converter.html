@@ -1,0 +1,11 @@
+{% assign from-voltage-range = page.from-voltages[0] | divided_by: 100 %}
+{% assign to-voltage-range = page.to-voltages[0] | divided_by: 100 %}
+
+{% if from-voltage-range != to-voltage-range %}
+  <section class="voltage-converter wrapper">
+    <h2>You might also need a voltage converter</h2>
+    <p>The voltage in {{ page.to-name }} is {{ page.to-voltages[0] }}V. In {{ page.from-name }} it’s {{ page.from-voltages[0] }}V.</p>
+    <p>You don’t need a voltage converter if everything you plan to take is marked ‘Input: 100&ndash;240V’.</p>
+    <p>Laptop and phone chargers are usually OK. Hairdryers are often voltage-specific.</p>
+  </section>
+{% endif %}

@@ -36,6 +36,7 @@ The frontend is built on jekyll and will be hosted on Github Pages
   - [X] Remove space above svgs
   - [ ] Make layout work for two sockets at 320px
   - [ ] Make dragscroll functionality dependent on having enough items
+  - [ ] Make voltage work for >1 voltage
 
 ### Housekeeping
 - [X] Conform to html5 boilerplate
