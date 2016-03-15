@@ -27,7 +27,7 @@ The frontend is built on jekyll and will be hosted on Github Pages
   - [X] Typography on mobile
   - [X] Make layout work for upsell
   - [X] Remove space above svgs
-  - [ ] Make layout work for two sockets at 320px
+  - [X] Make layout work for electricals at 320px
   - [X] Big rebase
   - [X] Add upsell items to _data
   - [ ] Make dragscroll functionality dependent on having enough items
@@ -35,7 +35,7 @@ The frontend is built on jekyll and will be hosted on Github Pages
 
 ### Housekeeping
 - [X] Conform to html5 boilerplate
-- [ ] scss reset, etc
+- [X] scss reset, etc
 - [ ] Favicons
 - [X] Remove rss functionality
 - [X] Google Analytics tracking?

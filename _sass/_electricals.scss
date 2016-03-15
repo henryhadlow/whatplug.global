@@ -27,7 +27,10 @@
   display: flex;
 
   div {
-    padding-right: $unit * 6;
+    padding-right: $unit * 4;
+    @include media(tablet) {
+      padding-right: $unit * 6;
+    }
   }
   div:last-child {
     padding-right: 0;
@@ -47,18 +50,22 @@
   }
 }
 
-// .emoji {
-//   font-size: 80px;
-//   padding-top: $unit * 20;
-// }
-
 .plug, .socket {
-  padding-right: $unit * 6;
+  padding-right: $unit * 4;
+  @include media(tablet) {
+    padding-right: $unit * 6;
+  }
 
   svg {
     display: block;
   }
 }
 
-.plug { width: 100px; }
-.socket { width: 150px; }
+// .plug, .plug svg {
+//   width: 80px;
+//   height: 160px;
+// }
+// .socket, .socket svg {
+//   width: 120px;
+//   height: 160px;
+// }
