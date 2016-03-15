@@ -30,7 +30,7 @@ The frontend is built on jekyll and will be hosted on Github Pages
 - [ ] Several
 
 ### Housekeeping
-- [ ] Conform to html5 boilerplate
+- [X] Conform to html5 boilerplate
 - [ ] scss reset, etc
 - [ ] Favicons
 - [ ] Remove rss functionality
