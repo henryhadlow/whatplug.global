@@ -18,16 +18,7 @@ The frontend is built on jekyll and will be hosted on Github Pages
 ## To do
 
 ### Page layouts
-- [ ] 'You need an adapter'
-- [ ] 'You don't need an adapter'
-- [ ] Sometimes
-- [ ] Several
-
-### Logic
-- [ ] 'You need an adapter'
-- [ ] 'You don't need an adapter'
-- [ ] Sometimes
-- [ ] Several
+- [X] ‘You don't need an adapter’
   - [X] Export upsell image for web
   - [X] Tidy up typography
   - [X] Make plug and socket images work on mobile
@@ -37,6 +28,7 @@ The frontend is built on jekyll and will be hosted on Github Pages
   - [X] Make layout work for upsell
   - [X] Remove space above svgs
   - [ ] Make layout work for two sockets at 320px
+  - [X] Big rebase
   - [X] Add upsell items to _data
   - [ ] Make dragscroll functionality dependent on having enough items
   - [ ] Make voltage work for >1 voltage
