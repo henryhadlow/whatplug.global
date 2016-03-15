@@ -2,6 +2,9 @@
 layout: default
 ---
 
+{% assign from = site.data.countries[page.from] %}
+{% assign to = site.data.countries[page.to] %}
+
 <main>
   {% include headline.html %}
   {% include electricals.html %}
