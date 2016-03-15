@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Generator: Adobe Illustrator 16.0.4, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="100px" height="200px" viewBox="0 0 100 200" enable-background="new 0 0 100 200" xml:space="preserve">
+<path fill="#FFFFFF" d="M36,42h-4v-2.761c-13,1.389-23,9.37-29,20.456V71H0.228C0.084,72,0,73.665,0,75s0.084,3,0.228,4H3v11.307
+	c6,11.084,16,19.065,29,20.454V108h4V42z"/>
+<path fill="#EBEBEB" d="M69,71V59.695C63,48.611,53,40.63,40,39.239V42h-4v66h4v2.761c13-1.392,23-9.372,29-20.456V79h2.772
+	C71.915,78,72,76.335,72,75s-0.085-3-0.228-4H69z"/>
+<rect x="32" y="133" fill="#FFFFFF" width="4.001" height="137"/>
+<rect x="36" y="133" fill="#EBEBEB" width="4" height="137"/>
+<rect x="28" y="103" fill="#FFFFFF" width="8" height="30"/>
+<rect x="36" y="103" fill="#EBEBEB" width="8" height="30"/>
+<rect x="28" y="118" fill="#919191" width="6" height="2"/>
+<rect x="38" y="118" fill="#919191" width="6" height="2"/>
+<rect x="28" y="123" fill="#919191" width="6" height="2"/>
+<rect x="38" y="123" fill="#919191" width="6" height="2"/>
+<rect x="28" y="128" fill="#919191" width="6" height="2"/>
+<rect x="38" y="128" fill="#919191" width="6" height="2"/>
+<path fill="#736421" d="M55.004,80c2.76,0,5-2.238,5-5c0-2.761-2.24-5-5-5c-2.762,0-5,2.239-5,5C50.004,77.762,52.242,80,55.004,80"
+	/>
+<path fill="#AF933D" d="M17.004,80c2.76,0,5-2.238,5-5c0-2.761-2.24-5-5-5c-2.762,0-5,2.239-5,5C12.004,77.762,14.242,80,17.004,80"
+	/>
+<path fill="#AF933D" d="M41,105.5H31v3h10V105.5z M43,47h-2v-5.5H31V47h-2v14h2v8.5h10V61h2V47z"/>
+<path fill="#736421" d="M36,108.5h5v-3h-5V108.5z M36,41.5v28h5V61h2V47h-2v-5.5H36z"/>
+<path fill="#596E7C" d="M36,49c-3,0-4.999,2.238-4.999,5S33,59,36,59V49z"/>
+<path fill="#44576D" d="M41,54c0-2.762-2-5-5-5v10C39,59,41,56.762,41,54z"/>
+</svg>

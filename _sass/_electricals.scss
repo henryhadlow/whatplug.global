@@ -1,0 +1,64 @@
+.electricals {
+  width: 100%;
+  overflow-x: scroll;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+.dragscroll {
+  cursor : -webkit-grab;
+  cursor : -moz-grab;
+  cursor : -o-grab;
+  cursor : grab;
+}
+.dragscroll:active {
+  cursor : -webkit-grabbing;
+  cursor : -moz-grabbing;
+  cursor : -o-grabbing;
+  cursor : grabbing;
+}
+
+.electricals-inner {
+  display: -webkit-flex;
+  display: flex;
+
+  div {
+    padding-right: $unit * 6;
+  }
+  div:last-child {
+    padding-right: 0;
+  }
+}
+
+.plugs, .sockets {
+  p {
+    white-space: nowrap;
+  }
+  ul {
+    display: -webkit-flex;
+    display: flex;
+    margin: 0;
+    padding: 0;
+    margin-top: $unit * 4;
+  }
+}
+
+// .emoji {
+//   font-size: 80px;
+//   padding-top: $unit * 20;
+// }
+
+.plug, .socket {
+  padding-right: $unit * 6;
+
+  svg {
+    display: block;
+  }
+}
+
+.plug { width: 100px; }
+.socket { width: 150px; }

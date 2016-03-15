@@ -1,0 +1,46 @@
+<section class="electricals dragscroll">
+  <div class="electricals-inner wrapper">
+
+    <div class="plugs">
+      <p>{{ page.from-name | remove_first: "the " }} plugs
+        {% for from-voltage in page.from-voltages %}
+          <span class="voltage">{{ from-voltage }}V</span>
+        {% endfor %}
+      </p>
+      <ul>
+        {% for from-plug-type in page.from-plug-types %}
+          <li class="plug">
+            {% include plugs/plug-{{ from-plug-type | downcase }}.svg %}
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+
+    <div class="sockets">
+      <p>
+        {{ page.to-name | remove_first: "the " }} sockets
+        {% for to-voltage in page.to-voltages %}
+          <span class="voltage">{{ to-voltage }}V</span>
+        {% endfor %}
+      </p>
+      <ul>
+        {% for to-plug-type in page.to-plug-types %}
+          <li class="socket">
+            {% include sockets/socket-{{ to-plug-type | downcase }}.svg %}
+          </li>
+        {% endfor %}
+      </ul>
+    </div>
+
+    {% comment %}
+    <div class="emoji">
+      {% if plug-match-situation == 'exact-match' %}
+        👍
+      {% else %}
+        👎
+      {% endif %}
+    </div>
+    {% endcomment %}
+
+  </div>
+</section>

@@ -29,9 +29,12 @@ The frontend is built on jekyll and will be hosted on Github Pages
 - [ ] Sometimes
 - [ ] Several
   - [X] Tidy up typography
+  - [X] Make plug and socket images work on mobile
+  - [X] Redraw plugs and sockets with outline shapes (expand)
   - [X] Choose a font
   - [X] Typography on mobile
   - [X] Remove space above svgs
+  - [ ] Make layout work for two sockets at 320px
   - [ ] Make dragscroll functionality dependent on having enough items
 
 ### Housekeeping
