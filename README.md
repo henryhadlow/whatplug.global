@@ -9,7 +9,7 @@ The frontend is built on jekyll and will be hosted on Github Pages
 
 ## Running the app
 
-`jekyll serve`, then browse to [localhost:4000](http://localhost:4000)
+`jekyll serve --host=0.0.0.0`, then browse to [localhost:4000](http://localhost:4000)
 
 ## What's going on?
 
