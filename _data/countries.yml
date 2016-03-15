@@ -1,0 +1,46 @@
+BE:
+  name: Belgium
+  plugs:
+  - C
+  - E
+  voltages:
+  - 230
+
+FR:
+  name: France
+  plugs:
+  - C
+  - E
+  voltages:
+  - 230
+
+GB:
+  name: UK
+  determiner: the
+  plugs:
+  - G
+  voltages:
+  - 240
+
+LK:
+  name: Sri Lanka
+  plugs:
+  - D
+  - G
+  - M
+  voltages:
+  - 240
+
+TV:
+  name: Tuvalu
+  plugs:
+  - I
+  voltages:
+  - 110
+
+UG:
+  name: Uganda
+  plugs:
+  - G
+  voltages:
+  - 240
