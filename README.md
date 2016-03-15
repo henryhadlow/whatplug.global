@@ -28,6 +28,11 @@ The frontend is built on jekyll and will be hosted on Github Pages
 - [ ] 'You don't need an adapter'
 - [ ] Sometimes
 - [ ] Several
+  - [X] Tidy up typography
+  - [X] Choose a font
+  - [X] Typography on mobile
+  - [X] Remove space above svgs
+  - [ ] Make dragscroll functionality dependent on having enough items
 
 ### Housekeeping
 - [X] Conform to html5 boilerplate

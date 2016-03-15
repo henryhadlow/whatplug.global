@@ -1,0 +1,27 @@
+.upsell p {
+  @include media(tablet) {
+    max-width: -webkit-calc(#{$site-width} - 220px);
+    max-width:         calc(#{$site-width} - 220px);
+    float: left;
+  }
+}
+
+.upsell-image {
+  display: block;
+  @extend %vertical-rhythm;
+  @include media(tablet) {
+    float: right;
+    padding-bottom: $unit * 6;
+  }
+
+  img {
+    max-width: 200px;
+    max-height: 200px;
+    display: block;
+    margin: 0 auto;
+  }
+}
+
+.upsell-link {
+  clear: both;
+}

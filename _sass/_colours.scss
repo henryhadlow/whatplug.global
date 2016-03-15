@@ -1,0 +1,58 @@
+$white:             #ffffff;
+$almost-white:      #f8f8f8;
+$almost-black:      #252525;
+$black:             #000000;
+
+$light-grey:        #e8e8e8;
+$mid-grey:          #bfbfbf;
+$dark-grey:         #646464;
+
+$blue:              #005ea5;
+$dark-blue:         darken($blue, 15%);
+$green:             darken(#36dfad, 10%);
+$dark-green:        darken($green, 20%);
+$red:               #ff5519;
+$dark-red:          darken($red, 15%);
+
+$text-colour:       $almost-white;
+$button-colour:     #1ccacd;
+$button-colour:     $blue;
+$button-colour:     $red;
+
+body, body.partial-match, body.no-match {
+  background-color: $dark-blue;
+  main {
+    background-color: $blue;
+  }
+  // main:after {
+  //   background-image: linear-gradient(to right,
+  //                     rgba($blue, 0),
+  //                     rgba($blue, 1) 90%);
+  // }
+}
+body.exact-match {
+  background-color: $dark-green;
+  main {
+    background-color: $green;
+  }
+  // main:after {
+  //   background-image: linear-gradient(to right,
+  //                     rgba($green, 0),
+  //                     rgba($green, 1) 90%);
+  // }
+}
+
+// main {
+//   position : relative;
+// }
+
+// main:after {
+//   content  : "";
+//   position : absolute;
+//   z-index  : 1;
+//   top      : 0;
+//   right    : 0;
+//   pointer-events: none;
+//   width    : 4em;
+//   height   : 100%;
+// }
