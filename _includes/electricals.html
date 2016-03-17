@@ -1,7 +1,14 @@
 <section class="electricals dragscroll">
   <div class="electricals-inner wrapper">
 
-    <div class="plugs">
+    <div class="plugs {% case from.plugs.size %}
+        {% when 1 %}one
+        {% when 2 %}two
+        {% when 3 %}three
+        {% when 4 %}four
+        {% when 5 %}five
+        {% when 6 %}six
+        {% when 7 %}seven {% endcase %}">
       <p>{{ from.name }} plugs
         {% for voltage in from.voltages %}
           <span class="voltage">{{ voltage }}V</span>
@@ -16,7 +23,14 @@
       </ul>
     </div>
 
-    <div class="sockets">
+    <div class="sockets {% case to.plugs.size %}
+        {% when 1 %}one
+        {% when 2 %}two
+        {% when 3 %}three
+        {% when 4 %}four
+        {% when 5 %}five
+        {% when 6 %}six
+        {% when 7 %}seven {% endcase %}">
       <p>
         {{ to.name }} sockets
         {% for voltage in to.voltages %}

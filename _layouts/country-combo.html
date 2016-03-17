@@ -5,12 +5,13 @@ layout: default
 {% assign from = site.data.countries[page.from] %}
 {% assign to = site.data.countries[page.to] %}
 
-<main>
+<div class="lede">
   {% include headline.html %}
   {% include electricals.html %}
-</main>
+</div>
 
-{% include adapters.html %}
-{% include upsell.html  %}
-{% include voltage-converter.html %}
-{% include footer.html %}
+<div class="secondary">
+  {% include adapters.html %}
+  {% include upsell.html  %}
+  {% include voltage-converter.html %}
+</div>

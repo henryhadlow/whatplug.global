@@ -1,5 +1,11 @@
 CEF-to-G:
   name: CEF to G
+  from:
+  - C
+  - E
+  - F
+  to:
+  - G
   link: http://geni.us/4Bq
 
 universal-to-AI:
