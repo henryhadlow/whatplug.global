@@ -1,6 +1,6 @@
-<section class="adapters wrapper">
+{% if page.plug-match-situation != 'exact-match' %}
+  <section class="adapters wrapper">
 
-  {% if page.plug-match-situation != 'exact-match' %}
     {% if page.adapters.size == 1 %}
       <h2>Get the right adapter now</h2>
       {% for adapter in page.adapters %}
@@ -31,6 +31,5 @@
       {% endif %}
     {% endcomment %}
 
-  {% endif %}
-
-</section>
+  </section>
+{% endif %}

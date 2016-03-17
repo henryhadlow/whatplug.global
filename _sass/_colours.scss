@@ -21,10 +21,10 @@ $button-colour:     $red;
 
 body, body.partial-match, body.no-match {
   background-color: $dark-blue;
-  main {
+  .lede {
     background-color: $blue;
   }
-  // main:after {
+  // .lede:after {
   //   background-image: linear-gradient(to right,
   //                     rgba($blue, 0),
   //                     rgba($blue, 1) 90%);
@@ -32,21 +32,21 @@ body, body.partial-match, body.no-match {
 }
 body.exact-match {
   background-color: $dark-green;
-  main {
+  .lede {
     background-color: $green;
   }
-  // main:after {
+  // .lede:after {
   //   background-image: linear-gradient(to right,
   //                     rgba($green, 0),
   //                     rgba($green, 1) 90%);
   // }
 }
 
-// main {
+// .lede {
 //   position : relative;
 // }
 
-// main:after {
+// .lede:after {
 //   content  : "";
 //   position : absolute;
 //   z-index  : 1;

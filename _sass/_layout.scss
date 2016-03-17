@@ -2,12 +2,13 @@ section.electricals {
   padding-top: $unit * 4;
 }
 
-main {
-  margin-bottom: $unit * -6;
-}
-
-section.adapters, section.upsell, section.voltage-converter {
-  padding-top: $unit * 8;
+.secondary {
+  section {
+    padding-top: $unit * 8;
+  }
+  section:first-child {
+    padding-top: $unit * 2;
+  }
 }
 
 footer {
