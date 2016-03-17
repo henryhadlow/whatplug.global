@@ -25,6 +25,8 @@
 .electricals-inner {
   display: -webkit-flex;
   display: flex;
+  -webkit-flex-shrink: 0;
+  flex-shrink: 0;
 
   div {
     padding-right: $unit * 4;
@@ -61,11 +63,58 @@
   }
 }
 
-// .plug, .plug svg {
-//   width: 80px;
-//   height: 160px;
-// }
-// .socket, .socket svg {
-//   width: 120px;
-//   height: 160px;
-// }
+.plug, .plug svg {
+  min-width: 100px;
+  min-height: 200px;
+}
+.socket, .socket svg {
+  min-width: 150px;
+  min-height: 200px;
+}
+
+// Safari bugfix
+
+.plugs {
+  &.one {
+    min-width: 120px;
+    @include media(tablet) {
+      min-width: 130px;
+    }
+  }
+  &.two {
+    min-width: 240px;
+    @include media(tablet) {
+      min-width: 260px;
+    }
+  }
+  &.three {
+    min-width: 360px;
+    @include media(tablet) {
+      min-width: 390px;
+    }
+  }
+  &.four {
+    min-width: 480px;
+    @include media(tablet) {
+      min-width: 520px;
+    }
+  }
+  &.five {
+    min-width: 600px;
+    @include media(tablet) {
+      min-width: 650px;
+    }
+  }
+  &.six {
+    min-width: 720px;
+    @include media(tablet) {
+      min-width: 780px;
+    }
+  }
+  &.seven {
+    min-width: 840px;
+    @include media(tablet) {
+      min-width: 910px;
+    }
+  }
+}
