@@ -30,3 +30,11 @@ defaults:
       path: "_pages" # an empty string here means all files in the project
     values:
       layout: "country-combo"
+
+# data-page-gen config
+page_gen-dirs: true # uncomment, if you prefer to generate named folders
+page_gen:
+  - data: 'countries'
+    template: 'country'
+    name: 'name'
+    dir: 'to'
