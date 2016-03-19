@@ -2,26 +2,20 @@
 layout: default
 ---
 
-<div class="home">
+<div class="home wrapper">
 
-  <h1 class="page-heading">Where are you travelling?</h1>
+  <h1><span class="emojis">⚡🌍</span>What adapter do I need?</h1>
 
-  <p>From, to etc &ndash; placeholder</p>
+  <p>Placeholder: What adapter do I need to use plugs from {{ from.name }} in {{ to.name }}</p>
 
-{% comment %}
-  <ul class="post-list">
-    {% for post in site.posts %}
+  <p>Where are you travelling <strong>from</strong>?</p>
+  <ul>
+    {% for country-hash in site.data.countries %}
+      {% assign country = country-hash[1] %}
       <li>
-        <span class="post-meta">{{ post.date | date: "%b %-d, %Y" }}</span>
-
-        <h2>
-          <a class="post-link" href="{{ post.url | prepend: site.baseurl }}">{{ post.title }}</a>
-        </h2>
+        <a href="/from/{{ country.name }}/">{{ country.name }}</a>
       </li>
     {% endfor %}
   </ul>
-
-  <p class="rss-subscribe">subscribe <a href="{{ "/feed.xml" | prepend: site.baseurl }}">via RSS</a></p>
-{% endcomment %}
 
 </div>
