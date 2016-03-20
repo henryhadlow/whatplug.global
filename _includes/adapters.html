@@ -12,7 +12,7 @@
       <h2>Get the right adapters now</h2>
       <ul>
         {% for adapter-hash in page.adapters %}
-          {% assign adapter = site.data.adapters[adapter] %}
+          {% assign adapter = site.data.adapters[adapter-hash] %}
           <li class="adapter"><a href="{{ adapter.link }}">{{ adapter.name }} adapter &ndash; on Amazon</a></li>
         {% endfor %}
       </ul>
