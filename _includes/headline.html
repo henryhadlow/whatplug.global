@@ -2,19 +2,14 @@
 
   {% if page.plug-match-situation == 'exact-match' %}
     <h1>
-      You don’t need an adapter
+      You’re all set &ndash; plugs in {{ to.determiner }} {{ to.name }} are the same as in {{ from.determiner }} {{ from.name }}
+    </h1>
 
   {% else %}
     <h1>
-      You need
-      {% if page.adapters.size > 1 %}
-        {{ page.adapters.size }} adapters
-      {% else %}
-        an adapter
-      {% endif %}
-  {% endif %}
-
-      to use plugs from {{ from.determiner }} {{ from.name }} in {{ to.determiner }} {{ to.name }}
+      Plugs in {{ to.determiner }} {{ to.name }} are different from those in {{ from.determiner }} {{ from.name }}
     </h1>
+
+  {% endif %}
 
 </section>
