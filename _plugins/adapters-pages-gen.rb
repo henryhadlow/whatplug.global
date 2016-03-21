@@ -12,7 +12,7 @@ module Jekyll
     # - `dir` is the default output directory
     # - `data` is the data defined in `_data.yml` of the record for which we are generating a page
     # - `template` is the name of the template for generating the page
-    def initialize(site, base, dir, name, data, template, title)
+    def initialize(site, base, dir, name, data, template, title, upsell)
       @site = site
       @base = base
 
@@ -27,8 +27,8 @@ module Jekyll
 
       # add all the information defined in _data for the current record to the
       # current page (so that we can access it with liquid tags)
-
       self.data.merge!(data)
+      self.data.merge!(upsell)
     end
   end
 
@@ -40,6 +40,7 @@ module Jekyll
 
       # Get records defined in _countries.yml
       countries = site.data['countries']
+      upsells = site.data['upsells']
 
       # Loop through the countries the first time
       countries.each do |country_1|
@@ -61,10 +62,12 @@ module Jekyll
         to_data = { "to" => country_1_data }
 
         # Generate a from/ page
-        site.pages << DataPage.new(site, site.source, 'from', from_name, from_data, 'from-country', from_title)
+        upsell = { "upsell" => upsells[upsells.keys.sample] }
+        site.pages << DataPage.new(site, site.source, 'from', from_name, from_data, 'from-country', from_title, upsell)
 
         # Generate a to/ page
-        site.pages << DataPage.new(site, site.source, 'to', to_name, to_data, 'to-country', to_title)
+        upsell = { "upsell" => upsells[upsells.keys.sample] }
+        site.pages << DataPage.new(site, site.source, 'to', to_name, to_data, 'to-country', to_title, upsell)
 
         # Generate all the country combos
         # Loop through the countries again
@@ -85,7 +88,8 @@ module Jekyll
 
             # Generate a from/country_1/to/country_2 combo
             dir = 'from/' + from_name + '/to'
-            site.pages << DataPage.new(site, site.source, dir, combo_name, combo_data, 'country-combo', combo_title)
+            upsell = { "upsell" => upsells[upsells.keys.sample] }
+            site.pages << DataPage.new(site, site.source, dir, combo_name, combo_data, 'country-combo', combo_title, upsell)
           end
         end
       end
