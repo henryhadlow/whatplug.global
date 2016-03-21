@@ -18,8 +18,3 @@ markdown: kramdown
 exclude: ["CNAME", "README.md", ".ruby-version", "Gemfile", "Gemfile.lock"]
 include: ["_pages"]
 permalink: /:title/
-
-gems:
-- jemoji
-- jekyll-redirect-from
-- jekyll-sitemap
