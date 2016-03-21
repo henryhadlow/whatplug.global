@@ -1,7 +1,7 @@
 <section class="electricals dragscroll">
   <div class="electricals-inner wrapper">
 
-    <div class="plugs {% case from.plugs.size %}
+    <div class="plugs {% case page.from.plugs.size %}
         {% when 1 %}one
         {% when 2 %}two
         {% when 3 %}three
@@ -9,13 +9,13 @@
         {% when 5 %}five
         {% when 6 %}six
         {% when 7 %}seven {% endcase %}">
-      <p>{{ from.name }} plugs
-        {% for voltage in from.voltages %}
+      <p>{{ page.from.name }} plugs
+        {% for voltage in page.from.voltages %}
           <span class="voltage">{{ voltage }}V</span>
         {% endfor %}
       </p>
       <ul>
-        {% for plug in from.plugs %}
+        {% for plug in page.from.plugs %}
           <li class="plug">
             {% include plugs/plug-{{ plug | downcase }}.svg %}
           </li>
@@ -23,7 +23,7 @@
       </ul>
     </div>
 
-    <div class="sockets {% case to.plugs.size %}
+    <div class="sockets {% case page.to.plugs.size %}
         {% when 1 %}one
         {% when 2 %}two
         {% when 3 %}three
@@ -32,13 +32,13 @@
         {% when 6 %}six
         {% when 7 %}seven {% endcase %}">
       <p>
-        {{ to.name }} sockets
-        {% for voltage in to.voltages %}
+        {{ page.to.name }} sockets
+        {% for voltage in page.to.voltages %}
           <span class="voltage">{{ voltage }}V</span>
         {% endfor %}
       </p>
       <ul>
-        {% for plug in to.plugs %}
+        {% for plug in page.to.plugs %}
           <li class="socket">
             {% include sockets/socket-{{ plug | downcase }}.svg %}
           </li>

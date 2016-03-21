@@ -8,10 +8,10 @@
 # Site settings
 title: What adapter do I need?
 email: feedback@whatadapterdoineed.com
-description: > # this means to ignore newlines until "baseurl:"
+description: >
   Find out what adapter you need to plug things in when you go abroad. Works everywhere.
-baseurl: "" # the subpath of your site, e.g. /blog
-url: "http://whatadapterdoineed.com" # the base hostname & protocol for your site
+baseurl: ""
+url: "http://whatadapterdoineed.com"
 
 # Build settings
 markdown: kramdown
@@ -23,10 +23,3 @@ gems:
 - jemoji
 - jekyll-redirect-from
 - jekyll-sitemap
-
-defaults:
-  -
-    scope:
-      path: "_pages" # an empty string here means all files in the project
-    values:
-      layout: "country-combo"

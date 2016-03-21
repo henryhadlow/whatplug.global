@@ -31,6 +31,13 @@ LK:
   voltages:
   - 240
 
+RE:
+  name: Réunion
+  plugs:
+  - E
+  voltages:
+  - 220
+
 TV:
   name: Tuvalu
   plugs:

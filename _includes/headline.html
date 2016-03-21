@@ -2,12 +2,12 @@
 
   {% if page.plug-match-situation == 'exact-match' %}
     <h1>
-      You’re all set &ndash; plugs in {{ to.determiner }} {{ to.name }} are the same as in {{ from.determiner }} {{ from.name }}
+      You’re all set &ndash; plugs in {{ page.to.determiner }} {{ page.to.name }} are the same as in {{ page.from.determiner }} {{ page.from.name }}
     </h1>
 
   {% else %}
     <h1>
-      Plugs in {{ to.determiner }} {{ to.name }} are different from those in {{ from.determiner }} {{ from.name }}
+      Plugs in {{ page.to.determiner }} {{ page.to.name }} are different to plugs in {{ page.from.determiner }} {{ page.from.name }}
     </h1>
 
   {% endif %}
