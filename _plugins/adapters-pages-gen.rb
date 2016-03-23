@@ -113,6 +113,62 @@ module Jekyll
 
             combo_data = from_data.merge(to_data)
 
+            # Generate a hash of the plug matches and mismatches for this country combo
+            mismatches = Hash.new
+            matches = Hash.new
+            combo_data["from"]["plugs"].each do |from|
+              combo_data["to"]["plugs"].each do |to|
+                if from == to
+                  unless matches[from]
+                    matches[from] = Array.new
+                  end
+                  matches[from] << to
+                else
+                  unless mismatches[from]
+                    mismatches[from] = Array.new
+                  end
+                  mismatches[from] << to
+                end
+              end
+            end
+
+            if mismatches.size == 0
+              combo_data["plug-match-situation"] = "exact-match"
+            elsif matches.size == 0
+              combo_data["plug-match-situation"] = "no-match"
+            else
+              combo_data["plug-match-situation"] = "partial-match"
+            end
+
+            # # Generate a hash of the adapters for this country combo
+            # adapters_here = Hash.new
+
+            # combo_data["from"]["plugs"].each do |from|
+            #   unless adapters_here[from]
+            #     adapters_here[from] = Hash.new
+            #   end
+
+            #   combo_data["to"]["plugs"].each do |to|
+            #     unless from == to
+            #       unless adapters_here[from][to]
+            #         adapters_here[from][to] = Array.new
+            #       end
+
+            #       adapters_here[from][to] << adapter_combos[from][to]
+
+            #       # if adapters_here[from][to]
+            #       #   adapters_here[from][to] = adapter_combos[from][to]
+            #       #   # TODO: If adapter_combos[from][to].size > 1, logic to pick best adapter for this country combination
+            #       # else
+            #       #   unless missing_adapter_combos[from]
+            #       #     missing_adapter_combos[from] = Array.new
+            #       #   end
+            #       #   missing_adapter_combos[from] << to
+            #       # end
+            #     end
+            #   end
+            # end
+
             # Generate a from/country_1/to/country_2 combo
             dir = 'from/' + from_name + '/to'
             upsell = { "upsell" => upsells[upsells.keys.sample] }
