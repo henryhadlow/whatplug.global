@@ -41,6 +41,33 @@ module Jekyll
       # Get records defined in _countries.yml
       countries = site.data['countries']
       upsells = site.data['upsells']
+      adapters = site.data['adapters']
+
+      adapter_combos = Hash.new
+      missing_adapter_combos = Hash.new
+
+      # Generate a hash of available adapter combinations
+      adapters.each do |adapter|
+        adapter_ASIN = adapter[0]
+        adapter = adapter[1]
+
+        adapter["from"].each do |from|
+          unless adapter_combos[from]
+            adapter_combos[from] = Hash.new
+          end
+
+          adapter["to"].each do |to|
+            unless from == to
+              unless adapter_combos[from][to]
+                adapter_combos[from][to] = Array.new
+              end
+
+              adapter_combos[from][to] << adapter_ASIN
+            end
+          end
+        end
+
+      end
 
       # Loop through the countries the first time
       countries.each do |country_1|
