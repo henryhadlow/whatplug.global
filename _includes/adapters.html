@@ -1,35 +1,35 @@
-{% if page.plug-match-situation != 'exact-match' %}
+{% unless page.plug-match-situation == 'exact-match' %}
   <section class="adapters wrapper">
 
     {% if page.adapters.size == 1 %}
       <h2>Get the right adapter now</h2>
+      <p>You need this adapter to use {{ page.from.name }} plugs in {{ page.to.name }}:</p>
       {% for adapter-hash in page.adapters %}
-        {% assign adapter = site.data.adapters[adapter-hash] %}
-        <p><a href="{{ adapter.link }}">{{ adapter.name }} adapter &ndash; on Amazon</a></p>
+        {% assign adapter-asin = adapter-hash[0] %}
+        {% assign adapter = site.data.adapters[adapter-asin] %}
+        {% assign adapter-match = adapter-hash[1] %}
+        <p>
+          <a href="{{ adapter.link }}">{{ adapter-match.from }} to {{ adapter-match.to }} adapter &ndash; buy on Amazon</a>
+        </p>
       {% endfor %}
 
     {% elsif page.adapters.size > 1 %}
       <h2>Get the right adapters now</h2>
+      <p>These are the adapters you need:</p>
       <ul>
         {% for adapter-hash in page.adapters %}
-          {% assign adapter = site.data.adapters[adapter-hash] %}
-          <li class="adapter"><a href="{{ adapter.link }}">{{ adapter.name }} adapter &ndash; on Amazon</a></li>
+          {% assign adapter-asin = adapter-hash[0] %}
+          {% assign adapter = site.data.adapters[adapter-asin] %}
+          {% assign adapter-match = adapter-hash[1] %}
+          <li class="adapter">
+            <a href="{{ adapter.link }}">
+              {{ adapter-match.from }} to {{ adapter-match.to }} adapter &ndash; buy on Amazon
+            </a>
+          </li>
         {% endfor %}
       </ul>
 
-    {% else %}
-      <h2>Find for the right adapter now</h2>
-      <p>There will be some search links here</p>
-
     {% endif %}
 
-    {% comment %}
-      {% if page.plug-match-situation == 'partial-match' %}
-        <p>
-          Some sockets in {{ page.to.name }} are the same as those in {{ page.from.name }}, but you might not always be able to find one
-        </p>
-      {% endif %}
-    {% endcomment %}
-
   </section>
-{% endif %}
+{% endunless %}

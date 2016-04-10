@@ -32,10 +32,11 @@ strong, em {
 
 h1, h2, h3, h4, h5, h6 {
   padding-top: $unit * 6;
-  font-weight: 300;
+  font-weight: 500;
 }
 
 h1 {
+  font-weight: 300;
   font-size: 32px;
   line-height: (45/32);
   padding-bottom: $unit * 3;
@@ -47,7 +48,6 @@ h1 {
 
 h2, h3, h4, h5, h6 {
   font-size: 18px;
-  font-weight: 500;
   @include media(desktop) {
     font-size: 21px;
     line-height: (30/21);
@@ -65,17 +65,17 @@ hr {
 }
 
 .voltage {
-  font-size: 14px;
+  font-size: 15px;
   @include media(desktop) {
-    font-size: 15px;
+    font-size: 16px;
   }
 }
 
 footer {
   p {
     padding-top: $unit * 2;
-    font-size: 15px;
-    line-height: (20/15);
+    font-size: 14px;
+    line-height: (20/14);
     @include media(desktop) {
       font-size: 18px;
       line-height: (25/18);

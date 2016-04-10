@@ -1,0 +1,9 @@
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="150px" height="200px" viewBox="0 0 150 200" enable-background="new 0 0 150 200" xml:space="preserve">
+<rect y="150" fill="#919191" width="150" height="3"/>
+<rect fill="#FFFFFF" width="150" height="150"/>
+<path fill="#EBEBEB" d="M58.152,98h33.695C100.358,92.475,106,82.903,106,72c0-10.903-5.642-20.474-14.152-26H58.152
+	C49.641,51.526,44,61.097,44,72C44,82.903,49.641,92.475,58.152,98"/>
+<rect x="85" y="66" fill="#44576D" width="4" height="12"/>
+<rect x="61" y="64" fill="#596E7C" width="4" height="16"/>
+</svg>

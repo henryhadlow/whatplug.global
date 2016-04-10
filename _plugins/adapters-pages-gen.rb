@@ -25,6 +25,12 @@ module Jekyll
       self.read_yaml(File.join(base, '_layouts'), template + '.html')
       self.data['title'] = title
 
+      # print @dir
+      # print "\n"
+      # print data
+      # print "\n"
+      # print "\n"
+
       # add all the information defined in _data for the current record to the
       # current page (so that we can access it with liquid tags)
       self.data.merge!(data)
@@ -32,8 +38,72 @@ module Jekyll
     end
   end
 
-  class DataPagesGenerator < Generator
+  module GenerateAdapterCombinations
+    # Generate a hash of available adapter combinations
+    def generate_adapter_combinations(adapters)
+      adapter_combos = Hash.new
+      adapters.each do |adapter|
+        adapter_ASIN = adapter[0]
+        adapter = adapter[1]
+
+        adapter["from"].each do |from|
+          adapter["to"].each do |to|
+            unless from == to
+              unless adapter_combos[from]
+                adapter_combos[from] = Hash.new
+              end
+              unless adapter_combos[from][to]
+                adapter_combos[from][to] = Array.new
+              end
+
+              adapter_combos[from][to] << adapter_ASIN
+            end
+          end
+        end
+      end
+      return adapter_combos
+    end
+  end
+
+  module DeterminePlugMismatches
+    # Generate a hash of available adapter combinations
+    def determine_plug_mismatches(from_plugs, to_plugs)
+      output = Hash.new
+      output["matches"] = Hash.new
+      output["mismatches"] = Hash.new
+      from_plugs.each do |from|
+        to_plugs.each do |to|
+          if from == to
+            unless output["matches"][from]
+              output["matches"][from] = Array.new
+            end
+            output["matches"][from] << to
+
+          else
+            unless output["mismatches"][from]
+              output["mismatches"][from] = Array.new
+            end
+            output["mismatches"][from] << to
+          end
+        end
+      end
+
+      # Determine if this is an exact, partial or no-match situation
+      if output["mismatches"].size == 0
+        output["plug-match-situation"] = "exact-match"
+      elsif output["matches"].size == 0
+        output["plug-match-situation"] = "no-match"
+      else
+        output["plug-match-situation"] = "partial-match"
+      end
+      return output
+    end
+  end
+
+  class CountryPagesGenerator < Generator
     include Filters # Jekyll filters – includes slugify
+    include GenerateAdapterCombinations
+    include DeterminePlugMismatches
 
     safe true
     def generate(site)
@@ -41,6 +111,12 @@ module Jekyll
       # Get records defined in _countries.yml
       countries = site.data['countries']
       upsells = site.data['upsells']
+      adapters = site.data['adapters']
+
+      missing_adapters = Hash.new # This gets populated later
+
+      # Generate a hash of available adapter combinations
+      adapter_combos = generate_adapter_combinations(adapters)
 
       # Loop through the countries the first time
       countries.each do |country_1|
@@ -48,16 +124,16 @@ module Jekyll
         country_1_data = country_1[1]
 
         # Generate the data hash to pass to the generator
-          # Append the country code to the hash
-          # Wrap the hash in from or to, like in the country combo layout
 
         from_title = country_1_data['name']
         to_title = from_title
-
         from_name = slugify(from_title)
         to_name = from_name
 
+        # Append the country code to the hash
         country_1_data["code"] = country_1_code
+
+        # Wrap the hash in from or to, like in the country combo layout
         from_data = { "from" => country_1_data }
         to_data = { "to" => country_1_data }
 
@@ -86,13 +162,82 @@ module Jekyll
 
             combo_data = from_data.merge(to_data)
 
-            # Generate a from/country_1/to/country_2 combo
+            # Generate a hash of the plug matches and mismatches for this country combo
+            from_plugs = combo_data["from"]["plugs"]
+            to_plugs = combo_data["to"]["plugs"]
+            matches_mismatches = determine_plug_mismatches(from_plugs, to_plugs)
+            combo_data.merge!(matches_mismatches)
+
+            # For each mismatch, pick the correct adapter
+            adapters_selected = Hash.new
+            missing_adapters_selected = Hash.new
+            unless combo_data["plug-match-situation"] == "exact-match"
+
+              # Cycle through the mismatches
+              combo_data["mismatches"].each do |mismatch|
+                from = mismatch[0]
+                mismatch[1].each do |to|
+
+                  # Check if there's an adapter for this combo
+                  if adapter_combos[from] && adapter_combos[from][to]
+                    # Add it to the list of selected adapters
+                    adapter_selected = adapter_combos[from][to].first
+
+                    # TODO: add logic to select the best adapter, not just the first one
+
+                    # If that adapter ASIN isn't already present, add it
+                    unless adapters_selected[adapter_selected]
+                      adapters_selected[adapter_selected] = Hash.new
+                      adapters_selected[adapter_selected]["from"] = Array.new
+                      adapters_selected[adapter_selected]["to"] = Array.new
+                      # Add the specific from and to information for this case
+                      adapters_selected[adapter_selected]["from"] << from
+                      adapters_selected[adapter_selected]["to"] << to
+
+                    # If the adapter ASIN is already present, just append the from and to information
+                    else
+                      unless adapters_selected[adapter_selected]["from"].include?(from)
+                        adapters_selected[adapter_selected]["from"] << from
+                      end
+                      unless adapters_selected[adapter_selected]["to"].include?(to)
+                        adapters_selected[adapter_selected]["to"] << to
+                      end
+
+                    end
+
+                  # Otherwise, add to missing_adapters (site wide)
+                  # and to missing_adapters_selected (page-specific)
+                  else
+                    unless missing_adapters[from]
+                      missing_adapters[from] = Array.new
+                    end
+                    # missing_adapters is site-wide so may already contain this adapter
+                    unless missing_adapters[from].include?(to)
+                      missing_adapters[from] << to
+                    end
+                    unless missing_adapters_selected[from]
+                      missing_adapters_selected[from] = Array.new
+                    end
+                    missing_adapters_selected[from] << to
+
+                  end
+                end
+              end
+            end
+
+            # Add adapters into the data to be included
+            combo_data["adapters"] = adapters_selected
+            combo_data["missing-adapters"] = missing_adapters_selected
+
+            # Generate a from/country_1/to/country_2 combo page
             dir = 'from/' + from_name + '/to'
             upsell = { "upsell" => upsells[upsells.keys.sample] }
             site.pages << DataPage.new(site, site.source, dir, combo_name, combo_data, 'country-combo', combo_title, upsell)
           end
         end
       end
+      print "Missing adapters: \n"
+      print missing_adapters
     end
   end
 

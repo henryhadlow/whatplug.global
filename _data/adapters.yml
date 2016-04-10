@@ -1,5 +1,6 @@
-CEF-to-G:
-  name: CEF to G
+B004TK1SKI:
+  price:
+  - UK: £1.11
   from:
   - C
   - E
@@ -8,14 +9,73 @@ CEF-to-G:
   - G
   link: http://geni.us/4Bq
 
-universal-to-AI:
-  name: Universal to AI
+1234567890:
+  price:
+  - UK: £10.11
+  from:
+  - C
+  - E
+  - F
+  to:
+  - G
+  link: http://geni.us/4Bq
+
+B00472RQAO:
+  price:
+  - UK: £6.99
+  from:
+  - A
+  - C
+  - E
+  - F
+  - G
+  - H
+  - I
+  - N
+  to:
+  - A
+  - I
   link: http://geni.us/2pXS
 
-universal-to-D:
-  name: Universal to D
+B0041OOGU6:
+  price:
+  - UK: £5.49
+  from:
+  - A
+  - C
+  - E
+  - F
+  - G
+  - H
+  - I
+  - N
+  to:
+  - C
+  - D
   link: http://geni.us/3cb7
 
-universal-to-M:
-  name: Universal to M
+0987654321:
+  from:
+  - A
+  - C
+  - E
+  - F
+  - G
+  - H
+  - I
+  to:
+  - M
+  link: http://geni.us/1lTp
+
+B005JK61MW:
+  from:
+  - A
+  - C
+  - E
+  - F
+  - G
+  - H
+  - I
+  to:
+  - M
   link: http://geni.us/1lTp
