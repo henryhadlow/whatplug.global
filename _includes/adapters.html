@@ -31,22 +31,5 @@
 
     {% endif %}
 
-
-    {% if page.missing-adapters.size > 0 %}
-      <p>There are some adapter combinations we don’t have Amazon links for. Try searching instead:</p>
-      {% for missing-adapter-combo in page.missing-adapters %}
-        {% assign from = missing-adapter-combo[0] %}
-        {% assign tos = missing-adapter-combo[1] %}
-        {% for to in tos %}
-          <p>
-            <a href="https://www.google.co.uk/webhp?ie=UTF-8#q=type+{{ from }}+to+type+{{ to }}+plug+adapter">
-              {{ from }} to {{ to }} adapter &ndash; search on Google
-            </a>
-          </p>
-        {% endfor %}
-      {% endfor %}
-
-    {% endif %}
-
   </section>
 {% endunless %}
