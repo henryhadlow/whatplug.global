@@ -9,14 +9,15 @@
         {% when 5 %}five
         {% when 6 %}six
         {% when 7 %}seven {% endcase %}">
-      <p>{{ page.from.name }} plugs
+      <h2>{{ page.from.name }} plugs
         {% for voltage in page.from.voltages %}
           <span class="voltage">{{ voltage }}V</span>
         {% endfor %}
-      </p>
+      </h2>
       <ul>
         {% for plug in page.from.plugs %}
           <li class="plug">
+            <p class="type">Type {{ plug }}</p>
             {% include plugs/plug-{{ plug | downcase }}.svg %}
           </li>
         {% endfor %}
@@ -31,30 +32,21 @@
         {% when 5 %}five
         {% when 6 %}six
         {% when 7 %}seven {% endcase %}">
-      <p>
+      <h2>
         {{ page.to.name }} sockets
         {% for voltage in page.to.voltages %}
           <span class="voltage">{{ voltage }}V</span>
         {% endfor %}
-      </p>
+      </h2>
       <ul>
         {% for plug in page.to.plugs %}
           <li class="socket">
+            <p class="type">Type {{ plug }}</p>
             {% include sockets/socket-{{ plug | downcase }}.svg %}
           </li>
         {% endfor %}
       </ul>
     </div>
-
-    {% comment %}
-    <div class="emoji">
-      {% if plug-match-situation == 'exact-match' %}
-        👍
-      {% else %}
-        👎
-      {% endif %}
-    </div>
-    {% endcomment %}
 
   </div>
 </section>
