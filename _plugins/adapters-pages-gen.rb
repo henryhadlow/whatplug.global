@@ -108,7 +108,7 @@ module Jekyll
   end
 
   class CountryPagesGenerator < Generator
-    include Filters # Jekyll filters – includes slugify
+    require 'stringex'
     include GenerateAdapterCombinations
     include DeterminePlugMismatches
 
@@ -135,7 +135,7 @@ module Jekyll
 
         from_title = country_1_data['name']
         to_title = from_title
-        from_name = slugify(from_title)
+        from_name = from_title.to_url
         to_name = from_name
 
         # Append the country code to the hash
@@ -163,7 +163,7 @@ module Jekyll
           unless country_1_code == country_2_code
 
             combo_title = from_title + " to " + country_2_data['name']
-            combo_name = slugify(country_2_data['name'])
+            combo_name = country_2_data['name'].to_url
 
             country_2_data["code"] = country_2_code
             to_data = { "to" => country_2_data }
