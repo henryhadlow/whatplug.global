@@ -67,13 +67,20 @@ module Jekyll
 
   module DeterminePlugMismatches
     # Generate a hash of available adapter combinations
-    def determine_plug_mismatches(from_plugs, to_plugs)
+    def determine_plug_mismatches(from_plugs, to_plugs, plug_data)
       output = Hash.new
       output["matches"] = Hash.new
       output["mismatches"] = Hash.new
       from_plugs.each do |from|
         to_plugs.each do |to|
           if from == to
+            unless output["matches"][from]
+              output["matches"][from] = Array.new
+            end
+            output["matches"][from] << to
+
+          # If the plugs don't match but are compatible, add to the list of matches
+          elsif plug_data[from]["compatible-with-sockets"] && plug_data[from]["compatible-with-sockets"].include?(to)
             unless output["matches"][from]
               output["matches"][from] = Array.new
             end
@@ -112,6 +119,7 @@ module Jekyll
       countries = site.data['countries']
       upsells = site.data['upsells']
       adapters = site.data['adapters']
+      plug_data = site.data['plugs']
 
       missing_adapters = Hash.new # This gets populated later
 
@@ -165,7 +173,7 @@ module Jekyll
             # Generate a hash of the plug matches and mismatches for this country combo
             from_plugs = combo_data["from"]["plugs"]
             to_plugs = combo_data["to"]["plugs"]
-            matches_mismatches = determine_plug_mismatches(from_plugs, to_plugs)
+            matches_mismatches = determine_plug_mismatches(from_plugs, to_plugs, plug_data)
             combo_data.merge!(matches_mismatches)
 
             # For each mismatch, pick the correct adapter

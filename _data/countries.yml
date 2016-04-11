@@ -22,6 +22,14 @@ GB:
   voltages:
   - 240
 
+JP:
+  name: Japan
+  plugs:
+  - A-jp
+  - B
+  voltages:
+  - 100
+
 LK:
   name: Sri Lanka
   plugs:
