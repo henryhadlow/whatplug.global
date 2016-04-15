@@ -1,4 +1,4 @@
-{% unless page.plug-match-situation == 'exact-match' %}
+{% if page.adapters.size >= 1 %}
   <section class="adapters wrapper">
 
     {% if page.adapters.size == 1 %}
@@ -32,4 +32,4 @@
     {% endif %}
 
   </section>
-{% endunless %}
+{% endif %}
