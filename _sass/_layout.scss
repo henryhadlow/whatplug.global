@@ -2,17 +2,17 @@
   padding-top: $unit * 4;
 }
 
-.origins, .destinations {
+.destinations {
   padding-bottom: $unit * 8;
+}
 
-  ul {
-    -webkit-columns: 3 150px;
-       -moz-columns: 3 150px;
-            columns: 3 150px;
-    -webkit-column-gap: $unit * 6;
-       -moz-column-gap: $unit * 6;
-            column-gap: $unit * 6;
-  }
+.origins ul, .destinations ul {
+  -webkit-columns: 3 150px;
+     -moz-columns: 3 150px;
+          columns: 3 150px;
+  -webkit-column-gap: $unit * 6;
+     -moz-column-gap: $unit * 6;
+          column-gap: $unit * 6;
 }
 
 .secondary {

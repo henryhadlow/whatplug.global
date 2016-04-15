@@ -3,7 +3,13 @@ layout: default
 ---
 
 <div class="lede">
-  <div class="wrapper">
-    <h1>Going to: {{ page.to.name }}</h1>
-  </div>
+  <section class="headline wrapper">
+    <h1>Plugs in {{ page.to.determiner }} {{ page.to.name }} look like this &ndash;</h1>
+  </section>
+  {% include electricals.html %}
+</div>
+
+<div class="secondary">
+  {% include origins.html  %}
+  {% include upsell.html  %}
 </div>
