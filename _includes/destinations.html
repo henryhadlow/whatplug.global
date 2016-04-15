@@ -1,6 +1,7 @@
 <section class="destinations wrapper">
-  <p>To find out if you need a plug adapter, select your destination:</p>
-  <ul>
+  <p>Find out if you need a power adapter.<br>
+  Tell us where you’re headed:</p>
+  <ul class="columns">
     {% assign countries = site.data.countries | sort: 'name' %}
     {% for country in countries %}
       {% unless country.code == page.from.code %}

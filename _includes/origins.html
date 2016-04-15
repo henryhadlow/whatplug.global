@@ -1,7 +1,7 @@
 <section class="origins wrapper">
   <h2>Find out if you need a plug adapter</h2>
   <p>Tell us where you’re travelling from:</p>
-  <ul>
+  <ul class="columns">
     {% assign countries = site.data.countries | sort: 'name' %}
     {% for country in countries %}
       {% unless country.code == page.to.code %}

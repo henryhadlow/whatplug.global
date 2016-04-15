@@ -1,0 +1,13 @@
+<section class="origins-homepage wrapper">
+  <p>First, tell us where you’re travelling from:</p>
+  <ul class="columns">
+    {% assign countries = site.data.countries | sort: 'name' %}
+    {% for country in countries %}
+      <li>
+        <a href="/from/{{ country.name | to_url }}">
+          {{ country.name }}
+        </a>
+      </li>
+    {% endfor %}
+  </ul>
+</section>

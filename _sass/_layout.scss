@@ -1,12 +1,19 @@
-.electricals {
-  padding-top: $unit * 4;
+.lede, .secondary, footer {
+  section {
+    padding-bottom: $unit * 8;
+  }
+
+  .headline {
+    padding-top: 0;
+    padding-bottom: 0;
+  }
+  .electricals {
+    padding-top: $unit * 4;
+    padding-bottom: 0;
+  }
 }
 
-.destinations {
-  padding-bottom: $unit * 8;
-}
-
-.origins ul, .destinations ul {
+ul.columns {
   -webkit-columns: 3 150px;
      -moz-columns: 3 150px;
           columns: 3 150px;
@@ -15,17 +22,8 @@
           column-gap: $unit * 6;
 }
 
-.secondary {
-  section {
-    padding-top: $unit * 8;
-  }
-  section:first-child {
-    padding-top: $unit * 2;
-  }
-}
-
-footer {
-  padding-top: $unit * 10;
+.secondary, footer {
+  padding-top: $unit * 2;
 }
 
 body {

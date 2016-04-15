@@ -2,20 +2,17 @@
 layout: default
 ---
 
-<div class="home wrapper">
+<div class="lede">
+  <section class="headline wrapper">
+    <h1>
+      <span class="emojis">⚡🌍</span>
+      Going on a trip? Find out what power adapter you need &ndash;
+    </h1>
+  </section>
+  {% include origins-homepage.html %}
+</div>
 
-  <h1><span class="emojis">⚡🌍</span>What adapter do I need?</h1>
-
-  <p>Placeholder: What adapter do I need to use plugs from {{ page.from.name }} in {{ page.to.name }}</p>
-
-  <p>Where are you travelling <strong>from</strong>?</p>
-  <ul>
-    {% for country-hash in site.data.countries %}
-      {% assign country = country-hash[1] %}
-      <li>
-        <a href="/from/{{ country.name }}/">{{ country.name }}</a>
-      </li>
-    {% endfor %}
-  </ul>
-
+<div class="secondary">
+  {% assign upsell = site.data.upsells | sample %}
+  {% include upsell.html %}
 </div>
