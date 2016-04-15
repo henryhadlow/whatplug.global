@@ -1,0 +1,15 @@
+<section class="destinations wrapper">
+  <p>To find out if you need a plug adapter, select your destination:</p>
+  <ul>
+    {% assign countries = site.data.countries | sort: 'name' %}
+    {% for country in countries %}
+      {% unless country.code == page.from.code %}
+        <li>
+          <a href="/from/{{ page.from.name | to_url }}/to/{{ country.name | to_url }}">
+            {{ country.name }}
+          </a>
+        </li>
+      {% endunless %}
+    {% endfor %}
+  </ul>
+</section>

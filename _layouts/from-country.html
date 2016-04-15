@@ -3,7 +3,12 @@ layout: default
 ---
 
 <div class="lede">
-  <div class="wrapper">
-    <h1>Coming from: {{ page.from.name }}</h1>
-  </div>
+  <section class="headline wrapper">
+    <h1>Where are you travelling to?</h1>
+  </section>
+  {% include destinations.html  %}
+</div>
+
+<div class="secondary">
+  {% include upsell.html  %}
 </div>
