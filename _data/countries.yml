@@ -1,4 +1,4 @@
-BE:
+- code: BE
   name: Belgium
   plugs:
   - C
@@ -6,7 +6,7 @@ BE:
   voltages:
   - 230
 
-FR:
+- code: FR
   name: France
   plugs:
   - C
@@ -14,7 +14,7 @@ FR:
   voltages:
   - 230
 
-GB:
+- code: GB
   name: UK
   determiner: the
   plugs:
@@ -22,7 +22,7 @@ GB:
   voltages:
   - 240
 
-JP:
+- code: JP
   name: Japan
   plugs:
   - A-jp
@@ -30,7 +30,7 @@ JP:
   voltages:
   - 100
 
-LK:
+- code: LK
   name: Sri Lanka
   plugs:
   - D
@@ -39,21 +39,21 @@ LK:
   voltages:
   - 240
 
-RE:
+- code: RE
   name: Réunion
   plugs:
   - E
   voltages:
   - 220
 
-TV:
+- code: TV
   name: Tuvalu
   plugs:
   - I
   voltages:
   - 110
 
-UG:
+- code: UG
   name: Uganda
   plugs:
   - G

@@ -128,22 +128,16 @@ module Jekyll
 
       # Loop through the countries the first time
       countries.each do |country_1|
-        country_1_code = country_1[0]
-        country_1_data = country_1[1]
 
         # Generate the data hash to pass to the generator
-
-        from_title = country_1_data['name']
+        from_title = country_1['name']
         to_title = from_title
         from_name = from_title.to_url
         to_name = from_name
 
-        # Append the country code to the hash
-        country_1_data["code"] = country_1_code
-
         # Wrap the hash in from or to, like in the country combo layout
-        from_data = { "from" => country_1_data }
-        to_data = { "to" => country_1_data }
+        from_data = { "from" => country_1 }
+        to_data = { "to" => country_1 }
 
         # Generate a from/ page
         upsell = { "upsell" => upsells[upsells.keys.sample] }
@@ -156,17 +150,14 @@ module Jekyll
         # Generate all the country combos
         # Loop through the countries again
         countries.each do |country_2|
-          country_2_code = country_2[0]
-          country_2_data = country_2[1]
 
           # Check that the countries don't match
-          unless country_1_code == country_2_code
+          unless country_1["code"] == country_2["code"]
 
-            combo_title = from_title + " to " + country_2_data['name']
-            combo_name = country_2_data['name'].to_url
+            combo_title = from_title + " to " + country_2['name']
+            combo_name = country_2['name'].to_url
 
-            country_2_data["code"] = country_2_code
-            to_data = { "to" => country_2_data }
+            to_data = { "to" => country_2 }
 
             combo_data = from_data.merge(to_data)
 
