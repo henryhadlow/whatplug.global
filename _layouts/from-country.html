@@ -10,5 +10,6 @@ layout: default
 </div>
 
 <div class="secondary">
-  {% include upsell.html  %}
+  {% assign upsell = site.data.upsells | sample %}
+  {% include upsell.html %}
 </div>

@@ -9,6 +9,9 @@ layout: default
 
 <div class="secondary">
   {% include adapters.html %}
-  {% include upsell.html  %}
+
+  {% assign upsell = site.data.upsells | sample %}
+  {% include upsell.html %}
+
   {% include voltage-converter.html %}
 </div>

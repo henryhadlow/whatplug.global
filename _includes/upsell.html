@@ -1,21 +1,21 @@
 <section class="upsell wrapper">
-  <h2>{{ page.upsell.heading }}</h2>
+  <h2>{{ upsell.heading }}</h2>
 
   <p>
-    We recommend {{ page.upsell.determiner }} <a href="{{ page.upsell.link }}">{{ page.upsell.name | replace:' ','&nbsp;' | replace_first:'&nbsp;',' ' }}</a>
+    We recommend {{ upsell.determiner }} <a href="{{ upsell.link }}">{{ upsell.name | replace:' ','&nbsp;' | replace_first:'&nbsp;',' ' }}</a>
   </p>
 
   <div class="upsell-image">
-    <a href="{{ page.upsell.link }}">
-      <img src="/img/{{ page.upsell.name | slugify }}.png" />
+    <a href="{{ upsell.link }}">
+      <img src="/img/{{ upsell.name | slugify }}.png" />
     </a>
   </div>
 
   <p>
-    {{ page.upsell.description }}
+    {{ upsell.description }}
   </p>
 
   <p class="upsell-link">
-    <a href="{{ page.upsell.link }}" class="button">Buy on Amazon</a>
+    <a href="{{ upsell.link }}" class="button">Buy on Amazon</a>
   </p>
 </section>
