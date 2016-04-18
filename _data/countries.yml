@@ -7,6 +7,23 @@
   - K
   voltages:
   - 220
+  relevancy-booster: 2
+
+- code: BE
+  name: Belgium
+  plugs:
+  - C
+  - E
+  voltages:
+  - 230
+  amazon-tld:
+  - fr
+  alternative-spellings:
+  - België
+  - Belgie
+  - Belgien
+  - Belgique
+  relevancy-booster: 1.5
 
 - code: CN
   name: China
@@ -18,19 +35,7 @@
   - 220
   amazon-tld:
   - cn
-
-- code: DK
-  name: Denmark
-  plugs:
-  - C
-  - E
-  - F
-  - K
-  voltages:
-  - 230
-  amazon-tld:
-  - co.uk
-  - de
+  relevancy-booster: 3.5
 
 - code: EG
   name: Egypt
@@ -39,36 +44,39 @@
   - F
   voltages:
   - 220
+  relevancy-booster: 1.5
 
-- code: GR
-  name: Greece
+- code: FR
+  name: France
   plugs:
   - C
-  - F
+  - E
   voltages:
   - 230
   amazon-tld:
-  - co.uk
-  - de
+  - fr
+  alternative-spellings:
+  - République française
+  relevancy-booster: 2.5
 
-- code: HK
-  name: Hong Kong
+- code: GB
+  name: UK
+  determiner: the
   plugs:
-  - D
   - G
   voltages:
-  - 220
-
-- code: IN
-  name: India
-  plugs:
-  - C
-  - D
-  - M
-  voltages:
   - 230
+  alternative-spellings:
+  - United Kingdom
+  - Great Britain
+  - England
+  - Scotland
+  - Wales
+  - Northern Ireland
+  - Ulster
   amazon-tld:
-  - in
+  - co.uk
+  relevancy-booster: 2.5
 
 - code: JP
   name: Japan
@@ -79,6 +87,11 @@
   - 100
   amazon-tld:
   - co.jp
+  alternative-spellings:
+  - Nippon
+  - Nihon
+  - 日本
+  relevancy-booster: 2.5
 
 - code: LA
   name: Laos
@@ -114,24 +127,6 @@
   - C
   voltages:
   - 220
-
-- code: GB
-  name: UK
-  determiner: the
-  plugs:
-  - G
-  voltages:
-  - 230
-  alternative-spellings:
-  - United Kingdom
-  - Great Britain
-  - England
-  - Scotland
-  - Wales
-  - Northern Ireland
-  - Ulster
-  amazon-tld:
-  - co.uk
 
 - code: ZM
   name: Zambia
