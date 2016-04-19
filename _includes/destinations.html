@@ -6,7 +6,9 @@
     {% for country in countries %}
       {% unless country.code == page.from.code %}
         <li>
-          <a href="/from/{{ page.from.name | to_url }}/to/{{ country.name | to_url }}">
+          <a href="/from/{{ page.from.name | to_url }}/to/{{ country.name | to_url }}"
+             data-alternative-spellings="{{ country.code }} {{ country.alternative-spellings | join: ' ' }}"
+             {% if country.relevancy-booster %}data-relevancy-booster="{{ country.relevancy-booster }}"{% endif %}>
             {{ country.name }}
           </a>
         </li>
