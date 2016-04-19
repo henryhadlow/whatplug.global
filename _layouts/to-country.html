@@ -10,7 +10,7 @@ layout: default
 </div>
 
 <div class="secondary">
-  {% include origins.html %}
+  {% include country-list.html list = "origins" %}
 
   {% assign upsell = site.data.upsells | sample %}
   {% include upsell.html %}
