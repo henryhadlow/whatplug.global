@@ -1,8 +1,609 @@
+- code: AF
+  name: Afghanistan
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+
+- code: AL
+  name: Albania
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+
+- code: DZ
+  name: Algeria
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+
+- code: AS
+  name: American Samoa
+  plugs:
+  - A
+  - B
+  - F
+  - I
+  voltages:
+  - 120
+
+- code: AD
+  name: Andorra
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+
+- code: AO
+  name: Angola
+  plugs:
+  - C
+  voltages:
+  - 220
+
+- code: AI
+  name: Anguilla
+  plugs:
+  - A
+  voltages:
+  - 110
+
+- code: AG
+  name: Antigua and Barbuda
+  plugs:
+  - A
+  - B
+  voltages:
+  - 230
+
+- code: AR
+  name: Argentina
+  plugs:
+  - I
+  voltages:
+  - 220
+
+- code: AM
+  name: Armenia
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+
+- code: AW
+  name: Aruba
+  plugs:
+  - A
+  - B
+  - F
+  voltages:
+  - 127
+
+- code: AU
+  name: Australia
+  plugs:
+  - I
+  voltages:
+  - 230
+
+- code: AT
+  name: Austria
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+
+- code: AZ
+  name: Azerbaijan
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+
+- code: BS
+  name: Bahamas
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+
+- code: BH
+  name: Bahrain
+  plugs:
+  - G
+  voltages:
+  - 230
+
+- code: BD
+  name: Bangladesh
+  plugs:
+  - C
+  - D
+  - G
+  - K
+  voltages:
+  - 220
+
+- code: BB
+  name: Barbados
+  plugs:
+  - A
+  - B
+  voltages:
+  - 115
+
+- code: BY
+  name: Belarus
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+
 - code: BE
   name: Belgium
   plugs:
   - C
   - E
+  voltages:
+  - 230
+
+- code: BZ
+  name: Belize
+  plugs:
+  - A
+  - B
+  - G
+  voltages:
+  - 110
+  - 220
+
+- code: BJ
+  name: Benin
+  plugs:
+  - C
+  - E
+  voltages:
+  - 220
+
+- code: BM
+  name: Bermuda
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+
+- code: BT
+  name: Bhutan
+  plugs:
+  - C
+  - D
+  - F
+  - G
+  - M
+  voltages:
+  - 230
+
+- code: BO
+  name: Bolivia
+  plugs:
+  - A
+  - C
+  voltages:
+  - 115
+  - 230
+
+- code: BQ
+  name: Caribbean Netherlands
+  plugs:
+  - A
+  - B
+  - C
+  - F
+  voltages:
+  - 127
+  alternative-spellings:
+  - Bonaire
+  - Sint Eustatius
+  - Saba
+  - Caribisch Nederland
+
+- code: BA
+  name: Bosnia and Herzegovina
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+
+- code: BW
+  name: Botswana
+  plugs:
+  - D
+  - G
+  - M
+  voltages:
+  - 230
+
+- code: BR
+  name: Brazil
+  plugs:
+  - C
+  - N
+  voltages:
+  - 127
+  - 220
+
+- code: VG
+  name: British Virgin Islands
+  determiner: the
+  plugs:
+  - A
+  - B
+  voltages:
+  - 110
+
+- code: BN
+  name: Brunei Darussalam
+  plugs:
+  - G
+  voltages:
+  - 240
+
+- code: BG
+  name: Bulgaria
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+
+- code: BF
+  name: Burkina Faso
+  plugs:
+  - C
+  - E
+  voltages:
+  - 220
+
+- code: BI
+  name: Burundi
+  plugs:
+  - C
+  - E
+  voltages:
+  - 220
+
+- code: CV
+  name: Cabo Verde
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+  alternative-spellings:
+  - Cape Verde
+
+- code: KH
+  name: Cambodia
+  plugs:
+  - A
+  - C
+  - G
+  voltages:
+  - 230
+
+- code: CM
+  name: Cameroon
+  plugs:
+  - C
+  - E
+  voltages:
+  - 220
+
+- code: CA
+  name: Canada
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+
+- code: KY
+  name: Cayman Islands
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+
+- code: CF
+  name: Central African Republic
+  plugs:
+  - C
+  - E
+  voltages:
+  - 220
+
+- code: TD
+  name: Chad
+  plugs:
+  - C
+  - D
+  - E
+  - F
+  voltages:
+  - 220
+
+- code: CL
+  name: Chile
+  plugs:
+  - C
+  - L
+  voltages:
+  - 220
+
+- code: CN
+  name: China
+  plugs:
+  - A
+  - C
+  - I
+  voltages:
+  - 220
+
+- code: CO
+  name: Colombia
+  plugs:
+  - A
+  - B
+  voltages:
+  - 110
+
+- code: KM
+  name: Comoros
+  plugs:
+  - C
+  - E
+  voltages:
+  - 220
+
+- code: CG
+  name: Republic of the Congo
+  determiner: the
+  plugs:
+  - C
+  - E
+  voltages:
+  - 230
+  alternative-spellings:
+  - Congo Republic
+  - Congo Brazzaville
+
+- code: CK
+  name: Cook Islands
+  plugs:
+  - I
+  voltages:
+  - 240
+
+- code: CR
+  name: Costa Rica
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+
+- code: CI
+  name: Côte d'Ivoire
+  plugs:
+  - C
+  - E
+  voltages:
+  - 230
+
+- code: HR
+  name: Croatia
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+
+- code: CU
+  name: Cuba
+  plugs:
+  - A
+  - B
+  voltages:
+  - 110
+
+- code: CW
+  name: Curaçao
+  plugs:
+  - A
+  - B
+  - C
+  - F
+  voltages:
+  - 127
+
+- code: CY
+  name: Cyprus
+  plugs:
+  - G
+  voltages:
+  - 240
+
+- code: CZ
+  name: Czech Republic
+  plugs:
+  - C
+  - E
+  voltages:
+  - 230
+
+- code: CD
+  name: Democratic Republic of Congo
+  determiner: the
+  plugs:
+  - C
+  - D
+  - E
+  voltages:
+  - 220
+  alternative-spellings:
+  - DR Congo
+  - DRC
+  - DROC
+  - Congo-Kinshasa
+
+- code: DK
+  name: Denmark
+  plugs:
+  - C
+  - E
+  - F
+  - K
+  voltages:
+  - 230
+
+- code: DJ
+  name: Djibouti
+  plugs:
+  - C
+  - E
+  voltages:
+  - 220
+
+- code: DM
+  name: Dominica
+  plugs:
+  - D
+  - G
+  voltages:
+  - 230
+
+- code: DO
+  name: Dominican Republic
+  determiner: the
+  plugs:
+  - A
+  - B
+  voltages:
+  - 110
+
+- code: EC
+  name: Ecuador
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+
+- code: EG
+  name: Egypt
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+
+- code: SV
+  name: El Salvador
+  plugs:
+  - A
+  - B
+  voltages:
+  - 115
+
+- code: GQ
+  name: Equatorial Guinea
+  plugs:
+  - C
+  - E
+  voltages:
+  - 220
+
+- code: ER
+  name: Eritrea
+  plugs:
+  - C
+  - L
+  voltages:
+  - 230
+
+- code: EE
+  name: Estonia
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+
+- code: ET
+  name: Ethiopia
+  plugs:
+  - C
+  - E
+  - F
+  - L
+  voltages:
+  - 220
+
+- code: FK
+  name: Falkland Islands
+  determiner: the
+  plugs:
+  - G
+  voltages:
+  - 240
+  alternative-spellings:
+  - Malvinas
+
+- code: FO
+  name: Faroe Islands
+  plugs:
+  - C
+  - E
+  - F
+  - K
+  voltages:
+  - 230
+
+- code: FM
+  name: Federated States of Micronesia
+  determiner: the
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+
+- code: FJ
+  name: Fiji
+  plugs:
+  - I
+  voltages:
+  - 240
+
+- code: FI
+  name: Finland
+  plugs:
+  - C
+  - F
   voltages:
   - 230
 
@@ -14,28 +615,771 @@
   voltages:
   - 230
 
-- code: GB
-  name: UK
+- code: GF
+  name: French Guiana
+  plugs:
+  - C
+  - D
+  - E
+  voltages:
+  - 220
+
+- code: GA
+  name: Gabon
+  plugs:
+  - C
+  voltages:
+  - 220
+
+- code: GM
+  name: Gambia
+  plugs:
+  - G
+  voltages:
+  - 230
+
+- code: GE
+  name: Georgia
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+
+- code: DE
+  name: Germany
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+
+- code: GH
+  name: Ghana
+  plugs:
+  - D
+  - G
+  voltages:
+  - 230
+
+- code: GI
+  name: Gibraltar
+  plugs:
+  - C
+  - G
+  voltages:
+  - 240
+
+- code: GR
+  name: Greece
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+
+- code: GL
+  name: Greenland
+  plugs:
+  - C
+  - E
+  - F
+  - K
+  voltages:
+  - 230
+
+- code: GD
+  name: Grenada
+  plugs:
+  - G
+  voltages:
+  - 230
+
+- code: GP
+  name: Guadeloupe
+  plugs:
+  - C
+  - D
+  - E
+  voltages:
+  - 230
+
+- code: GU
+  name: Guam
+  plugs:
+  - A
+  - B
+  voltages:
+  - 110
+
+- code: GT
+  name: Guatemala
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+
+- code: GN
+  name: Guinea
+  plugs:
+  - C
+  - F
+  - K
+  voltages:
+  - 220
+
+- code: GW
+  name: Guinea Bissau
+  plugs:
+  - C
+  voltages:
+  - 220
+
+- code: GY
+  name: Guyana
+  plugs:
+  - A
+  - B
+  - D
+  - G
+  voltages:
+  - 240
+
+- code: HT
+  name: Haiti
+  plugs:
+  - A
+  - B
+  voltages:
+  - 110
+
+- code: HN
+  name: Honduras
+  plugs:
+  - A
+  - B
+  voltages:
+  - 110
+
+- code: HK
+  name: Hong Kong
+  plugs:
+  - D
+  - G
+  voltages:
+  - 220
+
+- code: HU
+  name: Hungary
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+
+- code: IS
+  name: Iceland
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+
+- code: IN
+  name: India
+  plugs:
+  - C
+  - D
+  - M
+  voltages:
+  - 230
+
+- code: ID
+  name: Indonesia
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+  - 110
+
+- code: IR
+  name: Iran
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+
+- code: IQ
+  name: Iraq
+  plugs:
+  - C
+  - D
+  - G
+  voltages:
+  - 230
+
+- code: IE
+  name: Ireland
+  plugs:
+  - G
+  voltages:
+  - 230
+
+- code: IM
+  name: Isle of Man
   determiner: the
+  plugs:
+  - C
+  - G
+  voltages:
+  - 240
+
+- code: IL
+  name: Israel
+  plugs:
+  - C
+  - H
+  - M
+  voltages:
+  - 230
+
+- code: IT
+  name: Italy
+  plugs:
+  - C
+  - F
+  - L
+  voltages:
+  - 230
+
+- code: JM
+  name: Jamaica
+  plugs:
+  - A
+  - B
+  voltages:
+  - 110
+
+- code: JP
+  name: Japan
+  plugs:
+  - A
+  - B
+  voltages:
+  - 100
+
+- code: JO
+  name: Jordan
+  plugs:
+  - B
+  - C
+  - D
+  - F
+  - G
+  - J
+  voltages:
+  - 230
+
+- code: KZ
+  name: Kazakhstan
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+
+- code: KE
+  name: Kenya
   plugs:
   - G
   voltages:
   - 240
 
-- code: JP
-  name: Japan
+- code: KI
+  name: Kiribati
   plugs:
-  - A-jp
+  - I
+  voltages:
+  - 240
+
+- code: KW
+  name: Kuwait
+  plugs:
+  - C
+  - G
+  voltages:
+  - 240
+
+- code: KG
+  name: Kyrgyzstan
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+
+- code: LA
+  name: Laos
+  plugs:
+  - A
+  - B
+  - C
+  - E
+  - F
+  voltages:
+  - 230
+  alternative-spellings:
+  - Lao People's Democratic Republic
+  - Lao PDR
+
+- code: LV
+  name: Latvia
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+
+- code: LB
+  name: Lebanon
+  plugs:
+  - A
+  - B
+  - C
+  - D
+  - G
+  voltages:
+  - 220
+
+- code: LS
+  name: Lesotho
+  plugs:
+  - M
+  voltages:
+  - 220
+
+- code: LR
+  name: Liberia
+  plugs:
+  - A
+  - B
+  - C
+  - E
+  - F
+  voltages:
+  - 120
+  - 220
+
+- code: LY
+  name: Libya
+  plugs:
+  - C
+  - D
+  - F
+  - L
+  voltages:
+  - 127
+  - 230
+
+- code: LI
+  name: Liechtenstein
+  plugs:
+  - C
+  - J
+  voltages:
+  - 230
+
+- code: LT
+  name: Lithuania
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+
+- code: LU
+  name: Luxembourg
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+
+- code: MO
+  name: Macau
+  plugs:
+  - D
+  - F
+  - G
+  - M
+  voltages:
+  - 220
+
+- code: MK
+  name: Macedonia
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+
+- code: MG
+  name: Madagascar
+  plugs:
+  - C
+  - D
+  - E
+  - J
+  - K
+  voltages:
+  - 127
+  - 220
+
+- code: MW
+  name: Malawi
+  plugs:
+  - G
+  voltages:
+  - 230
+
+- code: MY
+  name: Malaysia
+  plugs:
+  - A
+  - C
+  - G
+  - M
+  voltages:
+  - 240
+
+- code: MV
+  name: Maldives
+  determiner: the
+  plugs:
+  - A
+  - C
+  - D
+  - G
+  - J
+  - K
+  - L
+  voltages:
+  - 230
+
+- code: ML
+  name: Mali
+  plugs:
+  - C
+  - E
+  voltages:
+  - 220
+
+- code: MT
+  name: Malta
+  plugs:
+  - G
+  voltages:
+  - 230
+
+- code: MQ
+  name: Martinique
+  plugs:
+  - C
+  - D
+  - E
+  voltages:
+  - 220
+
+- code: MR
+  name: Mauritania
+  plugs:
+  - C
+  voltages:
+  - 220
+
+- code: MU
+  name: Mauritius
+  plugs:
+  - C
+  - G
+  voltages:
+  - 230
+
+- code: MX
+  name: Mexico
+  plugs:
+  - A
   - B
   voltages:
-  - 100
+  - 127
 
-- code: LK
-  name: Sri Lanka
+- code: MD
+  name: Moldova
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+
+- code: MC
+  name: Monaco
+  plugs:
+  - C
+  - D
+  - E
+  - F
+  voltages:
+  - 230
+
+- code: MN
+  name: Mongolia
+  plugs:
+  - C
+  - E
+  voltages:
+  - 220
+
+- code: ME
+  name: Montenegro
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+
+- code: MS
+  name: Montserrat
+  plugs:
+  - A
+  - B
+  voltages:
+  - 230
+
+- code: MA
+  name: Morocco
+  plugs:
+  - C
+  - E
+  voltages:
+  - 127
+  - 220
+
+- code: MZ
+  name: Mozambique
+  plugs:
+  - C
+  - F
+  - M
+  voltages:
+  - 220
+
+- code: MM
+  name: Myanmar
+  plugs:
+  - C
+  - D
+  - F
+  - G
+  voltages:
+  - 230
+
+- code: NA
+  name: Namibia
+  plugs:
+  - D
+  - M
+  voltages:
+  - 220
+
+- code: NR
+  name: Nauru
+  plugs:
+  - I
+  voltages:
+  - 240
+
+- code: NP
+  name: Nepal
+  plugs:
+  - C
+  - D
+  - M
+  voltages:
+  - 230
+
+- code: NL
+  name: Netherlands
+  determiner: the
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  alternative-spellings:
+  - Holland
+
+- code: NC
+  name: New Caledonia
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+
+- code: NZ
+  name: New Zealand
+  plugs:
+  - I
+  voltages:
+  - 230
+
+- code: NI
+  name: Nicaragua
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+
+- code: NE
+  name: Niger
+  plugs:
+  - A
+  - B
+  - C
+  - D
+  - E
+  - F
+  voltages:
+  - 220
+
+- code: NG
+  name: Nigeria
   plugs:
   - D
   - G
+  voltages:
+  - 230
+
+- code: KP
+  name: North Korea
+  plugs:
+  - A
+  - C
+  - F
+  voltages:
+  - 220
+  - 110
+  alternative-spellings:
+  - Democratic People's Republic of Korea
+
+- code: NO
+  name: Norway
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+
+- code: OM
+  name: Oman
+  plugs:
+  - C
+  - G
+  voltages:
+  - 240
+
+- code: PK
+  name: Pakistan
+  plugs:
+  - C
+  - D
+  - G
   - M
+  voltages:
+  - 230
+
+- code: PW
+  name: Palau
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+
+- code: PA
+  name: Panama
+  plugs:
+  - A
+  - B
+  voltages:
+  - 110
+
+- code: PG
+  name: Papua New Guinea
+  plugs:
+  - I
+  voltages:
+  - 240
+
+- code: PY
+  name: Paraguay
+  plugs:
+  - C
+  voltages:
+  - 220
+
+- code: PE
+  name: Peru
+  plugs:
+  - A
+  - B
+  - C
+  voltages:
+  - 220
+
+- code: PH
+  name: Philippines
+  determiner: the
+  plugs:
+  - A
+  - B
+  - C
+  voltages:
+  - 220
+
+- code: PL
+  name: Poland
+  plugs:
+  - C
+  - E
+  voltages:
+  - 230
+
+- code: PT
+  name: Portugal
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+
+- code: PR
+  name: Puerto Rico
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+
+- code: QA
+  name: Qatar
+  plugs:
+  - D
+  - G
   voltages:
   - 240
 
@@ -46,12 +1390,380 @@
   voltages:
   - 220
 
+- code: RO
+  name: Romania
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+
+- code: RU
+  name: Russia
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+  alternative-spellings:
+  - Russian Federation
+
+- code: RW
+  name: Rwanda
+  plugs:
+  - C
+  - J
+  voltages:
+  - 230
+
+- code: KN
+  name: St Kitts and Nevis
+  plugs:
+  - A
+  - B
+  - D
+  - G
+  voltages:
+  - 230
+  alternative-spellings:
+  - Saint Kitts and Nevis
+
+- code: LC
+  name: St Lucia
+  plugs:
+  - G
+  voltages:
+  - 240
+  alternative-spellings:
+  - Saint Lucia
+
+- code: MF
+  name: St Martin
+  plugs:
+  - A
+  - B
+  - C
+  - F
+  voltages:
+  - 110
+  - 220
+  alternative-spellings:
+  - Saint Martin
+
+- code: VC
+  name: St Vincent and the Grenadines
+  plugs:
+  - A
+  - C
+  - E
+  - G
+  - I
+  - K
+  voltages:
+  - 230
+  alternative-spellings:
+  - Saint Vincent and the Grenadines
+
+- code: WS
+  name: Samoa
+  plugs:
+  - I
+  voltages:
+  - 230
+
+- code: SM
+  name: San Marino
+  plugs:
+  - C
+  - F
+  - L
+  voltages:
+  - 230
+
+- code: ST
+  name: São Tomé and Príncipe
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+
+- code: SA
+  name: Saudi Arabia
+  plugs:
+  - G
+  voltages:
+  - 127
+  - 220
+
+- code: SN
+  name: Senegal
+  plugs:
+  - C
+  - D
+  - E
+  - K
+  voltages:
+  - 230
+
+- code: RS
+  name: Serbia
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+
+- code: SC
+  name: Seychelles
+  plugs:
+  - G
+  voltages:
+  - 240
+
+- code: SL
+  name: Sierra Leone
+  plugs:
+  - D
+  - G
+  voltages:
+  - 230
+
+- code: SG
+  name: Singapore
+  plugs:
+  - C
+  - G
+  - M
+  voltages:
+  - 230
+
+- code: SK
+  name: Slovakia
+  plugs:
+  - C
+  - E
+  voltages:
+  - 230
+
+- code: SI
+  name: Slovenia
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+
+- code: SB
+  name: Solomon Islands
+  determiner: the
+  plugs:
+  - G
+  - I
+  voltages:
+  - 220
+
+- code: SO
+  name: Somalia
+  plugs:
+  - C
+  voltages:
+  - 220
+
+- code: ZA
+  name: South Africa
+  plugs:
+  - C
+  - D
+  - M
+  - N
+  voltages:
+  - 230
+
+- code: KR
+  name: South Korea
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+  alternative-spellings:
+  - Republic of Korea
+
+- code: ES
+  name: Spain
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+
+- code: LK
+  name: Sri Lanka
+  plugs:
+  - D
+  - G
+  - M
+  voltages:
+  - 230
+
+- code: SD
+  name: Sudan
+  plugs:
+  - C
+  - D
+  voltages:
+  - 230
+
+- code: SR
+  name: Suriname
+  plugs:
+  - C
+  - F
+  voltages:
+  - 127
+
+- code: SZ
+  name: Swaziland
+  plugs:
+  - M
+  voltages:
+  - 230
+
+- code: SE
+  name: Sweden
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+
+- code: CH
+  name: Switzerland
+  plugs:
+  - C
+  - J
+  voltages:
+  - 230
+
+- code: SY
+  name: Syria
+  plugs:
+  - C
+  - E
+  - L
+  voltages:
+  - 220
+  alternative-spellings:
+  - Syrian Arab Republic
+
+- code: TW
+  name: Taiwan
+  plugs:
+  - A
+  - B
+  voltages:
+  - 110
+
+- code: TJ
+  name: Tajikistan
+  plugs:
+  - C
+  - F
+  - I
+  voltages:
+  - 220
+
+- code: TZ
+  name: Tanzania
+  plugs:
+  - D
+  - G
+  voltages:
+  - 230
+
+- code: TH
+  name: Thailand
+  plugs:
+  - A
+  - B
+  - C
+  - F
+  voltages:
+  - 220
+
+- code: TL
+  name: Timor-Leste
+  plugs:
+  - C
+  - E
+  - F
+  - I
+  voltages:
+  - 220
+
+- code: TG
+  name: Togo
+  plugs:
+  - C
+  voltages:
+  - 220
+
+- code: TO
+  name: Tonga
+  plugs:
+  - I
+  voltages:
+  - 240
+
+- code: TT
+  name: Trinidad and Tobago
+  plugs:
+  - A
+  - B
+  voltages:
+  - 115
+
+- code: TN
+  name: Tunisia
+  plugs:
+  - C
+  - E
+  voltages:
+  - 230
+
+- code: TR
+  name: Turkey
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+
+- code: TM
+  name: Turkmenistan
+  plugs:
+  - B
+  - C
+  - F
+  voltages:
+  - 220
+
+- code: TC
+  name: Turks and Caicos Islands
+  determiner: the
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+
 - code: TV
   name: Tuvalu
   plugs:
   - I
   voltages:
-  - 110
+  - 220
 
 - code: UG
   name: Uganda
@@ -59,3 +1771,130 @@
   - G
   voltages:
   - 240
+
+- code: UA
+  name: Ukraine
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+
+- code: AE
+  name: UAE
+  determiner: the
+  plugs:
+  - C
+  - D
+  - G
+  voltages:
+  - 220
+  alternative-spellings:
+  - United Arab Emirates
+
+- code: GB
+  name: UK
+  determiner: the
+  plugs:
+  - G
+  voltages:
+  - 230
+  alternative-spellings:
+  - United Kingdom
+  - Great Britain
+  - England
+  - Scotland
+  - Wales
+  - Northern Ireland
+  - Ulster
+
+- code: US
+  name: USA
+  determiner: the
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+  alternative-spellings:
+  - United States of America
+  - America
+
+- code: VI
+  name: US Virgin Islands
+  determiner: the
+  plugs:
+  - A
+  - B
+  voltages:
+  - 110
+
+- code: UY
+  name: Uruguay
+  plugs:
+  - C
+  - F
+  - I
+  - L
+  voltages:
+  - 230
+
+- code: UZ
+  name: Uzbekistan
+  plugs:
+  - C
+  - I
+  voltages:
+  - 220
+
+- code: VU
+  name: Vanuatu
+  plugs:
+  - C
+  - G
+  - I
+  voltages:
+  - 220
+
+- code: VE
+  name: Venezuela
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+
+- code: VN
+  name: Vietnam
+  plugs:
+  - A
+  - C
+  - F
+  voltages:
+  - 220
+
+- code: YE
+  name: Yemen
+  plugs:
+  - A
+  - D
+  - G
+  voltages:
+  - 230
+
+- code: ZM
+  name: Zambia
+  plugs:
+  - C
+  - D
+  - G
+  voltages:
+  - 230
+
+- code: ZW
+  name: Zimbabwe
+  plugs:
+  - D
+  - G
+  voltages:
+  - 220
