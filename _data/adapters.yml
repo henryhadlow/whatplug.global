@@ -1,81 +1,256 @@
-B004TK1SKI:
+B009GFPGZY:
   price:
-  - UK: £1.11
+  - UK: £1.87 & free UK delivery
   from:
-  - C
-  - E
-  - F
-  to:
   - G
-  link: http://geni.us/4Bq
+  to:
+  - A
 
-1234567890:
+# Universal-except-G to A  - http://www.amazon.co.uk/dp/B013UXQ976/
+
+B013UXQ976:
   price:
-  - UK: £10.11
+  - UK: TBD
   from:
+  - A
+  - B
   - C
+  - D
   - E
   - F
+  - H
+  - J
+  - K
+  - L
+  - N
+  to:
+  - A
+
+# Universal to B - http://www.amazon.co.uk/dp/B013UXQAUM
+
+B013UXQAUM:
+  price:
+  - UK: TBD
+  from:
+  - A
+  - B
+  - C
+  - D
+  - E
+  - F
+  - G
+  - H
+  - J
+  - K
+  - L
+  - N
+  to:
+  - B
+
+# Universal to CKJN - http://www.amazon.co.uk/dp/B013UXQDQ8
+
+B013UXQDQ8:
+  price:
+  - UK: TBD
+  from:
+  - A
+  - B
+  - C
+  - D
+  - E
+  - F
+  - G
+  - H
+  - J
+  - K
+  - L
+  - N
+  to:
+  - C
+  - J
+  - K
+  - N
+
+  # Universal to D - http://www.amazon.co.uk/dp/B013UXQIR2
+
+B013UXQIR2:
+  price:
+  - UK: TBD
+  from:
+  - A
+  - B
+  - C
+  - D
+  - E
+  - F
+  - G
+  - H
+  - J
+  - K
+  - L
+  - N
+  to:
+  - D
+
+# Universal to EF - http://www.amazon.co.uk/dp/B013UXQFH
+
+B013UXQFH:
+  price:
+  - UK: TBD
+  from:
+  - A
+  - B
+  - C
+  - D
+  - E
+  - F
+  - G
+  - H
+  - J
+  - K
+  - L
+  - N
+  to:
+  - E
+  - F
+
+# Universal to G - http://www.amazon.co.uk/dp/B008JCVGYU/
+
+B008JCVGYU:
+  price:
+  - UK: TBD
+  from:
+  - A
+  - B
+  - C
+  - D
+  - E
+  - F
+  - G
+  - H
+  - J
+  - K
+  - L
+  - N
   to:
   - G
-  link: http://geni.us/4Bq
+
+# Universal to H - http://www.amazon.co.uk/dp/B005JK67US
+
+B005JK67US:
+  price:
+  - UK: TBD
+  from:
+  - A
+  - B
+  - C
+  - D
+  - E
+  - F
+  - G
+  - H
+  - J
+  - K
+  - L
+  - N
+  to:
+  - H
+
+# Universal to I - http://www.amazon.co.uk/dp/B00472RQAO
 
 B00472RQAO:
   price:
-  - UK: £6.99
+  - UK: TBD
   from:
   - A
-  - C
-  - E
-  - F
-  - G
-  - H
-  - I
-  - N
-  to:
-  - A
-  - I
-  link: http://geni.us/2pXS
-
-B0041OOGU6:
-  price:
-  - UK: £5.49
-  from:
-  - A
-  - C
-  - E
-  - F
-  - G
-  - H
-  - I
-  - N
-  to:
+  - B
   - C
   - D
-  link: http://geni.us/3cb7
-
-0987654321:
-  from:
-  - A
-  - C
   - E
   - F
   - G
   - H
-  - I
+  - J
+  - K
+  - L
+  - N
   to:
-  - M
-  link: http://geni.us/1lTp
+  - I
 
-B005JK61MW:
+# Universal to L - http://www.amazon.co.uk/gp/B013UXQ05M/
+
+B013UXQ05M:
+  price:
+  - UK: TBD
   from:
   - A
+  - B
   - C
+  - D
   - E
   - F
   - G
   - H
-  - I
+  - J
+  - K
+  - L
+  - N
+  to:
+  - L
+
+  # Universal to M - http://www.amazon.co.uk/dp/B008JCVGM2/
+
+B008JCVGM2:
+  price:
+  - UK: TBD
+  from:
+  - A
+  - B
+  - C
+  - D
+  - E
+  - F
+  - G
+  - H
+  - J
+  - K
+  - L
+  - N
   to:
   - M
-  link: http://geni.us/1lTp
+
+# M to G - http://www.amazon.co.uk/dp/B000OLWRNI
+
+B000OLWRNI:
+  price:
+  - USA: TBD
+  from:
+  - M
+  to:
+  - G
+
+# M to CEFJKN - http://www.amazon.com/dp/B009K7V68E/
+
+B009K7V68E:
+  price:
+  - USA: TBD pkus shipping
+  from:
+  - M
+  to:
+  - C
+  - E
+  - F
+  - J
+  - K
+  - N
+
+# M to I - http://www.amazon.com/dp/B009KA4HY6
+
+B009KA4HY6:
+  price:
+  - USA: TBD plus shipping
+  from:
+  - M
+  to:
+  - I
+
