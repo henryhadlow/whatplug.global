@@ -86,7 +86,7 @@ THE SOFTWARE.
     },
     extract_options: function( $select_field ) {
       var options = [];
-      var $options = $select_field.find('option');
+      var $options = $select_field.find('.country');
       var number_of_options = $options.length;
 
       // go over each option in the select tag

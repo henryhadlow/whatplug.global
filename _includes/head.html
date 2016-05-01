@@ -27,7 +27,7 @@
   <script>
     (function($){
       $(function(){
-        $('select').selectToAutocomplete();
+        $('.type-ahead').selectToAutocomplete();
         $('form').submit(function(){
           alert( $(this).serialize() );
           return false;
