@@ -8,8 +8,18 @@
         {% assign adapter-asin = adapter-hash[0] %}
         {% assign adapter = site.data.adapters[adapter-asin] %}
         {% assign adapter-match = adapter-hash[1] %}
+        {% if page.from.amazon-tld %}
+          {% assign amazon-tld = page.from.amazon-tld %}
+        {% else %}
+          {% assign amazon-tld = "com" %}
+        {% endif %}
+        amazon-tld: {{ amazon-tld }}
+        {% assign amazon-associate-id = site.data.amazon-associates[amazon-tld] %}
+        amazon-associate-id: {{ amazon-associate-id }}
+        
         <p>
-          <a href="{{ adapter.link }}">{{ adapter-match.from }} to {{ adapter-match.to }} adapter &ndash; buy on Amazon</a>
+          <a href="https://www.amazon.{{ amazon-tld }}/dp/{{ adapter-asin }}/?tag={{ amazon-associate-id }}">{{ adapter-match.from }} to {{ adapter-match.to }} adapter &ndash; buy on Amazon
+          </a>
         </p>
       {% endfor %}
 
@@ -21,7 +31,7 @@
           {% assign adapter-asin = adapter-hash[0] %}
           {% assign adapter = site.data.adapters[adapter-asin] %}
           {% assign adapter-match = adapter-hash[1] %}
-          <li class="adapter">
+          <li class="adapter.link">
             <a href="{{ adapter.link }}">
               {{ adapter-match.from }} to {{ adapter-match.to }} adapter &ndash; buy on Amazon
             </a>
