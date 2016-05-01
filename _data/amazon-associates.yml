@@ -1,12 +1,6 @@
-- COM
-  id: whaddoine-20
-- UK
-  id: whaddoine-21
-- DE
-  id: whaddoine0e-21
-- ES
-  id: whaddoine03-21
-- FR
-  id: whaddoine07-21
-- IT
-  id: whaddoine0c-21
+com: whaddoine-20
+co.uk: whaddoine-21
+de: whaddoine0e-21
+es: whaddoine03-21
+fr: whaddoine07-21
+it: whaddoine0c-21
