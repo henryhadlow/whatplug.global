@@ -5,6 +5,7 @@
   - E
   voltages:
   - 230
+  amazon-tld: fr
 
 - code: FR
   name: France
@@ -13,6 +14,7 @@
   - E
   voltages:
   - 230
+  amazon-tld: fr
 
 - code: GB
   name: UK
@@ -21,6 +23,7 @@
   - G
   voltages:
   - 240
+  amazon-tld: co.uk
 
 - code: JP
   name: Japan
@@ -29,6 +32,7 @@
   - B
   voltages:
   - 100
+  amazon-tld: co.jp
 
 - code: LK
   name: Sri Lanka
@@ -38,6 +42,7 @@
   - M
   voltages:
   - 240
+  amazon-tld: in
 
 - code: RE
   name: Réunion
@@ -45,6 +50,7 @@
   - E
   voltages:
   - 220
+  amazon-tld: fr
 
 - code: TV
   name: Tuvalu
