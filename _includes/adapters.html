@@ -1,6 +1,13 @@
 {% if page.adapters.size >= 1 %}
   <section class="adapters wrapper">
 
+  {% if page.from.amazon-tld %}
+    {% assign amazon-tld = page.from.amazon-tld %}
+  {% else %}
+    {% assign amazon-tld = "com" %}
+  {% endif %}
+  {% assign amazon-associate-id = site.data.amazon-associates[amazon-tld] %}    
+
     {% if page.adapters.size == 1 %}
       <h2>Get the right adapter now</h2>
       <p>You need this adapter to use {{ page.from.name }} plugs in {{ page.to.name }}:</p>
@@ -8,15 +15,6 @@
         {% assign adapter-asin = adapter-hash[0] %}
         {% assign adapter = site.data.adapters[adapter-asin] %}
         {% assign adapter-match = adapter-hash[1] %}
-        {% if page.from.amazon-tld %}
-          {% assign amazon-tld = page.from.amazon-tld %}
-        {% else %}
-          {% assign amazon-tld = "com" %}
-        {% endif %}
-        amazon-tld: {{ amazon-tld }}
-        {% assign amazon-associate-id = site.data.amazon-associates[amazon-tld] %}
-        amazon-associate-id: {{ amazon-associate-id }}
-        
         <p>
           <a href="https://www.amazon.{{ amazon-tld }}/dp/{{ adapter-asin }}/?tag={{ amazon-associate-id }}">{{ adapter-match.from }} to {{ adapter-match.to }} adapter &ndash; buy on Amazon
           </a>
@@ -32,8 +30,7 @@
           {% assign adapter = site.data.adapters[adapter-asin] %}
           {% assign adapter-match = adapter-hash[1] %}
           <li class="adapter.link">
-            <a href="{{ adapter.link }}">
-              {{ adapter-match.from }} to {{ adapter-match.to }} adapter &ndash; buy on Amazon
+            <a href="https://www.amazon.{{ amazon-tld }}/dp/{{ adapter-asin }}/?tag={{ amazon-associate-id }}">{{ adapter-match.from }} to {{ adapter-match.to }} adapter &ndash; buy on Amazon
             </a>
           </li>
         {% endfor %}
