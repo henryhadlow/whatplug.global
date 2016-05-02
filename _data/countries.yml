@@ -1,18 +1,107 @@
-- code: BE
-  name: Belgium
+- code: BD
+  name: Bangladesh
+  plugs:
+  - C
+  - D
+  - G
+  - K
+  voltages:
+  - 220
+
+- code: CN
+  name: China
+  plugs:
+  - A
+  - C
+  - I
+  voltages:
+  - 220
+
+- code: DK
+  name: Denmark
   plugs:
   - C
   - E
+  - F
+  - K
   voltages:
   - 230
 
-- code: FR
-  name: France
+- code: EG
+  name: Egypt
   plugs:
   - C
-  - E
+  - F
+  voltages:
+  - 220
+
+- code: GR
+  name: Greece
+  plugs:
+  - C
+  - F
   voltages:
   - 230
+
+- code: HK
+  name: Hong Kong
+  plugs:
+  - D
+  - G
+  voltages:
+  - 220
+
+- code: IN
+  name: India
+  plugs:
+  - C
+  - D
+  - M
+  voltages:
+  - 230
+
+- code: JP
+  name: Japan
+  plugs:
+  - A
+  - B
+  voltages:
+  - 100
+
+- code: LA
+  name: Laos
+  plugs:
+  - A
+  - B
+  - C
+  - E
+  - F
+  voltages:
+  - 230
+  alternative-spellings:
+  - Lao People's Democratic Republic
+  - Lao PDR
+
+- code: KP
+  name: North Korea
+  plugs:
+  - A
+  - C
+  - F
+  voltages:
+  - 220
+  - 110
+  alternative-spellings:
+  - Democratic People's Republic of Korea
+
+- code: PE
+  name: Peru
+  plugs:
+  - A
+  - B
+  - C
+  voltages:
+  - 220
 
 - code: GB
   name: UK
@@ -20,42 +109,21 @@
   plugs:
   - G
   voltages:
-  - 240
+  - 230
+  alternative-spellings:
+  - United Kingdom
+  - Great Britain
+  - England
+  - Scotland
+  - Wales
+  - Northern Ireland
+  - Ulster
 
-- code: JP
-  name: Japan
+- code: ZM
+  name: Zambia
   plugs:
-  - A-jp
-  - B
-  voltages:
-  - 100
-
-- code: LK
-  name: Sri Lanka
-  plugs:
+  - C
   - D
   - G
-  - M
   voltages:
-  - 240
-
-- code: RE
-  name: Réunion
-  plugs:
-  - E
-  voltages:
-  - 220
-
-- code: TV
-  name: Tuvalu
-  plugs:
-  - I
-  voltages:
-  - 110
-
-- code: UG
-  name: Uganda
-  plugs:
-  - G
-  voltages:
-  - 240
+  - 230
