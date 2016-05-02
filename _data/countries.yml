@@ -16,6 +16,8 @@
   - I
   voltages:
   - 220
+  amazon-tld:
+  - cn
 
 - code: DK
   name: Denmark
@@ -26,6 +28,9 @@
   - K
   voltages:
   - 230
+  amazon-tld:
+  - co.uk
+  - de
 
 - code: EG
   name: Egypt
@@ -42,6 +47,9 @@
   - F
   voltages:
   - 230
+  amazon-tld:
+  - co.uk
+  - de
 
 - code: HK
   name: Hong Kong
@@ -59,6 +67,8 @@
   - M
   voltages:
   - 230
+  amazon-tld:
+  - in
 
 - code: JP
   name: Japan
@@ -67,6 +77,8 @@
   - B
   voltages:
   - 100
+  amazon-tld:
+  - co.jp
 
 - code: LA
   name: Laos
@@ -118,6 +130,8 @@
   - Wales
   - Northern Ireland
   - Ulster
+  amazon-tld:
+  - co.uk
 
 - code: ZM
   name: Zambia
