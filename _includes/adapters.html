@@ -16,7 +16,7 @@
         {% assign adapter = site.data.adapters[adapter-asin] %}
         {% assign adapter-match = adapter-hash[1] %}
         <p>
-          <a href="https://www.amazon.{{ amazon-tld }}/dp/{{ adapter-asin }}/?tag={{ amazon-associate-id }}">{{ adapter-match.from }} to {{ adapter-match.to }} adapter &ndash; buy on Amazon
+          <a class="button" style="margin-bottom: 15px;" href="https://www.amazon.{{ amazon-tld }}/dp/{{ adapter-asin }}/?tag={{ amazon-associate-id }}">{{ adapter-match.from }} to {{ adapter-match.to }} adapter &ndash; buy on Amazon
           </a>
         </p>
       {% endfor %}
@@ -30,7 +30,7 @@
           {% assign adapter = site.data.adapters[adapter-asin] %}
           {% assign adapter-match = adapter-hash[1] %}
           <li class="adapter.link">
-            <a href="https://www.amazon.{{ amazon-tld }}/dp/{{ adapter-asin }}/?tag={{ amazon-associate-id }}">{{ adapter-match.from }} to {{ adapter-match.to }} adapter &ndash; buy on Amazon
+            <a class="button" style="margin-bottom: 15px;" href="https://www.amazon.{{ amazon-tld }}/dp/{{ adapter-asin }}/?tag={{ amazon-associate-id }}">{{ adapter-match.from }} to {{ adapter-match.to }} adapter &ndash; buy on Amazon
             </a>
           </li>
         {% endfor %}
