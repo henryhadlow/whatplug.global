@@ -17,25 +17,20 @@ The frontend is built on jekyll and will be hosted on Github Pages
 
 ## To do
 
-### Page layouts
-- [X] ‘You don't need an adapter’
-  - [X] Export upsell image for web
-  - [X] Tidy up typography
-  - [X] Make plug and socket images work on mobile
-  - [X] Redraw plugs and sockets with outline shapes (expand)
-  - [X] Choose a font
-  - [X] Typography on mobile
-  - [X] Make layout work for upsell
-  - [X] Remove space above svgs
-  - [X] Make layout work for electricals at 320px
-  - [X] Big rebase
-  - [X] Add upsell items to _data
-  - [ ] Make dragscroll functionality dependent on having enough items
-  - [ ] Make voltage work for >1 voltage
+### For MVP
+- [ ] Implement type-ahead country selector
+- [ ] Make upsell items work with Amazon associates
+- [ ] Rebrand as whatplug.global
+- [ ] Take another look at Etienne’s localisation data
+- [ ] Sign up for my own Amazon Associates accounts
+- [ ] Check and update the list of adapters
+- [ ] Buy domain whatplug.global
+- [ ] Set up Google Apps and email
+- [ ] Set up DNS
+- [ ] Set up hosting with Amazon S3
+- [ ] Go live!
 
-### Housekeeping
-- [X] Conform to html5 boilerplate
-- [X] scss reset, etc
-- [ ] Favicons
-- [X] Remove rss functionality
-- [X] Google Analytics tracking?
+### Later
+- [ ] Set up Amazon Cloudfront CDN
+- [ ] Make voltage work for >1 voltage
+- [ ] Take a look at [Trello](https://trello.com/b/SgejFnT7/what-adapter-do-i-need) for other ideas
