@@ -1,6 +1,6 @@
-# whatadapterdoineed.com / .co.uk / .eu
+# whatplug.global
 
-The frontend is built on jekyll and will be hosted on Github Pages
+'You need an adapter to use plugs from the UK in Tuvalu'
 
 ## Set up
 
