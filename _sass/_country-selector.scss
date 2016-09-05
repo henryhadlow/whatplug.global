@@ -3,6 +3,47 @@
 * Includes: core.css, autocomplete.css, menu.css
 * Copyright 2014 jQuery Foundation and other contributors; Licensed MIT */
 
+.ui-autocomplete {
+  padding: 0;
+  list-style: none;
+  background-color: #fff;
+  width: 218px;
+  border: 1px solid #B0BECA;
+  max-height: 350px;
+  overflow-x: hidden;
+}
+.ui-autocomplete .ui-menu-item {
+  border-top: 1px solid #B0BECA;
+  display: block;
+  padding: 4px 6px;
+  color: #353D44;
+  cursor: pointer;
+}
+.ui-autocomplete .ui-menu-item:first-child {
+  border-top: none;
+}
+.ui-autocomplete .ui-menu-item.ui-state-focus {
+  background-color: #D5E5F4;
+  color: #161A1C;
+}
+
+.type-ahead.ui-autocomplete-input {
+  border: 0;
+  padding: 8px;
+  margin-top: $unit * 2;
+  width: -webkit-calc(100% - (#{$unit} * 4));
+  width:         calc(100% - (#{$unit} * 4));
+  font-size: inherit;
+  font-family: inherit;
+  font-weight: inherit;
+
+  @include media(desktop) {
+    margin-top: $unit * 3;
+    width: -webkit-calc(100% - (#{$unit}));
+    width:         calc(100% - (#{$unit}));
+  }
+}
+
 /* Layout helpers
 ----------------------------------*/
 .ui-helper-hidden {
