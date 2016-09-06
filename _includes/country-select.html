@@ -1,0 +1,12 @@
+<select name="Country" class="type-ahead" id="country-selector" autofocus="autofocus" autocorrect="off" autocomplete="off">
+  <option value="" selected="selected">Select Country</option>
+  {% assign countries = site.data.countries | sort: 'name' %}
+  {% for country in countries %}
+    {% unless country.code == page.from.code or country.code == page.to.code %}
+      <option
+        value="{{ country.name }}"
+        {% if country.relevancy-booster %}data-relevancy-booster="{{ country.relevancy-booster }}"{% endif %}
+        data-alternative-spellings="{{ country.code }} {{ country.alternative-spellings | join: ' ' }}">{{ country.name }}</option>
+    {% endunless %}
+  {% endfor %}
+</select>

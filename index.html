@@ -9,7 +9,12 @@ layout: default
       Going on a trip? Find out what power adapter you need &ndash;
     </h1>
   </section>
-  {% include country-list.html list = "homepage-origins" %}
+
+  <section class="{{ include.list }} wrapper">
+    <p>First, tell us where you’re travelling from:</p>
+    {% include country-select.html %}
+    {% include country-list.html list = "homepage-origins" %}
+  </section>
 </div>
 
 <div class="secondary">

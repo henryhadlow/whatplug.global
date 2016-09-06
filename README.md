@@ -20,7 +20,8 @@
 ### For MVP
 - [ ] Implement type-ahead country selector
   - [x] Improve styling
-  - [ ] Add js to turn it into a select box first
+  - [x] Add select box
+  - [ ] Use js to display select box instead of country list
   - [ ] Add placeholder text
   - [ ] Redesign the homepage to include two select boxes
   - [ ] Add submit button

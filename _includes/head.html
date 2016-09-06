@@ -24,11 +24,7 @@
   <script>
     (function($){
       $(function(){
-        $('.type-ahead').selectToAutocomplete();
-        $('form').submit(function(){
-          alert( $(this).serialize() );
-          return false;
-        });
+        $('select').selectToAutocomplete();
       });
     })(jQuery);
   </script>

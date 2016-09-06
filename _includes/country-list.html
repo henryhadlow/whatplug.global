@@ -1,32 +1,20 @@
-<section class="{{ include.list }} wrapper">
-  {% case include.list %}
-    {% when "homepage-origins" %}
-      <p>First, tell us where you’re travelling from:</p>
-    {% when "origins" %}
-      <h2>Find out if you need a plug adapter</h2>
-      <p>Tell us where you’re travelling from:</p>
-    {% when "destinations" %}
-      <h2>Find out if you need a plug adapter</h2>
-      <p>Tell us where you’re headed:</p>
-  {% endcase %}
-  <ul class="columns type-ahead">
-    {% assign countries = site.data.countries | sort: 'name' %}
-    {% for country in countries %}
-      {% unless country.code == page.from.code or country.code == page.to.code %}
-        <li>
-          <a href="{% case include.list %}
-             {% when "homepage-origins" %}/from/{{ country.name | to_url }}
-             {% when "origins" %}/from/{{ country.name | to_url }}/to/{{ page.to.name | to_url }}
-             {% when "destinations" %}/from/{{ page.from.name | to_url }}/to/{{ country.name | to_url }}
-             {% endcase %}
-             "
-             data-alternative-spellings="{{ country.code }} {{ country.alternative-spellings | join: ' ' }}"
-             {% if country.relevancy-booster %}data-relevancy-booster="{{ country.relevancy-booster }}"{% endif %}
-             class="country">
-            {{ country.name }}
-          </a>
-        </li>
-      {% endunless %}
-    {% endfor %}
-  </ul>
-</section>
+<ul class="columns">
+  {% assign countries = site.data.countries | sort: 'name' %}
+  {% for country in countries %}
+    {% unless country.code == page.from.code or country.code == page.to.code %}
+      <li>
+        <a href="{% case include.list %}
+           {% when "homepage-origins" %}/from/{{ country.name | to_url }}
+           {% when "origins" %}/from/{{ country.name | to_url }}/to/{{ page.to.name | to_url }}
+           {% when "destinations" %}/from/{{ page.from.name | to_url }}/to/{{ country.name | to_url }}
+           {% endcase %}
+           "
+           data-alternative-spellings="{{ country.code }} {{ country.alternative-spellings | join: ' ' }}"
+           {% if country.relevancy-booster %}data-relevancy-booster="{{ country.relevancy-booster }}"{% endif %}
+           class="country">
+          {{ country.name }}
+        </a>
+      </li>
+    {% endunless %}
+  {% endfor %}
+</ul>
