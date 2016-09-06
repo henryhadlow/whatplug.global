@@ -1,4 +1,5 @@
-<select name="Country" class="country-select" id="country-selector" autofocus="autofocus" autocorrect="off" autocomplete="off">
+{% assign placeholder = site.data.countries | sample %}
+<select placeholder="eg {{ placeholder.name }}" name="Country" class="country-select" id="country-selector" autofocus="autofocus" autocorrect="off" autocomplete="off">
   <option value="" selected="selected">Select Country</option>
   {% assign countries = site.data.countries | sort: 'name' %}
   {% for country in countries %}
