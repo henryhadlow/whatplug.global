@@ -21,7 +21,7 @@
 - [ ] Implement type-ahead country selector
   - [x] Improve styling
   - [x] Add select box
-  - [ ] Use js to display select box instead of country list
+  - [X] Use js to display select box instead of country list
   - [ ] Add placeholder text
   - [ ] Redesign the homepage to include two select boxes
   - [ ] Add submit button

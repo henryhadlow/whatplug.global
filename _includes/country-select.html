@@ -1,4 +1,4 @@
-<select name="Country" class="type-ahead" id="country-selector" autofocus="autofocus" autocorrect="off" autocomplete="off">
+<select name="Country" class="country-select" id="country-selector" autofocus="autofocus" autocorrect="off" autocomplete="off">
   <option value="" selected="selected">Select Country</option>
   {% assign countries = site.data.countries | sort: 'name' %}
   {% for country in countries %}

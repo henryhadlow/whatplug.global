@@ -3,6 +3,10 @@
 * Includes: core.css, autocomplete.css, menu.css
 * Copyright 2014 jQuery Foundation and other contributors; Licensed MIT */
 
+.country-select {
+  display: none;
+}
+
 .ui-autocomplete {
   padding: 0;
   list-style: none;
