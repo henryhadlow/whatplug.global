@@ -5,10 +5,9 @@
 
   .headline {
     padding-top: 0;
-    padding-bottom: 0;
+    padding-bottom: $unit * 4;
   }
   .electricals {
-    padding-top: $unit * 4;
     padding-bottom: 0;
   }
 }

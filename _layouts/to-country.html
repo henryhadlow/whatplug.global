@@ -10,11 +10,15 @@ layout: default
 </div>
 
 <div class="secondary">
-  <section class="{{ include.list }} wrapper">
+  <section class="wrapper">
     <h2>Find out if you need a plug adapter</h2>
-    <p>Tell us where you’re travelling from:</p>
-    {% include country-select.html %}
-    {% include country-list.html list = "origins" %}
+    <p>Where are you travelling <strong>from</strong>?</p>
+    <div class="country-select">
+      {% include country-select.html name = "Origin country" %}
+    </div>
+    <div class="country-list">
+      {% include country-list.html list = "origins" %}
+    </div>
   </section>
 
   {% assign upsell = site.data.upsells | sample %}

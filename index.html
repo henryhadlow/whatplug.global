@@ -5,14 +5,20 @@ layout: default
 <div class="lede">
   <section class="headline wrapper">
     <h1>
-      <span class="emojis">⚡🌍</span>
-      Going on a trip? Find out what power adapter you need &ndash;
+      <span class="emojis">⚡🌍</span> whatplug.global
     </h1>
+    <p>whatplug.global is the best place to find information about power outlets and adapters, worldwide.</p>
   </section>
 
-  <section class="{{ include.list }} wrapper">
-    <p>First, tell us where you’re travelling from:</p>
-    {% include country-select.html %}
+  <section class="country-select wrapper">
+    <p>Where are you travelling <strong>from</strong>?</p>
+    {% include country-select.html name = "Origin country" %}
+    <p>Where are you travelling <strong>to</strong>?</p>
+    {% include country-select.html name = "Destination country" %}
+  </section>
+
+  <section class="country-list wrapper">
+    <p>Where are you travelling <strong>to</strong>?</p>
     {% include country-list.html list = "homepage-origins" %}
   </section>
 </div>

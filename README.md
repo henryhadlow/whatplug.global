@@ -23,7 +23,7 @@
   - [x] Add select box
   - [X] Use js to display select box instead of country list
   - [x] Add placeholder text
-  - [ ] Redesign the homepage to include two select boxes
+  - [x] Redesign the homepage to include two select boxes
   - [ ] Add submit button
   - [ ] Add relevancy-booster to complete-countries
   - [ ] Tidy up
