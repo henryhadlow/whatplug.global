@@ -14,10 +14,14 @@ layout: default
     <h2>Find out if you need a plug adapter</h2>
     <p>Where are you travelling <strong>from</strong>?</p>
     <div class="country-select">
-      {% include country-select.html name = "Origin country" %}
+      <form>
+        {% include country-select.html name = "origin" %}
+        <input type="hidden" name="destination-url" value="{{ page.to.name | to_url }}">
+        <input type="submit" class="button" value="Go">
+      </form>
     </div>
     <div class="country-list">
-      {% include country-list.html list = "origins" %}
+      {% include country-list.html list="origins" %}
     </div>
   </section>
 

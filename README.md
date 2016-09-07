@@ -24,7 +24,9 @@
   - [X] Use js to display select box instead of country list
   - [x] Add placeholder text
   - [x] Redesign the homepage to include two select boxes
-  - [ ] Add submit button
+  - [x] Add submit button
+  - [ ] Stop placeholder text including the current country
+  - [ ] Show errors if fields are left blank
   - [ ] Add relevancy-booster to complete-countries
   - [ ] Tidy up
 - [ ] Rebrand as whatplug.global

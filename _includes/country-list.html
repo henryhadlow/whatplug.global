@@ -1,4 +1,4 @@
-<ul class="country-list columns">
+<ul class="columns">
   {% assign countries = site.data.countries | sort: 'name' %}
   {% for country in countries %}
     {% unless country.code == page.from.code or country.code == page.to.code %}

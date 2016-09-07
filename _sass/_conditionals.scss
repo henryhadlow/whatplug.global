@@ -47,11 +47,11 @@ $mobile-ie6: true !default;
         @content;
       }
     } @else if $size == tablet {
-      @media (min-width: 641px){
+      @media (min-width: 401px){
         @content;
       }
     } @else if $size == mobile {
-      @media (max-width: 640px){
+      @media (max-width: 400px){
         @content;
       }
     } @else if $max-width != false {

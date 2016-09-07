@@ -11,7 +11,7 @@
 
   {% include favicons.html %}
 
-  <link href='https://fonts.googleapis.com/css?family=Roboto:300,500' rel='stylesheet' type='text/css'>
+  <!-- <link href='https://fonts.googleapis.com/css?family=Roboto:300,500' rel='stylesheet' type='text/css'> -->
   <link rel="stylesheet" href="{{ "/css/main.css" | prepend: site.baseurl }}">
 
   <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
@@ -20,16 +20,7 @@
   <script src="/js/jquery-ui.min.js"></script>
   <script src="/js/jquery.select-to-autocomplete.js"></script>
   <script src="/js/dragscroll.js"></script>
-
-  <script>
-    (function($){
-      $(function(){
-        $(".country-list").hide();
-        $(".country-select").show();
-        $('select').selectToAutocomplete();
-      });
-    })(jQuery);
-  </script>
+  <script src="/js/whatplug.js"></script>
 
   {% include google-analytics.html %}
 </head>
