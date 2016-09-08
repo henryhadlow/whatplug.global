@@ -129,7 +129,7 @@
   @include box-sizing (border-box);
   padding: em(10) em(15) em(5) em(15);
   vertical-align: top;
-  @include media (mobile) {
+  @media (max-width: 400px){
     width: 100%;
     text-align: center;
   }

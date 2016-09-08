@@ -1,7 +1,7 @@
 .upsell p {
   @include media(tablet) {
-    max-width: -webkit-calc(#{$site-width} - 220px);
-    max-width:         calc(#{$site-width} - 220px);
+    max-width: -webkit-calc(100% - 220px);
+    max-width:         calc(100% - 220px);
     float: left;
   }
 }
@@ -20,8 +20,4 @@
     display: block;
     margin: 0 auto;
   }
-}
-
-.upsell-link {
-  clear: both;
 }
