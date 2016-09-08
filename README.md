@@ -25,9 +25,9 @@
   - [x] Add placeholder text
   - [x] Redesign the homepage to include two select boxes
   - [x] Add submit button
-  - [ ] Stop placeholder text including the current country
   - [x] Figure out if fields are left blank
   - [ ] Show errors if fields are left blank
+  - [ ] Styling
   - [ ] Add relevancy-booster to complete-countries
   - [ ] Tidy up
 - [ ] Rebrand as whatplug.global
@@ -35,6 +35,7 @@
 - [ ] Take another look at Etienne’s localisation data
 - [ ] Sign up for my own Amazon Associates accounts
 - [ ] Check and update the list of adapters
+- [ ] Uncomment the font css
 - [ ] Buy domain whatplug.global
   - [ ] Update or remove CNAME
 - [ ] Set up Google Apps and email
@@ -43,7 +44,10 @@
 - [ ] Go live!
 
 ### Later
+- [ ] Optimise html, css and js
+- [ ] Redesign the pages to show plugs and sockets on separate lines
 - [ ] Set up Amazon Cloudfront CDN
 - [ ] Make voltage work for >1 voltage
-- [ ] Add demonyms
+- [ ] Stop input field placeholder text including the current country
+- [ ] Remove the need for demonyms
 - [ ] Take a look at [Trello](https://trello.com/b/SgejFnT7/what-adapter-do-i-need) for other ideas
