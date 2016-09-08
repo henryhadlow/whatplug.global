@@ -49,9 +49,19 @@
         var destinationURL = destinationOption.attr( "data-destination-url" );
       }
 
-      // Construct the string to navigate to
-      var navigateTo = "/from/" + originURL + "/to/" + destinationURL;
-      window.location.href = navigateTo;
+      // Construct the full URL and navigate to it
+      if ( originURL || destinationURL ) {
+        if ( originURL && destinationURL ) {
+          var navigateTo = "/from/" + originURL + "/to/" + destinationURL;
+        } else if ( originURL ) {
+          var navigateTo = "/from/" + originURL;
+        } else if ( destinationURL ) {
+          var navigateTo = "/to/" + destinationURL;
+        }
+        window.location.href = navigateTo;
+      } else {
+        // Show an error?
+      }
       return false;
     });
   });
