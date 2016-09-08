@@ -3,7 +3,7 @@
 
   {% include head.html %}
 
-  <body class="{{ page.plug-match-situation }}">
+  <body{% if page.plug-match-situation %} class="{{ page.plug-match-situation }}"{% endif %}>
     <main>
       {{ content }}
     </main>
