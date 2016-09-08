@@ -5,12 +5,14 @@
     $('select').selectToAutocomplete();
     $('form').submit(function(){
       formData = $(this).serializeArray();
+      console.log(formData);
 
       function findElement(arr, propName, propValue) {
         for (var i=0; i < arr.length; i++)
           if (arr[i][propName] == propValue)
             return arr[i];
       }
+
       var origin = findElement(formData, "name", "origin");
       var originURL = findElement(formData, "name", "origin-url");
       var destination = findElement(formData, "name", "destination");
@@ -27,40 +29,47 @@
 
       // If the origin is supplied, look up the originURL
       if (origin) {
-        origin = origin["value"];
-        if (origin == "") {
-          // Show an error state
-        }
-        // Look up the origin-url in the select box
+        originValue = origin["value"];
         selectBox = $( this ).find( "select[name='origin']" ),find( "option[name='origin']" );
-        originOption = selectBox.find( "option[value='" + origin + "']" );
+        originOption = selectBox.find( "option[value='" + originValue + "']" );
         var originURL = originOption.attr( "data-origin-url" );
       }
 
       // If the destination is supplied, look up the destinationURL
-      if (destination) {
-        destination = destination["value"];
-        if (destination == "") {
-          // Show an error state
-        }
-        // Look up the destination-url in the select box
+      if (destination && destination != "") {
+        destinationValue = destination["value"];
         selectBox = $( this ).find( "select[name='destination']" );
-        destinationOption = selectBox.find( "option[value='" + destination + "']" );
+        destinationOption = selectBox.find( "option[value='" + destinationValue + "']" );
         var destinationURL = destinationOption.attr( "data-destination-url" );
       }
 
       // Construct the full URL and navigate to it
-      if ( originURL || destinationURL ) {
-        if ( originURL && destinationURL ) {
+      if ( origin && destination ) {
+        if ( originValue === "" && destinationValue === "" ) {
+          console.log( "Throw an error – both fields left blank" );
+        } else if ( originURL && destinationURL ) {
           var navigateTo = "/from/" + originURL + "/to/" + destinationURL;
         } else if ( originURL ) {
           var navigateTo = "/from/" + originURL;
         } else if ( destinationURL ) {
           var navigateTo = "/to/" + destinationURL;
         }
+      } else if ( origin ) {
+        if ( originValue === "" ) {
+          console.log( "Throw an error – origin left blank" );
+        } else if ( originURL && destinationURL ) {
+          var navigateTo = "/from/" + originURL + "/to/" + destinationURL;
+        }
+      } else if ( destination ) {
+        if ( destinationValue === "" ) {
+          console.log( "Throw an error – destination left blank" );
+        } else if ( originURL && destinationURL ) {
+          var navigateTo = "/from/" + originURL + "/to/" + destinationURL;
+        }
+      }
+
+      if ( navigateTo ) {
         window.location.href = navigateTo;
-      } else {
-        // Show an error?
       }
       return false;
     });

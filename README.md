@@ -26,6 +26,7 @@
   - [x] Redesign the homepage to include two select boxes
   - [x] Add submit button
   - [ ] Stop placeholder text including the current country
+  - [x] Figure out if fields are left blank
   - [ ] Show errors if fields are left blank
   - [ ] Add relevancy-booster to complete-countries
   - [ ] Tidy up
