@@ -18,7 +18,7 @@
 ## To do
 
 ### For MVP
-- [ ] Implement type-ahead country selector
+- [x] Implement type-ahead country selector
   - [x] Improve styling
   - [x] Add select box
   - [X] Use js to display select box instead of country list
@@ -28,7 +28,7 @@
   - [x] Figure out if fields are left blank
   - [x] Show errors if fields are left blank
   - [x] Styling
-  - [ ] Add relevancy-booster to complete-countries
+  - [x] Add relevancy-booster to complete-countries
 - [ ] Rebrand as whatplug.global
 - [ ] Make upsell items work with Amazon associates
 - [ ] Take another look at Etienne’s localisation data
