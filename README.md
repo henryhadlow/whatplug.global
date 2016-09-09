@@ -26,10 +26,9 @@
   - [x] Redesign the homepage to include two select boxes
   - [x] Add submit button
   - [x] Figure out if fields are left blank
-  - [ ] Show errors if fields are left blank
-  - [ ] Styling
+  - [x] Show errors if fields are left blank
+  - [x] Styling
   - [ ] Add relevancy-booster to complete-countries
-  - [ ] Tidy up
 - [ ] Rebrand as whatplug.global
 - [ ] Make upsell items work with Amazon associates
 - [ ] Take another look at Etienne’s localisation data

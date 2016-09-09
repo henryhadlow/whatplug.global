@@ -13,13 +13,22 @@ layout: default
   <section class="wrapper">
     <h2>Find out if you need a plug adapter</h2>
     <p>Where are you travelling <strong>from</strong>?</p>
+
     <div class="country-select">
       <form>
         {% include country-select.html name = "origin" %}
         <input type="hidden" name="destination-url" value="{{ page.to.name | to_url }}">
-        <input type="submit" class="button" value="Go">
+
+        <p class="error-message">
+          Please enter where you’re travelling from
+        </p>
+
+        <p>
+          <input type="submit" class="button" value="Go">
+        </p>
       </form>
     </div>
+
     <div class="country-list">
       {% include country-list.html list="origins" %}
     </div>

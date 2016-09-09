@@ -14,9 +14,17 @@ layout: default
     <form>
       <p>Where are you travelling <strong>from</strong>?</p>
       {% include country-select.html name="origin" %}
+
       <p>Where are you travelling <strong>to</strong>?</p>
       {% include country-select.html name="destination" %}
-      <input type="submit" class="button" value="Go">
+
+      <p class="error-message">
+        Please enter where you’re travelling from and/or where you’re travelling to
+      </p>
+
+      <p>
+        <input type="submit" class="button" value="Go">
+      </p>
     </form>
   </section>
 

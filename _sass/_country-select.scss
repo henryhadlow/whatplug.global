@@ -34,19 +34,13 @@
 .ui-autocomplete-input {
   border: 0;
   padding: 8px;
+  box-sizing: border-box;
+  width: 100%;
   margin-top: $unit * 2;
-  width: -webkit-calc(100% - (#{$unit} * 4));
-  width:         calc(100% - (#{$unit} * 4));
   font-size: inherit;
   font-family: inherit;
   font-weight: inherit;
   letter-spacing: 0.05em;
-
-  @include media(desktop) {
-    margin-top: $unit * 3;
-    width: -webkit-calc(100% - (#{$unit}));
-    width:         calc(100% - (#{$unit}));
-  }
 }
 
 /* Layout helpers

@@ -46,7 +46,8 @@
       // Construct the full URL and navigate to it
       if ( origin && destination ) {
         if ( originValue === "" && destinationValue === "" ) {
-          console.log( "Throw an error – both fields left blank" );
+          // Show the error state
+          $( ".error-message" ).show();
         } else if ( originURL && destinationURL ) {
           var navigateTo = "/from/" + originURL + "/to/" + destinationURL;
         } else if ( originURL ) {
@@ -56,13 +57,15 @@
         }
       } else if ( origin ) {
         if ( originValue === "" ) {
-          console.log( "Throw an error – origin left blank" );
+          // Show the error state
+          $( ".error-message" ).show();
         } else if ( originURL && destinationURL ) {
           var navigateTo = "/from/" + originURL + "/to/" + destinationURL;
         }
       } else if ( destination ) {
         if ( destinationValue === "" ) {
-          console.log( "Throw an error – destination left blank" );
+          // Show the error state
+          $( ".error-message" ).show();
         } else if ( originURL && destinationURL ) {
           var navigateTo = "/from/" + originURL + "/to/" + destinationURL;
         }
