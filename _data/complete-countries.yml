@@ -45,6 +45,7 @@
   - I
   voltages:
   - 120
+  relevancy-booster: 0.5
 
 - code: AD
   name: Andorra
@@ -55,6 +56,7 @@
   - 230
   amazon-tld:
   - es
+  relevancy-booster: 0.5
 
 - code: AO
   name: Angola
@@ -69,6 +71,7 @@
   - A
   voltages:
   - 110
+  relevancy-booster: 0.5
 
 - code: AG
   name: Antigua and Barbuda
@@ -77,6 +80,7 @@
   - B
   voltages:
   - 230
+  relevancy-booster: 0.5
 
 - code: AR
   name: Argentina
@@ -101,6 +105,7 @@
   - F
   voltages:
   - 127
+  relevancy-booster: 0.5
 
 - code: AU
   name: Australia
@@ -110,6 +115,7 @@
   - 230
   amazon-tld:
   - com.au
+  relevancy-booster: 1.5
 
 - code: AT
   name: Austria
@@ -155,6 +161,7 @@
   - 220
   amazon-tld:
   - in
+  relevancy-booster: 2
 
 - code: BB
   name: Barbados
@@ -181,6 +188,7 @@
   - 230
   amazon-tld:
   - fr
+  relevancy-booster: 1.5
 
 - code: BZ
   name: Belize
@@ -207,6 +215,7 @@
   - B
   voltages:
   - 120
+  relevancy-booster: 0.5
 
 - code: BT
   name: Bhutan
@@ -255,6 +264,7 @@
   - 220
   amazon-tld:
   - com.br
+  relevancy-booster: 2
 
 - code: VG
   name: British Virgin Islands
@@ -264,6 +274,7 @@
   - B
   voltages:
   - 110
+  relevancy-booster: 0.5
 
 - code: BN
   name: Brunei Darussalam
@@ -360,6 +371,7 @@
   - B
   voltages:
   - 120
+  relevancy-booster: 0.5
 
 - code: CF
   name: Central African Republic
@@ -397,6 +409,7 @@
   - 220
   amazon-tld:
   - cn
+  relevancy-booster: 3.5
 
 - code: CX
   name: Christmas Island
@@ -406,6 +419,7 @@
   - 230
   amazon-tld:
   - com.au
+  relevancy-booster: 0.5
 
 - code: CC
   name: Cocos (Keeling) Islands
@@ -416,6 +430,7 @@
   - 230
   amazon-tld:
   - com.au
+  relevancy-booster: 0.5
 
 - code: CO
   name: Colombia
@@ -453,6 +468,7 @@
   - 240
   amazon-tld:
   - com.au
+  relevancy-booster: 0.5
 
 - code: CR
   name: Costa Rica
@@ -544,6 +560,7 @@
   amazon-tld:
   - co.uk
   - de
+  relevancy-booster: 1.5
 
 - code: DJ
   name: Djibouti
@@ -560,6 +577,7 @@
   - G
   voltages:
   - 230
+  relevancy-booster: 0.5
 
 - code: DO
   name: Dominican Republic
@@ -585,6 +603,7 @@
   - F
   voltages:
   - 220
+  relevancy-booster: 1.5
 
 - code: SV
   name: El Salvador
@@ -639,6 +658,7 @@
   - 240
   alternative-spellings:
   - Malvinas
+  relevancy-booster: 0.5
 
 - code: FO
   name: Faroe Islands
@@ -652,6 +672,7 @@
   amazon-tld:
   - co.uk
   - de
+  relevancy-booster: 0.5
 
 - code: FM
   name: Federated States of Micronesia
@@ -693,6 +714,7 @@
   - 230
   amazon-tld:
   - fr
+  relevancy-booster: 2.5
 
 - code: GF
   name: French Guiana
@@ -736,6 +758,7 @@
   - 230
   amazon-tld:
   - de
+  relevancy-booster: 3
 
 - code: GH
   name: Ghana
@@ -754,6 +777,7 @@
   - 240
   amazon-tld:
   - co.uk
+  relevancy-booster: 0.5
 
 - code: GR
   name: Greece
@@ -765,6 +789,7 @@
   amazon-tld:
   - co.uk
   - de
+  relevancy-booster: 1.5
 
 - code: GL
   name: Greenland
@@ -778,6 +803,7 @@
   amazon-tld:
   - co.uk
   - de
+  relevancy-booster: 0.5
 
 - code: GD
   name: Grenada
@@ -821,6 +847,7 @@
   - Channel Islands
   amazon-tld:
   - co.uk
+  relevancy-booster: 0.5
 
 - code: GN
   name: Guinea
@@ -916,6 +943,7 @@
   - 230
   amazon-tld:
   - in
+  relevancy-booster: 3
 
 - code: ID
   name: Indonesia
@@ -925,6 +953,7 @@
   voltages:
   - 220
   - 110
+  relevancy-booster: 2
 
 - code: IR
   name: Iran
@@ -951,6 +980,7 @@
   - 230
   amazon-tld:
   - co.uk
+  relevancy-booster: 1.2
 
 - code: IM
   name: Isle of Man
@@ -962,6 +992,7 @@
   - 240
   amazon-tld:
   - co.uk
+  relevancy-booster: 0.5
 
 - code: IL
   name: Israel
@@ -982,6 +1013,7 @@
   - 230
   amazon-tld:
   - it
+  relevancy-booster: 2
 
 - code: JM
   name: Jamaica
@@ -1000,6 +1032,7 @@
   - 100
   amazon-tld:
   - co.jp
+  relevancy-booster: 2.5
 
 - code: JE
   name: Jersey
@@ -1011,6 +1044,7 @@
   - Channel Islands
   amazon-tld:
   - co.uk
+  relevancy-booster: 0.5
 
 - code: JO
   name: Jordan
@@ -1281,6 +1315,7 @@
   - 127
   amazon-tld:
   - com.mx
+  relevancy-booster: 1.5
 
 - code: MD
   name: Moldova
@@ -1329,6 +1364,7 @@
   - B
   voltages:
   - 230
+  relevancy-booster: 0.5
 
 - code: MA
   name: Morocco
@@ -1372,6 +1408,7 @@
   - I
   voltages:
   - 240
+  relevancy-booster: 0.5
 
 - code: NP
   name: Nepal
@@ -1396,6 +1433,7 @@
   - Holland
   amazon-tld:
   - nl
+  relevancy-booster: 1.5
 
 - code: NC
   name: New Caledonia
@@ -1404,6 +1442,7 @@
   - F
   voltages:
   - 220
+  relevancy-booster: 0.5
 
 - code: NZ
   name: New Zealand
@@ -1441,6 +1480,7 @@
   - G
   voltages:
   - 230
+  relevancy-booster: 1.5
 
 - code: NU
   name: Niue
@@ -1450,6 +1490,7 @@
   - 230
   amazon-tld:
   - com.au
+  relevancy-booster: 0.5
 
 - code: NF
   name: Norfolk Island
@@ -1459,6 +1500,7 @@
   - 230
   amazon-tld:
   - com.au
+  relevancy-booster: 0.5
 
 - code: KP
   name: North Korea
@@ -1492,6 +1534,7 @@
   amazon-tld:
   - co.uk
   - de
+  relevancy-booster: 1.5
 
 - code: OM
   name: Oman
@@ -1510,6 +1553,7 @@
   - M
   voltages:
   - 230
+  relevancy-booster: 2
 
 - code: PW
   name: Palau
@@ -1518,6 +1562,7 @@
   - B
   voltages:
   - 120
+  relevancy-booster: 0.5
 
 - code: PA
   name: Panama
@@ -1580,6 +1625,7 @@
   - 230
   amazon-tld:
   - de
+  relevancy-booster: 1.25
 
 - code: PT
   name: Portugal
@@ -1590,6 +1636,7 @@
   - 230
   amazon-tld:
   - es
+  relevancy-booster: 1.5
 
 - code: PR
   name: Puerto Rico
@@ -1637,6 +1684,7 @@
   - Russian Federation
   amazon-tld:
   - de
+  relevancy-booster: 2.5
 
 - code: RW
   name: Rwanda
@@ -1754,6 +1802,7 @@
   - G
   voltages:
   - 240
+  relevancy-booster: 0.5
 
 - code: SL
   name: Sierra Leone
@@ -1827,6 +1876,7 @@
   - 220
   alternative-spellings:
   - Republic of Korea
+  relevancy-booster: 1.5
 
 - code: ES
   name: Spain
@@ -1837,6 +1887,7 @@
   - 230
   amazon-tld:
   - es
+  relevancy-booster: 2
 
 - code: LK
   name: Sri Lanka
@@ -1894,6 +1945,7 @@
   amazon-tld:
   - co.uk
   - de
+  relevancy-booster: 1.5
 
 - code: CH
   name: Switzerland
@@ -1906,6 +1958,7 @@
   - de
   - fr
   - it
+  relevancy-booster: 1.5
 
 - code: SY
   name: Syria
@@ -1978,6 +2031,7 @@
   - 230
   amazon-tld:
   - com.au
+  relevancy-booster: 0.5
 
 - code: TO
   name: Tonga
@@ -2027,6 +2081,7 @@
   - B
   voltages:
   - 120
+  relevancy-booster: 0.5
 
 - code: TV
   name: Tuvalu
@@ -2081,6 +2136,7 @@
   - Ulster
   amazon-tld:
   - co.uk
+  relevancy-booster: 2.5
 
 - code: US
   name: USA
@@ -2093,6 +2149,7 @@
   alternative-spellings:
   - United States of America
   - America
+  relevancy-booster: 3.5
 
 - code: VI
   name: US Virgin Islands
@@ -2102,6 +2159,7 @@
   - B
   voltages:
   - 110
+  relevancy-booster: 0.5
 
 - code: UY
   name: Uruguay
