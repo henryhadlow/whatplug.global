@@ -18,19 +18,35 @@
 ## To do
 
 ### For MVP
-- [ ] Implement type-ahead country selector
-- [ ] Make upsell items work with Amazon associates
+- [x] Implement type-ahead country selector
+  - [x] Improve styling
+  - [x] Add select box
+  - [X] Use js to display select box instead of country list
+  - [x] Add placeholder text
+  - [x] Redesign the homepage to include two select boxes
+  - [x] Add submit button
+  - [x] Figure out if fields are left blank
+  - [x] Show errors if fields are left blank
+  - [x] Styling
+  - [x] Add relevancy-booster to complete-countries
 - [ ] Rebrand as whatplug.global
+- [ ] Make upsell items work with Amazon associates
 - [ ] Take another look at Etienne’s localisation data
 - [ ] Sign up for my own Amazon Associates accounts
 - [ ] Check and update the list of adapters
+- [ ] Uncomment the font css
 - [ ] Buy domain whatplug.global
+  - [ ] Update or remove CNAME
 - [ ] Set up Google Apps and email
 - [ ] Set up DNS
 - [ ] Set up hosting with Amazon S3
 - [ ] Go live!
 
 ### Later
+- [ ] Optimise html, css and js
+- [ ] Redesign the pages to show plugs and sockets on separate lines
 - [ ] Set up Amazon Cloudfront CDN
 - [ ] Make voltage work for >1 voltage
+- [ ] Stop input field placeholder text including the current country
+- [ ] Remove the need for demonyms
 - [ ] Take a look at [Trello](https://trello.com/b/SgejFnT7/what-adapter-do-i-need) for other ideas

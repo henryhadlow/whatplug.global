@@ -5,33 +5,6 @@
 <section class="electricals dragscroll">
   <div class="electricals-inner wrapper">
 
-    {% if page.from.plugs %}
-      <div class="plugs {% case page.from.plugs.size %}
-          {% when 1 %}one
-          {% when 2 %}two
-          {% when 3 %}three
-          {% when 4 %}four
-          {% when 5 %}five
-          {% when 6 %}six
-          {% when 7 %}seven {% endcase %}">
-        {% if headlines %}
-          <h2>{{ page.from.name }} plugs
-            {% for voltage in page.from.voltages %}
-              <span class="voltage">{{ voltage }}V</span>
-            {% endfor %}
-          </h2>
-        {% endif %}
-        <ul>
-          {% for plug in page.from.plugs %}
-            <li class="plug">
-              <p class="type">Type {{ plug }}</p>
-              {% include plugs/plug-{{ plug | downcase }}.svg %}
-            </li>
-          {% endfor %}
-        </ul>
-      </div>
-    {% endif %}
-
     {% if page.to.plugs %}
       <div class="sockets {% case page.to.plugs.size %}
           {% when 1 %}one
@@ -43,7 +16,7 @@
           {% when 7 %}seven {% endcase %}">
         {% if headlines %}
           <h2>
-            {{ page.to.name }} sockets
+            Sockets in {{ page.to.name }}
             {% for voltage in page.to.voltages %}
               <span class="voltage">{{ voltage }}V</span>
             {% endfor %}
@@ -54,6 +27,33 @@
             <li class="socket">
               <p class="type">Type {{ plug }}</p>
               {% include sockets/socket-{{ plug | downcase }}.svg %}
+            </li>
+          {% endfor %}
+        </ul>
+      </div>
+    {% endif %}
+
+    {% if page.from.plugs %}
+      <div class="plugs {% case page.from.plugs.size %}
+          {% when 1 %}one
+          {% when 2 %}two
+          {% when 3 %}three
+          {% when 4 %}four
+          {% when 5 %}five
+          {% when 6 %}six
+          {% when 7 %}seven {% endcase %}">
+        {% if headlines %}
+          <h2>Plugs in {{ page.from.name }}
+            {% for voltage in page.from.voltages %}
+              <span class="voltage">{{ voltage }}V</span>
+            {% endfor %}
+          </h2>
+        {% endif %}
+        <ul>
+          {% for plug in page.from.plugs %}
+            <li class="plug">
+              <p class="type">Type {{ plug }}</p>
+              {% include plugs/plug-{{ plug | downcase }}.svg %}
             </li>
           {% endfor %}
         </ul>

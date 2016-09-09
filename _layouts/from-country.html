@@ -4,12 +4,36 @@ layout: default
 
 <div class="lede">
   <section class="headline wrapper">
-    <h1>Where are you travelling to?</h1>
+    <h1>Plugs in {{ page.from.determiner }} {{ page.from.name }} look like&nbsp;this</h1>
   </section>
-  {% include destinations.html %}
+  {% include electricals.html %}
 </div>
 
 <div class="secondary">
+  <section class="wrapper">
+    <h2>Find out if you need a plug adapter</h2>
+    <p>Where are you travelling <strong>to</strong>?</p>
+
+    <div class="country-select">
+      <form>
+        <input type="hidden" name="origin-url" value="{{ page.from.name | to_url }}">
+        {% include country-select.html name = "destination" %}
+
+        <p class="error-message">
+          Please enter where you’re travelling to
+        </p>
+
+        <p>
+          <input type="submit" class="button" value="Go">
+        </p>
+      </form>
+    </div>
+
+    <div class="country-list">
+      {% include country-list.html list="destinations" %}
+    </div>
+  </section>
+
   {% assign upsell = site.data.upsells | sample %}
   {% include upsell.html %}
 </div>

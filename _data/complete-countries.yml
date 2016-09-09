@@ -5,6 +5,22 @@
   - F
   voltages:
   - 220
+  alternative-spellings:
+  - افغانستان
+
+- code: AX
+  name: Åland Islands
+  determiner: the
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+  alternative-spellings:
+  - Aaland
+  - Aland
+  - Landskapet Åland
+  relevancy-booster: 0.5
 
 - code: AL
   name: Albania
@@ -21,6 +37,8 @@
   - F
   voltages:
   - 230
+  alternative-spellings:
+  - الجزائر
 
 - code: AS
   name: American Samoa
@@ -31,6 +49,7 @@
   - I
   voltages:
   - 120
+  relevancy-booster: 0.5
 
 - code: AD
   name: Andorra
@@ -41,6 +60,7 @@
   - 230
   amazon-tld:
   - es
+  relevancy-booster: 0.5
 
 - code: AO
   name: Angola
@@ -55,6 +75,7 @@
   - A
   voltages:
   - 110
+  relevancy-booster: 0.5
 
 - code: AG
   name: Antigua and Barbuda
@@ -63,6 +84,7 @@
   - B
   voltages:
   - 230
+  relevancy-booster: 0.5
 
 - code: AR
   name: Argentina
@@ -78,6 +100,8 @@
   - F
   voltages:
   - 230
+  alternative-spellings:
+  - Հայաստան
 
 - code: AW
   name: Aruba
@@ -87,6 +111,7 @@
   - F
   voltages:
   - 127
+  relevancy-booster: 0.5
 
 - code: AU
   name: Australia
@@ -96,6 +121,7 @@
   - 230
   amazon-tld:
   - com.au
+  relevancy-booster: 1.5
 
 - code: AT
   name: Austria
@@ -106,6 +132,10 @@
   - 230
   amazon-tld:
   - de
+  alternative-spellings:
+  - Österreich
+  - Osterreich
+  - Oesterreich
 
 - code: AZ
   name: Azerbaijan
@@ -129,6 +159,8 @@
   - G
   voltages:
   - 230
+  alternative-spellings:
+  - البحرين
 
 - code: BD
   name: Bangladesh
@@ -141,6 +173,9 @@
   - 220
   amazon-tld:
   - in
+  relevancy-booster: 2
+  alternative-spellings:
+  - বাংলাদেশ
 
 - code: BB
   name: Barbados
@@ -157,6 +192,8 @@
   - F
   voltages:
   - 220
+  alternative-spellings:
+  - Беларусь
 
 - code: BE
   name: Belgium
@@ -167,6 +204,12 @@
   - 230
   amazon-tld:
   - fr
+  relevancy-booster: 1.5
+  alternative-spellings:
+  - België
+  - Belgie
+  - Belgien
+  - Belgique
 
 - code: BZ
   name: Belize
@@ -193,6 +236,7 @@
   - B
   voltages:
   - 120
+  relevancy-booster: 0.5
 
 - code: BT
   name: Bhutan
@@ -204,6 +248,8 @@
   - M
   voltages:
   - 230
+  alternative-spellings:
+  - भूटान
 
 - code: BO
   name: Bolivia
@@ -214,21 +260,6 @@
   - 115
   - 230
 
-- code: BQ
-  name: Caribbean Netherlands
-  plugs:
-  - A
-  - B
-  - C
-  - F
-  voltages:
-  - 127
-  alternative-spellings:
-  - Bonaire
-  - Sint Eustatius
-  - Saba
-  - Caribisch Nederland
-
 - code: BA
   name: Bosnia and Herzegovina
   plugs:
@@ -236,6 +267,10 @@
   - F
   voltages:
   - 230
+  alternative-spellings:
+  - BiH
+  - Bosna i Hercegovina
+  - Босна и Херцеговина
 
 - code: BW
   name: Botswana
@@ -256,6 +291,9 @@
   - 220
   amazon-tld:
   - com.br
+  relevancy-booster: 2
+  alternative-spellings:
+  - Brasil
 
 - code: VG
   name: British Virgin Islands
@@ -265,6 +303,7 @@
   - B
   voltages:
   - 110
+  relevancy-booster: 0.5
 
 - code: BN
   name: Brunei Darussalam
@@ -282,6 +321,8 @@
   - 230
   amazon-tld:
   - de
+  alternative-spellings:
+  - България
 
 - code: BF
   name: Burkina Faso
@@ -317,6 +358,8 @@
   - G
   voltages:
   - 230
+  alternative-spellings:
+  - កម្ពុជា
 
 - code: CM
   name: Cameroon
@@ -335,6 +378,24 @@
   - 120
   amazon-tld:
   - ca
+  relevancy-booster: 2
+
+- code: BQ
+  name: Caribbean Netherlands
+  determiner: the
+  plugs:
+  - A
+  - B
+  - C
+  - F
+  voltages:
+  - 127
+  alternative-spellings:
+  - Bonaire
+  - Sint Eustatius
+  - Saba
+  - Caribisch Nederland
+  relevancy-booster: 0.5
 
 - code: KY
   name: Cayman Islands
@@ -343,6 +404,7 @@
   - B
   voltages:
   - 120
+  relevancy-booster: 0.5
 
 - code: CF
   name: Central African Republic
@@ -361,6 +423,9 @@
   - F
   voltages:
   - 220
+  alternative-spellings:
+  - تشاد‎
+  - Tchad
 
 - code: CL
   name: Chile
@@ -380,6 +445,7 @@
   - 220
   amazon-tld:
   - cn
+  relevancy-booster: 3.5
 
 - code: CX
   name: Christmas Island
@@ -389,6 +455,7 @@
   - 230
   amazon-tld:
   - com.au
+  relevancy-booster: 0.5
 
 - code: CC
   name: Cocos (Keeling) Islands
@@ -399,6 +466,7 @@
   - 230
   amazon-tld:
   - com.au
+  relevancy-booster: 0.5
 
 - code: CO
   name: Colombia
@@ -415,6 +483,8 @@
   - E
   voltages:
   - 220
+  alternative-spellings:
+  - جزر القمر
 
 - code: CG
   name: Republic of the Congo
@@ -427,6 +497,7 @@
   alternative-spellings:
   - Congo Republic
   - Congo Brazzaville
+  - Repubilika ya Kongo
 
 - code: CK
   name: Cook Islands
@@ -436,6 +507,7 @@
   - 240
   amazon-tld:
   - com.au
+  relevancy-booster: 0.5
 
 - code: CR
   name: Costa Rica
@@ -452,6 +524,8 @@
   - E
   voltages:
   - 230
+  alternative-spellings:
+  - Cote dIvoire
 
 - code: HR
   name: Croatia
@@ -462,6 +536,8 @@
   - 230
   amazon-tld:
   - de
+  alternative-spellings:
+  - Hrvatska
 
 - code: CU
   name: Cuba
@@ -480,6 +556,8 @@
   - F
   voltages:
   - 127
+  alternative-spellings:
+  - Curacao
 
 - code: CY
   name: Cyprus
@@ -489,6 +567,10 @@
   - 240
   amazon-tld:
   - co.uk
+  alternative-spellings:
+  - Κύπρος
+  - Kýpros
+  - Kıbrıs
 
 - code: CZ
   name: Czech Republic
@@ -499,6 +581,9 @@
   - 230
   amazon-tld:
   - de
+  alternative-spellings:
+  - Česká
+  - Ceska
 
 - code: CD
   name: Democratic Republic of Congo
@@ -527,6 +612,9 @@
   amazon-tld:
   - co.uk
   - de
+  relevancy-booster: 1.5
+  alternative-spellings:
+  - Danmark
 
 - code: DJ
   name: Djibouti
@@ -535,6 +623,10 @@
   - E
   voltages:
   - 220
+  alternative-spellings:
+  - جيبوتي‎
+  - Jabuuti
+  - Gabuuti
 
 - code: DM
   name: Dominica
@@ -543,6 +635,9 @@
   - G
   voltages:
   - 230
+  relevancy-booster: 0.5
+  alternative-spellings:
+  - Dominique
 
 - code: DO
   name: Dominican Republic
@@ -568,6 +663,7 @@
   - F
   voltages:
   - 220
+  relevancy-booster: 1.5
 
 - code: SV
   name: El Salvador
@@ -592,6 +688,9 @@
   - L
   voltages:
   - 230
+  alternative-spellings:
+  - إرتريا
+  - ኤርትራ
 
 - code: EE
   name: Estonia
@@ -602,6 +701,8 @@
   - 230
   amazon-tld:
   - de
+  alternative-spellings:
+  - Eesti
 
 - code: ET
   name: Ethiopia
@@ -612,6 +713,8 @@
   - L
   voltages:
   - 220
+  alternative-spellings:
+  - ኢትዮጵያ
 
 - code: FK
   name: Falkland Islands
@@ -622,6 +725,7 @@
   - 240
   alternative-spellings:
   - Malvinas
+  relevancy-booster: 0.5
 
 - code: FO
   name: Faroe Islands
@@ -635,6 +739,10 @@
   amazon-tld:
   - co.uk
   - de
+  relevancy-booster: 0.5
+  alternative-spellings:
+  - Føroyar
+  - Færøerne
 
 - code: FM
   name: Federated States of Micronesia
@@ -655,6 +763,9 @@
   - 240
   amazon-tld:
   - com.au
+  alternative-spellings:
+  - Viti
+  - फ़िजी
 
 - code: FI
   name: Finland
@@ -666,6 +777,8 @@
   amazon-tld:
   - co.uk
   - de
+  alternative-spellings:
+  - Suomi
 
 - code: FR
   name: France
@@ -676,6 +789,9 @@
   - 230
   amazon-tld:
   - fr
+  relevancy-booster: 2.5
+  alternative-spellings:
+  - République française
 
 - code: GF
   name: French Guiana
@@ -685,6 +801,18 @@
   - E
   voltages:
   - 220
+  alternative-spellings:
+  - Guiana française
+
+- code: PF
+  name: French Polynesia
+  plugs:
+  - C
+  - E
+  voltages:
+  - 220
+  alternative-spellings:
+  - Polynésie française
 
 - code: GA
   name: Gabon
@@ -692,6 +820,8 @@
   - C
   voltages:
   - 220
+  alternative-spellings:
+  - République Gabonaise
 
 - code: GM
   name: Gambia
@@ -709,6 +839,8 @@
   - 220
   amazon-tld:
   - de
+  alternative-spellings:
+  - საქართველო
 
 - code: DE
   name: Germany
@@ -719,6 +851,9 @@
   - 230
   amazon-tld:
   - de
+  relevancy-booster: 3
+  alternative-spellings:
+  - Bundesrepublik Deutschland
 
 - code: GH
   name: Ghana
@@ -737,6 +872,7 @@
   - 240
   amazon-tld:
   - co.uk
+  relevancy-booster: 0.5
 
 - code: GR
   name: Greece
@@ -748,6 +884,9 @@
   amazon-tld:
   - co.uk
   - de
+  relevancy-booster: 1.5
+  alternative-spellings:
+  - Ελλάδα
 
 - code: GL
   name: Greenland
@@ -761,6 +900,9 @@
   amazon-tld:
   - co.uk
   - de
+  relevancy-booster: 0.5
+  alternative-spellings:
+  - grønland
 
 - code: GD
   name: Grenada
@@ -804,6 +946,7 @@
   - Channel Islands
   amazon-tld:
   - co.uk
+  relevancy-booster: 0.5
 
 - code: GN
   name: Guinea
@@ -847,6 +990,19 @@
   voltages:
   - 110
 
+- code: VA
+  name: Holy See (The Vatican)
+  determiner: the
+  plugs:
+  - C
+  - F
+  - L
+  voltages:
+  - 230
+  amazon-tld:
+  - it
+  relevancy-booster: 0.5
+
 - code: HK
   name: Hong Kong
   plugs:
@@ -854,6 +1010,8 @@
   - G
   voltages:
   - 220
+  alternative-spellings:
+  - 香港
 
 - code: HU
   name: Hungary
@@ -864,6 +1022,8 @@
   - 230
   amazon-tld:
   - de
+  alternative-spellings:
+  - Magyarország
 
 - code: IS
   name: Iceland
@@ -875,6 +1035,8 @@
   amazon-tld:
   - co.uk
   - de
+  alternative-spellings:
+  - Island
 
 - code: IN
   name: India
@@ -886,6 +1048,11 @@
   - 230
   amazon-tld:
   - in
+  relevancy-booster: 3
+  alternative-spellings:
+  - भारत
+  - गणराज्य
+  - Hindustan
 
 - code: ID
   name: Indonesia
@@ -895,6 +1062,7 @@
   voltages:
   - 220
   - 110
+  relevancy-booster: 2
 
 - code: IR
   name: Iran
@@ -903,6 +1071,9 @@
   - F
   voltages:
   - 220
+  alternative-spellings:
+  - Islamic Republic of Iran
+  - ایران
 
 - code: IQ
   name: Iraq
@@ -912,6 +1083,8 @@
   - G
   voltages:
   - 230
+  alternative-spellings:
+  - العراق‎
 
 - code: IE
   name: Ireland
@@ -921,6 +1094,9 @@
   - 230
   amazon-tld:
   - co.uk
+  relevancy-booster: 1.2
+  alternative-spellings:
+  - Éire
 
 - code: IM
   name: Isle of Man
@@ -932,6 +1108,7 @@
   - 240
   amazon-tld:
   - co.uk
+  relevancy-booster: 0.5
 
 - code: IL
   name: Israel
@@ -941,6 +1118,9 @@
   - M
   voltages:
   - 230
+  alternative-spellings:
+  - إسرائيل
+  - ישראל
 
 - code: IT
   name: Italy
@@ -952,6 +1132,9 @@
   - 230
   amazon-tld:
   - it
+  relevancy-booster: 2
+  alternative-spellings:
+  - Italia
 
 - code: JM
   name: Jamaica
@@ -970,6 +1153,11 @@
   - 100
   amazon-tld:
   - co.jp
+  relevancy-booster: 2.5
+  alternative-spellings:
+  - Nippon
+  - Nihon
+  - 日本
 
 - code: JE
   name: Jersey
@@ -981,6 +1169,7 @@
   - Channel Islands
   amazon-tld:
   - co.uk
+  relevancy-booster: 0.5
 
 - code: JO
   name: Jordan
@@ -993,6 +1182,8 @@
   - J
   voltages:
   - 230
+  alternative-spellings:
+  - الأردن
 
 - code: KZ
   name: Kazakhstan
@@ -1001,6 +1192,9 @@
   - F
   voltages:
   - 220
+  alternative-spellings:
+  - Қазақстан
+  - Казахстан
 
 - code: KE
   name: Kenya
@@ -1023,6 +1217,8 @@
   - G
   voltages:
   - 240
+  alternative-spellings:
+  - الكويت
 
 - code: KG
   name: Kyrgyzstan
@@ -1031,6 +1227,8 @@
   - F
   voltages:
   - 220
+  alternative-spellings:
+  - Кыргызстан
 
 - code: LA
   name: Laos
@@ -1055,6 +1253,8 @@
   - 230
   amazon-tld:
   - de
+  alternative-spellings:
+  - Latvija
 
 - code: LB
   name: Lebanon
@@ -1066,6 +1266,8 @@
   - G
   voltages:
   - 220
+  alternative-spellings:
+  - لبنان
 
 - code: LS
   name: Lesotho
@@ -1096,6 +1298,9 @@
   voltages:
   - 127
   - 230
+  alternative-spellings:
+  - Libyan Arab Jamahiriya
+  - ليبيا
 
 - code: LI
   name: Liechtenstein
@@ -1116,6 +1321,8 @@
   - 220
   amazon-tld:
   - de
+  alternative-spellings:
+  - Lietuva
 
 - code: LU
   name: Luxembourg
@@ -1147,6 +1354,9 @@
   - 230
   amazon-tld:
   - it
+  alternative-spellings:
+  - Former Yugoslav Republic of Macedonia
+  - Македонија
 
 - code: MG
   name: Madagascar
@@ -1159,6 +1369,8 @@
   voltages:
   - 127
   - 220
+  alternative-spellings:
+  - Madagasikara
 
 - code: MW
   name: Malawi
@@ -1208,6 +1420,16 @@
   amazon-tld:
   - it
 
+- code: MH
+  name: Marshall Islands
+  determiner: the
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+  relevancy-booster: 0.5
+
 - code: MQ
   name: Martinique
   plugs:
@@ -1223,6 +1445,8 @@
   - C
   voltages:
   - 220
+  alternative-spellings:
+  - الموريتانية
 
 - code: MU
   name: Mauritius
@@ -1241,6 +1465,9 @@
   - 127
   amazon-tld:
   - com.mx
+  relevancy-booster: 1.5
+  alternative-spellings:
+  - Mexicanos
 
 - code: MD
   name: Moldova
@@ -1271,6 +1498,11 @@
   - E
   voltages:
   - 220
+  alternative-spellings:
+  - Mongγol
+  - ulus
+  - Монгол
+  - улс
 
 - code: ME
   name: Montenegro
@@ -1289,6 +1521,7 @@
   - B
   voltages:
   - 230
+  relevancy-booster: 0.5
 
 - code: MA
   name: Morocco
@@ -1298,6 +1531,8 @@
   voltages:
   - 127
   - 220
+  alternative-spellings:
+  - المغرب
 
 - code: MZ
   name: Mozambique
@@ -1307,6 +1542,8 @@
   - M
   voltages:
   - 220
+  alternative-spellings:
+  - Moçambique
 
 - code: MM
   name: Myanmar
@@ -1325,6 +1562,8 @@
   - M
   voltages:
   - 220
+  alternative-spellings:
+  - Namibië
 
 - code: NR
   name: Nauru
@@ -1332,6 +1571,9 @@
   - I
   voltages:
   - 240
+  relevancy-booster: 0.5
+  alternative-spellings:
+  - Naoero
 
 - code: NP
   name: Nepal
@@ -1343,6 +1585,8 @@
   - 230
   amazon-tld:
   - in
+  alternative-spellings:
+  - नेपाल
 
 - code: NL
   name: Netherlands
@@ -1354,8 +1598,10 @@
   - 230
   alternative-spellings:
   - Holland
+  - Nederland
   amazon-tld:
   - nl
+  relevancy-booster: 1.5
 
 - code: NC
   name: New Caledonia
@@ -1364,6 +1610,7 @@
   - F
   voltages:
   - 220
+  relevancy-booster: 0.5
 
 - code: NZ
   name: New Zealand
@@ -1373,6 +1620,8 @@
   - 230
   amazon-tld:
   - com.au
+  alternative-spellings:
+  - Aotearoa
 
 - code: NI
   name: Nicaragua
@@ -1393,6 +1642,8 @@
   - F
   voltages:
   - 220
+  alternative-spellings:
+  - Nijar
 
 - code: NG
   name: Nigeria
@@ -1401,6 +1652,10 @@
   - G
   voltages:
   - 230
+  relevancy-booster: 1.5
+  alternative-spellings:
+  - Nijeriya
+  - Naíjíríà
 
 - code: NU
   name: Niue
@@ -1410,6 +1665,7 @@
   - 230
   amazon-tld:
   - com.au
+  relevancy-booster: 0.5
 
 - code: NF
   name: Norfolk Island
@@ -1419,6 +1675,7 @@
   - 230
   amazon-tld:
   - com.au
+  relevancy-booster: 0.5
 
 - code: KP
   name: North Korea
@@ -1432,6 +1689,16 @@
   alternative-spellings:
   - Democratic People's Republic of Korea
 
+- code: MP
+  name: Northern Mariana Islands
+  determiner: the
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+  relevancy-booster: 0.5
+
 - code: NO
   name: Norway
   plugs:
@@ -1442,6 +1709,10 @@
   amazon-tld:
   - co.uk
   - de
+  relevancy-booster: 1.5
+  alternative-spellings:
+  - Norge
+  - Noreg
 
 - code: OM
   name: Oman
@@ -1450,6 +1721,8 @@
   - G
   voltages:
   - 240
+  alternative-spellings:
+  - عمان
 
 - code: PK
   name: Pakistan
@@ -1460,6 +1733,9 @@
   - M
   voltages:
   - 230
+  relevancy-booster: 2
+  alternative-spellings:
+  - پاکستان
 
 - code: PW
   name: Palau
@@ -1468,6 +1744,20 @@
   - B
   voltages:
   - 120
+  relevancy-booster: 0.5
+
+- code: PS
+  name: Palestine
+  plugs:
+  - C
+  - H
+  - M
+  voltages:
+  - 230
+  relevancy-booster: 0.5
+  alternative-spellings:
+  - پاکستان
+  - Palestinian Territory, Occupied
 
 - code: PA
   name: Panama
@@ -1509,6 +1799,19 @@
   - C
   voltages:
   - 220
+  relevancy-booster: 1.5
+  alternative-spellings:
+  - Pilipinas
+
+- code: PN
+  name: Pitcairn
+  plugs:
+  - I
+  voltages:
+  - 230
+  amazon-tld:
+  - com.au
+  relevancy-booster: 0.5
 
 - code: PL
   name: Poland
@@ -1519,6 +1822,9 @@
   - 230
   amazon-tld:
   - de
+  relevancy-booster: 1.25
+  alternative-spellings:
+  - Polska
 
 - code: PT
   name: Portugal
@@ -1529,6 +1835,9 @@
   - 230
   amazon-tld:
   - es
+  relevancy-booster: 1.5
+  alternative-spellings:
+  - Portuguesa
 
 - code: PR
   name: Puerto Rico
@@ -1545,6 +1854,8 @@
   - G
   voltages:
   - 240
+  alternative-spellings:
+  - قطر
 
 - code: RE
   name: Réunion
@@ -1554,6 +1865,8 @@
   - 220
   amazon-tld:
   - fr
+  alternative-spellings:
+  - Reunion
 
 - code: RO
   name: Romania
@@ -1564,6 +1877,10 @@
   - 230
   amazon-tld:
   - de
+  alternative-spellings:
+  - Rumania
+  - Roumania
+  - România
 
 - code: RU
   name: Russia
@@ -1574,8 +1891,12 @@
   - 220
   alternative-spellings:
   - Russian Federation
+  - Rossiya
+  - Российская
+  - Россия
   amazon-tld:
   - de
+  relevancy-booster: 2.5
 
 - code: RW
   name: Rwanda
@@ -1585,8 +1906,17 @@
   voltages:
   - 230
 
+- code: BL
+  name: Saint Barthélemy
+  plugs:
+  - E
+  voltages:
+  - 220
+  alternative-spellings:
+  - St. Barthelemy
+
 - code: KN
-  name: St Kitts and Nevis
+  name: Saint Kitts and Nevis
   plugs:
   - A
   - B
@@ -1595,19 +1925,19 @@
   voltages:
   - 230
   alternative-spellings:
-  - Saint Kitts and Nevis
+  - St. Kitts and Nevis
 
 - code: LC
-  name: St Lucia
+  name: Saint Lucia
   plugs:
   - G
   voltages:
   - 240
   alternative-spellings:
-  - Saint Lucia
+  - St. Lucia
 
 - code: MF
-  name: St Martin
+  name: Saint Martin
   plugs:
   - A
   - B
@@ -1617,10 +1947,19 @@
   - 110
   - 220
   alternative-spellings:
-  - Saint Martin
+  - St. Martin
+
+- code: PM
+  name: Saint Pierre and Miquelon
+  plugs:
+  - E
+  voltages:
+  - 230
+  alternative-spellings:
+  - St. Pierre and Miquelon
 
 - code: VC
-  name: St Vincent and the Grenadines
+  name: Saint Vincent and the Grenadines
   plugs:
   - A
   - C
@@ -1631,7 +1970,7 @@
   voltages:
   - 230
   alternative-spellings:
-  - Saint Vincent and the Grenadines
+  - St. Vincent and the Grenadines
 
 - code: WS
   name: Samoa
@@ -1650,6 +1989,8 @@
   - 230
   amazon-tld:
   - it
+  alternative-spellings:
+  - RSM Repubblica
 
 - code: ST
   name: São Tomé and Príncipe
@@ -1666,6 +2007,8 @@
   voltages:
   - 127
   - 220
+  alternative-spellings:
+  - السعودية
 
 - code: SN
   name: Senegal
@@ -1676,6 +2019,8 @@
   - K
   voltages:
   - 230
+  alternative-spellings:
+  - Sénégal
 
 - code: RS
   name: Serbia
@@ -1686,6 +2031,9 @@
   - 230
   amazon-tld:
   - de
+  alternative-spellings:
+  - Србија
+  - Srbija
 
 - code: SC
   name: Seychelles
@@ -1693,6 +2041,7 @@
   - G
   voltages:
   - 240
+  relevancy-booster: 0.5
 
 - code: SL
   name: Sierra Leone
@@ -1710,6 +2059,11 @@
   - M
   voltages:
   - 230
+  alternative-spellings:
+  - Singapura
+  - சிங்கப்பூர்
+  - குடியரசு
+  - 新加坡共和国
 
 - code: SK
   name: Slovakia
@@ -1720,6 +2074,9 @@
   - 230
   amazon-tld:
   - de
+  alternative-spellings:
+  - Slovenská
+  - Slovensko
 
 - code: SI
   name: Slovenia
@@ -1730,6 +2087,8 @@
   - 230
   amazon-tld:
   - de
+  alternative-spellings:
+  - Slovenija
 
 - code: SB
   name: Solomon Islands
@@ -1746,6 +2105,8 @@
   - C
   voltages:
   - 220
+  alternative-spellings:
+  - الصومال
 
 - code: ZA
   name: South Africa
@@ -1756,6 +2117,8 @@
   - N
   voltages:
   - 230
+  alternative-spellings:
+  - RSA Suid-Afrika
 
 - code: KR
   name: South Korea
@@ -1766,6 +2129,7 @@
   - 220
   alternative-spellings:
   - Republic of Korea
+  relevancy-booster: 1.5
 
 - code: ES
   name: Spain
@@ -1776,6 +2140,9 @@
   - 230
   amazon-tld:
   - es
+  relevancy-booster: 2
+  alternative-spellings:
+  - España
 
 - code: LK
   name: Sri Lanka
@@ -1787,6 +2154,11 @@
   - 230
   amazon-tld:
   - in
+  alternative-spellings:
+  - ශ්‍රී
+  - ලංකා
+  - இலங்கை
+  - Ceylon
 
 - code: SD
   name: Sudan
@@ -1795,6 +2167,8 @@
   - D
   voltages:
   - 230
+  alternative-spellings:
+  - السودان
 
 - code: SR
   name: Suriname
@@ -1803,6 +2177,10 @@
   - F
   voltages:
   - 127
+  alternative-spellings:
+  - शर्नम्
+  - Sarnam
+  - Sranangron
 
 - code: SZ
   name: Swaziland
@@ -1810,6 +2188,22 @@
   - M
   voltages:
   - 230
+  alternative-spellings:
+  - weSwatini
+  - Swatini
+  - Ngwane
+
+- code: SJ
+  name: Svalbard and Jan Mayen
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  amazon-tld:
+  - co.uk
+  - de
+  relevancy-booster: 0.5
 
 - code: SE
   name: Sweden
@@ -1821,6 +2215,9 @@
   amazon-tld:
   - co.uk
   - de
+  relevancy-booster: 1.5
+  alternative-spellings:
+  - Sverige
 
 - code: CH
   name: Switzerland
@@ -1833,6 +2230,13 @@
   - de
   - fr
   - it
+  relevancy-booster: 1.5
+  alternative-spellings:
+  - Swiss Confederation
+  - Schweiz
+  - Suisse
+  - Svizzera
+  - Svizra
 
 - code: SY
   name: Syria
@@ -1844,6 +2248,7 @@
   - 220
   alternative-spellings:
   - Syrian Arab Republic
+  - سورية
 
 - code: TW
   name: Taiwan
@@ -1852,6 +2257,9 @@
   - B
   voltages:
   - 110
+  alternative-spellings:
+  - 台灣
+  - 臺灣
 
 - code: TJ
   name: Tajikistan
@@ -1861,6 +2269,9 @@
   - I
   voltages:
   - 220
+  alternative-spellings:
+  - Тоҷикистон
+  - Toçikiston
 
 - code: TZ
   name: Tanzania
@@ -1879,6 +2290,9 @@
   - F
   voltages:
   - 220
+  alternative-spellings:
+  - ประเทศไทย
+  - Prathet Thai
 
 - code: TL
   name: Timor-Leste
@@ -1896,6 +2310,8 @@
   - C
   voltages:
   - 220
+  alternative-spellings:
+  - Togolese
 
 - code: TK
   name: Tokelau
@@ -1905,6 +2321,7 @@
   - 230
   amazon-tld:
   - com.au
+  relevancy-booster: 0.5
 
 - code: TO
   name: Tonga
@@ -1928,6 +2345,8 @@
   - E
   voltages:
   - 230
+  alternative-spellings:
+  - تونس
 
 - code: TR
   name: Turkey
@@ -1936,6 +2355,9 @@
   - F
   voltages:
   - 230
+  alternative-spellings:
+  - Türkiye
+  - Turkiye
 
 - code: TM
   name: Turkmenistan
@@ -1945,6 +2367,8 @@
   - F
   voltages:
   - 220
+  alternative-spellings:
+  - Türkmenistan
 
 - code: TC
   name: Turks and Caicos Islands
@@ -1954,6 +2378,7 @@
   - B
   voltages:
   - 120
+  relevancy-booster: 0.5
 
 - code: TV
   name: Tuvalu
@@ -1978,6 +2403,9 @@
   - 220
   amazon-tld:
   - de
+  alternative-spellings:
+  - Ukrayina
+  - Україна
 
 - code: AE
   name: UAE
@@ -1990,6 +2418,7 @@
   - 220
   alternative-spellings:
   - United Arab Emirates
+  - الإمارات
 
 - code: GB
   name: UK
@@ -2008,6 +2437,7 @@
   - Ulster
   amazon-tld:
   - co.uk
+  relevancy-booster: 2.5
 
 - code: US
   name: USA
@@ -2020,6 +2450,7 @@
   alternative-spellings:
   - United States of America
   - America
+  relevancy-booster: 3.5
 
 - code: VI
   name: US Virgin Islands
@@ -2029,6 +2460,7 @@
   - B
   voltages:
   - 110
+  relevancy-booster: 0.5
 
 - code: UY
   name: Uruguay
@@ -2047,6 +2479,10 @@
   - I
   voltages:
   - 220
+  alternative-spellings:
+  - Ўзбекистон
+  - O'zbekstan
+  - O‘zbekiston
 
 - code: VU
   name: Vanuatu
@@ -2073,6 +2509,27 @@
   - F
   voltages:
   - 220
+  relevancy-booster: 1.5
+  alternative-spellings:
+  - Việt Nam
+
+- code: WF
+  name: Wallis and Funtuna
+  plugs:
+  - E
+  voltages:
+  - 220
+  relevancy-booster: 0.5
+
+- code: EH
+  name: Western Sahara
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  alternative-spellings:
+  - لصحراء الغربية
 
 - code: YE
   name: Yemen
@@ -2082,6 +2539,8 @@
   - G
   voltages:
   - 230
+  alternative-spellings:
+  - اليمن
 
 - code: ZM
   name: Zambia

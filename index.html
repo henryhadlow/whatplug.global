@@ -5,11 +5,33 @@ layout: default
 <div class="lede">
   <section class="headline wrapper">
     <h1>
-      <span class="emojis">⚡🌍</span>
-      Going on a trip? Find out what power adapter you need &ndash;
+      <span class="emojis">⚡🌍</span> whatplug.global
     </h1>
+    <p>whatplug.global is the best place to find out about power outlets and power adapters around the world.</p>
   </section>
-  {% include origins-homepage.html %}
+
+  <section class="country-select wrapper">
+    <form>
+      <p>Where are you travelling <strong>from</strong>?</p>
+      {% include country-select.html name="origin" %}
+
+      <p>Where are you travelling <strong>to</strong>?</p>
+      {% include country-select.html name="destination" %}
+
+      <p class="error-message">
+        Please enter where you’re travelling from and/or where you’re travelling to
+      </p>
+
+      <p>
+        <input type="submit" class="button" value="Go">
+      </p>
+    </form>
+  </section>
+
+  <section class="country-list wrapper">
+    <p>Where are you travelling <strong>to</strong>?</p>
+    {% include country-list.html list="homepage-origins" %}
+  </section>
 </div>
 
 <div class="secondary">
