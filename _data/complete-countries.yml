@@ -228,21 +228,6 @@
   - 115
   - 230
 
-- code: BQ
-  name: Caribbean Netherlands
-  plugs:
-  - A
-  - B
-  - C
-  - F
-  voltages:
-  - 127
-  alternative-spellings:
-  - Bonaire
-  - Sint Eustatius
-  - Saba
-  - Caribisch Nederland
-
 - code: BA
   name: Bosnia and Herzegovina
   plugs:
@@ -349,6 +334,24 @@
   - 120
   amazon-tld:
   - ca
+  relevancy-booster: 2
+
+- code: BQ
+  name: Caribbean Netherlands
+  determiner: the
+  plugs:
+  - A
+  - B
+  - C
+  - F
+  voltages:
+  - 127
+  alternative-spellings:
+  - Bonaire
+  - Sint Eustatius
+  - Saba
+  - Caribisch Nederland
+  relevancy-booster: 0.5
 
 - code: KY
   name: Cayman Islands
