@@ -6,6 +6,20 @@
   voltages:
   - 220
 
+- code: AX
+  name: Åland Islands
+  determiner: the
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+  alternative-spellings:
+  - Aaland
+  - Aland
+  - Landskapet Åland
+  relevancy-booster: 0.5
+
 - code: AL
   name: Albania
   plugs:
@@ -847,6 +861,19 @@
   voltages:
   - 110
 
+- code: VA
+  name: Holy See (The Vatican)
+  determiner: the
+  plugs:
+  - C
+  - F
+  - L
+  voltages:
+  - 230
+  amazon-tld:
+  - it
+  relevancy-booster: 0.5
+
 - code: HK
   name: Hong Kong
   plugs:
@@ -1208,6 +1235,16 @@
   amazon-tld:
   - it
 
+- code: MH
+  name: Marshall Islands
+  determiner: the
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+  relevancy-booster: 0.5
+
 - code: MQ
   name: Martinique
   plugs:
@@ -1432,6 +1469,16 @@
   alternative-spellings:
   - Democratic People's Republic of Korea
 
+- code: MP
+  name: Northern Mariana Islands
+  determiner: the
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+  relevancy-booster: 0.5
+
 - code: NO
   name: Norway
   plugs:
@@ -1509,6 +1556,17 @@
   - C
   voltages:
   - 220
+  relevancy-booster: 1.5
+
+- code: PN
+  name: Pitcairn
+  plugs:
+  - I
+  voltages:
+  - 230
+  amazon-tld:
+  - com.au
+  relevancy-booster: 0.5
 
 - code: PL
   name: Poland
@@ -1811,6 +1869,18 @@
   voltages:
   - 230
 
+- code: SJ
+  name: Svalbard and Jan Mayen
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  amazon-tld:
+  - co.uk
+  - de
+  relevancy-booster: 0.5
+
 - code: SE
   name: Sweden
   plugs:
@@ -2073,6 +2143,15 @@
   - F
   voltages:
   - 220
+  relevancy-booster: 1.5
+
+- code: WF
+  name: Wallis and Funtuna
+  plugs:
+  - E
+  voltages:
+  - 220
+  relevancy-booster: 0.5
 
 - code: YE
   name: Yemen
