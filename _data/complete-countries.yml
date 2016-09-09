@@ -724,6 +724,18 @@
   - E
   voltages:
   - 220
+  alternative-spellings:
+  - Guiana française
+
+- code: PF
+  name: French Polynesia
+  plugs:
+  - C
+  - E
+  voltages:
+  - 220
+  alternative-spellings:
+  - Polynésie française
 
 - code: GA
   name: Gabon
@@ -1564,6 +1576,19 @@
   - 120
   relevancy-booster: 0.5
 
+- code: PS
+  name: Palestine
+  plugs:
+  - C
+  - H
+  - M
+  voltages:
+  - 230
+  relevancy-booster: 0.5
+  alternative-spellings:
+  - پاکستان
+  - Palestinian Territory, Occupied
+
 - code: PA
   name: Panama
   plugs:
@@ -1694,8 +1719,17 @@
   voltages:
   - 230
 
+- code: BL
+  name: Saint Barthélemy
+  plugs:
+  - E
+  voltages:
+  - 220
+  alternative-spellings:
+  - St. Barthelemy
+
 - code: KN
-  name: St Kitts and Nevis
+  name: Saint Kitts and Nevis
   plugs:
   - A
   - B
@@ -1726,10 +1760,19 @@
   - 110
   - 220
   alternative-spellings:
-  - Saint Martin
+  - St. Martin
+
+- code: PM
+  name: Saint Pierre and Miquelon
+  plugs:
+  - E
+  voltages:
+  - 230
+  alternative-spellings:
+  - St. Pierre and Miquelon
 
 - code: VC
-  name: St Vincent and the Grenadines
+  name: Saint Vincent and the Grenadines
   plugs:
   - A
   - C
@@ -2213,6 +2256,16 @@
   voltages:
   - 220
   relevancy-booster: 0.5
+
+- code: EH
+  name: Western Sahara
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  alternative-spellings:
+  - لصحراء الغربية
 
 - code: YE
   name: Yemen
