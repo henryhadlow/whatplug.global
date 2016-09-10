@@ -35,6 +35,12 @@ layout: default
     </div>
   </section>
 
+  <section class="wrapper">
+    <h2>The voltage in {{ page.from.determiner }} {{ page.from.name }} is {{ page.from.voltages[0] }}V</h2>
+    <p>You don’t need a voltage converter if everything you plan to take is marked ‘Input: 100&ndash;240V’.</p>
+    <p>Laptop and phone chargers are usually OK. Hairdryers are often voltage-specific.</p>
+  </section>
+
   {% assign upsell = site.data.upsells | sample %}
   {% include upsell.html %}
 </div>

@@ -10,9 +10,8 @@ layout: default
 
 <div class="secondary">
   {% include adapters.html %}
+  {% include voltage-converter.html %}
 
   {% assign upsell = site.data.upsells | sample %}
   {% include upsell.html %}
-
-  {% include voltage-converter.html %}
 </div>

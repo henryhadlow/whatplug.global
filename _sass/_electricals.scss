@@ -29,9 +29,9 @@
   flex-shrink: 0;
 
   div {
-    padding-right: $unit * 4;
+    padding-right: $unit * 6;
     @include media(tablet) {
-      padding-right: $unit * 6;
+      padding-right: $unit * 9;
     }
   }
   div:last-child {
