@@ -23,15 +23,15 @@
 - [x] Make the globe emoji logo depend on the country location
 - [x] Make upsell items work with Amazon associates
 - [x] Prevent user navigating to /from/x/to/x from the homepage
-- [ ] Prepare to go live!
+- [x] Prepare to go live!
   - [x] Switch to using system fonts instead of loading Roboto
   - [x] Tweak the headline to cover partial matches
   - [x] Swap the test countries for the real countries
-  - [ ] Buy domain whatplug.global
-  - [x] Update or remove CNAME
-  - [ ] Set up Google Apps and email
-  - [ ] Set up DNS
-  - [ ] Set up hosting with Amazon S3
+  - [x] Buy domain whatplug.global
+  - [x] Remove CNAME
+  - [x] Set up Google Apps and email
+  - [x] Set up DNS
+  - [x] Set up hosting with Amazon S3
 
 ### Later
 - [ ] Take another look at Etienne’s localisation data
