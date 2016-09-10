@@ -24,7 +24,7 @@
 - [x] Make upsell items work with Amazon associates
 - [x] Prevent user navigating to /from/x/to/x from the homepage
 - [ ] Prepare to go live!
-  - [ ] Uncomment the font css
+  - [x] Switch to using system fonts instead of loading Roboto
   - [ ] Swap the test countries for the real countries
   - [ ] Tweak the headline to cover partial matches
   - [ ] Buy domain whatplug.global
@@ -35,7 +35,8 @@
 
 ### Later
 - [ ] Take another look at Etienne’s localisation data
-- [ ] Sign up for my own Amazon Associates accounts
+- [ ] Improve the meta descriptions
+- [ ] Sign up for my own Amazon Associates accounts(?)
 - [ ] Check and update the list of adapters
 - [ ] Optimise html, css and js
 - [ ] Redesign the pages to show plugs and sockets on separate lines
