@@ -20,9 +20,7 @@ body {
 }
 
 // Vertical spacing
-p, blockquote, pre,
-ul, ol, dl, figure,
-%vertical-rhythm {
+p, blockquote, pre, ul, ol, dl, figure, %vertical-rhythm {
   padding-top: $unit * 3;
 }
 

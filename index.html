@@ -1,13 +1,15 @@
 ---
-layout: default
+layout: home
 ---
 
 <div class="lede">
+  <header class="homepage wrapper">
+    <span class="emojis">⚡🌍</span>
+    <h1>whatplug.global</h1>
+  </header>
+
   <section class="headline wrapper">
-    <h1>
-      <span class="emojis">⚡🌍</span> whatplug.global
-    </h1>
-    <p>whatplug.global is the best place to find out about power outlets and power adapters around the world.</p>
+    <p>whatplug.global is the best place to find out about plugs, sockets and power adapters around the world.</p>
   </section>
 
   <section class="country-select wrapper">
@@ -32,9 +34,4 @@ layout: default
     <p>Where are you travelling <strong>to</strong>?</p>
     {% include country-list.html list="homepage-origins" %}
   </section>
-</div>
-
-<div class="secondary">
-  {% assign upsell = site.data.upsells | sample %}
-  {% include upsell.html %}
 </div>
