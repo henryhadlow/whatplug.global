@@ -11,33 +11,24 @@
 
     {% if page.adapters.size == 1 %}
       <h2>Here’s the adapter you need</h2>
+      <p>Buy it on amazon.{{ amazon-tld }}</p>
+    {% elsif page.adapters.size > 1 %}
+      <h2>Here are the adapters you need</h2>
+      <p>Buy them on amazon.{{ amazon-tld }}</p>
+    {% endif %}
+
+    <ul>
       {% for adapter-hash in page.adapters %}
         {% assign adapter-asin = adapter-hash[0] %}
         {% assign adapter = site.data.adapters[adapter-asin] %}
         {% assign adapter-match = adapter-hash[1] %}
-        <p>
+        <li class="adapter">
           <a href="https://www.amazon.{{ amazon-tld }}/dp/{{ adapter-asin }}/{% if amazon-associate-id %}?tag={{ amazon-associate-id }}{% endif %}" class="button">
-            {{ adapter-match.from | join: ', ' }} to {{ adapter-match.to | join: ', ' }} adapter &ndash; buy on amazon.{{ amazon-tld }}
+            {{ adapter-match.from | join: ', ' }} to {{ adapter-match.to | join: ', ' }} adapter
           </a>
-        </p>
+        </li>
       {% endfor %}
-
-    {% elsif page.adapters.size > 1 %}
-      <h2>Here are the adapters you need</h2>
-      <ul>
-        {% for adapter-hash in page.adapters %}
-          {% assign adapter-asin = adapter-hash[0] %}
-          {% assign adapter = site.data.adapters[adapter-asin] %}
-          {% assign adapter-match = adapter-hash[1] %}
-          <li class="adapter">
-            <a href="https://www.amazon.{{ amazon-tld }}/dp/{{ adapter-asin }}/{% if amazon-associate-id %}?tag={{ amazon-associate-id }}{% endif %}" class="button">
-              {{ adapter-match.from | join: ', ' }} to {{ adapter-match.to | join: ', ' }} adapter &ndash; buy on amazon.{{ amazon-tld }}
-            </a>
-          </li>
-        {% endfor %}
-      </ul>
-
-    {% endif %}
+    </ul>
 
   </section>
 {% endif %}

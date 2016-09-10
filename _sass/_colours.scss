@@ -20,40 +20,20 @@ $button-colour:     #1ccacd;
 $button-colour:     $blue;
 $button-colour:     $red;
 
+body.home {
+  background-color: $blue;
+}
+
 body, body.partial-match, body.no-match {
   background-color: $dark-blue;
   .lede {
     background-color: $blue;
   }
-  // .lede:after {
-  //   background-image: linear-gradient(to right,
-  //                     rgba($blue, 0),
-  //                     rgba($blue, 1) 90%);
-  // }
 }
+
 body.exact-match {
   background-color: $dark-green;
   .lede {
     background-color: $green;
   }
-  // .lede:after {
-  //   background-image: linear-gradient(to right,
-  //                     rgba($green, 0),
-  //                     rgba($green, 1) 90%);
-  // }
 }
-
-// .lede {
-//   position : relative;
-// }
-
-// .lede:after {
-//   content  : "";
-//   position : absolute;
-//   z-index  : 1;
-//   top      : 0;
-//   right    : 0;
-//   pointer-events: none;
-//   width    : 4em;
-//   height   : 100%;
-// }

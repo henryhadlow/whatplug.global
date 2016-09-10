@@ -19,12 +19,12 @@ $unit: 5px; // all spacing in multiples of this unit
 @import "layout";
 @import "typography";
 @import "links";
-@import "emojis";
 @import "buttons";
 @import "errors";
 
-@import "adapters";
+@import "header";
 @import "electricals";
+@import "adapters";
 @import "upsell";
 
 @import "country-select";

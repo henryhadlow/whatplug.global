@@ -19,17 +19,8 @@
 
 ### For MVP
 - [x] Implement type-ahead country selector
-  - [x] Improve styling
-  - [x] Add select box
-  - [X] Use js to display select box instead of country list
-  - [x] Add placeholder text
-  - [x] Redesign the homepage to include two select boxes
-  - [x] Add submit button
-  - [x] Figure out if fields are left blank
-  - [x] Show errors if fields are left blank
-  - [x] Styling
-  - [x] Add relevancy-booster to complete-countries
-- [ ] Rebrand as whatplug.global
+- [x] Rebrand as whatplug.global
+- [x] Make the globe emoji logo depend on the country location
 - [ ] Make upsell items work with Amazon associates
 - [ ] Take another look at Etienne’s localisation data
 - [ ] Sign up for my own Amazon Associates accounts

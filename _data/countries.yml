@@ -8,6 +8,7 @@
   voltages:
   - 220
   relevancy-booster: 2
+  globe: asia-australia
 
 - code: BE
   name: Belgium
@@ -24,6 +25,7 @@
   - Belgien
   - Belgique
   relevancy-booster: 1.5
+  globe: europe-africa
 
 - code: CN
   name: China
@@ -36,6 +38,7 @@
   amazon-tld:
   - cn
   relevancy-booster: 3.5
+  globe: asia-australia
 
 - code: EG
   name: Egypt
@@ -45,6 +48,7 @@
   voltages:
   - 220
   relevancy-booster: 1.5
+  globe: europe-africa
 
 - code: FR
   name: France
@@ -58,6 +62,7 @@
   alternative-spellings:
   - République française
   relevancy-booster: 2.5
+  globe: europe-africa
 
 - code: GB
   name: UK
@@ -77,6 +82,7 @@
   amazon-tld:
   - co.uk
   relevancy-booster: 2.5
+  globe: europe-africa
 
 - code: JP
   name: Japan
@@ -92,6 +98,7 @@
   - Nihon
   - 日本
   relevancy-booster: 2.5
+  globe: asia-australia
 
 - code: LA
   name: Laos
@@ -106,6 +113,7 @@
   alternative-spellings:
   - Lao People's Democratic Republic
   - Lao PDR
+  globe: asia-australia
 
 - code: KP
   name: North Korea
@@ -118,6 +126,7 @@
   - 110
   alternative-spellings:
   - Democratic People's Republic of Korea
+  globe: asia-australia
 
 - code: PE
   name: Peru
@@ -127,6 +136,7 @@
   - C
   voltages:
   - 220
+  globe: americas
 
 - code: ZM
   name: Zambia
@@ -136,3 +146,4 @@
   - G
   voltages:
   - 230
+  globe: europe-africa
