@@ -1,11 +1,13 @@
 <footer>
   <div class="wrapper">
     <hr>
+    {% unless include.home %}
+      <p>
+        Is there anything wrong with this page? <a href="mailto:feedback@whatplug.global">Let&nbsp;us&nbsp;know</a>
+      </p>
+    {% endunless %}
     <p>
-      Is there anything wrong with this page? <a href="mailto:feedback@whatadapterdoineed.com">Let&nbsp;us&nbsp;know</a>
-    </p>
-    <p>
-      Made by <a href="https://twitter.com/ejhp">@ejhp</a> and <a href="https://twitter.com/henryhadlow">@henryhadlow</a>
+      Made by <a href="https://twitter.com/henryhadlow">@henryhadlow</a> and <a href="https://twitter.com/ejhp">@ejhp</a>
     </p>
     <p>
       &copy; {{ 'now' | date: "%Y" }} What adapter do I need?
