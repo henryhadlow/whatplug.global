@@ -23,18 +23,20 @@
 - [x] Make the globe emoji logo depend on the country location
 - [x] Make upsell items work with Amazon associates
 - [x] Prevent user navigating to /from/x/to/x from the homepage
+- [ ] Prepare to go live!
+  - [ ] Uncomment the font css
+  - [ ] Swap the test countries for the real countries
+  - [ ] Tweak the headline to cover partial matches
+  - [ ] Buy domain whatplug.global
+  - [ ] Update or remove CNAME
+  - [ ] Set up Google Apps and email
+  - [ ] Set up DNS
+  - [ ] Set up hosting with Amazon S3
+
+### Later
 - [ ] Take another look at Etienne’s localisation data
 - [ ] Sign up for my own Amazon Associates accounts
 - [ ] Check and update the list of adapters
-- [ ] Uncomment the font css
-- [ ] Buy domain whatplug.global
-  - [ ] Update or remove CNAME
-- [ ] Set up Google Apps and email
-- [ ] Set up DNS
-- [ ] Set up hosting with Amazon S3
-- [ ] Go live!
-
-### Later
 - [ ] Optimise html, css and js
 - [ ] Redesign the pages to show plugs and sockets on separate lines
 - [ ] Set up Amazon Cloudfront CDN
