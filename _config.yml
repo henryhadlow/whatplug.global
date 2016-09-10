@@ -14,6 +14,5 @@ url: "https://whatplug.global"
 
 # Build settings
 markdown: kramdown
-exclude: ["CNAME", "README.md", ".ruby-version", "Gemfile", "Gemfile.lock"]
-include: ["_pages"]
+exclude: ["README.md", ".ruby-version", "Gemfile", "Gemfile.lock", "s3_website.yml"]
 permalink: /:title/

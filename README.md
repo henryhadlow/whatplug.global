@@ -24,24 +24,17 @@
 - [x] Make upsell items work with Amazon associates
 - [x] Prevent user navigating to /from/x/to/x from the homepage
 - [x] Prepare to go live!
-  - [x] Switch to using system fonts instead of loading Roboto
-  - [x] Tweak the headline to cover partial matches
-  - [x] Swap the test countries for the real countries
-  - [x] Buy domain whatplug.global
-  - [x] Remove CNAME
-  - [x] Set up Google Apps and email
-  - [x] Set up DNS
-  - [x] Set up hosting with Amazon S3
+- [x] Use gem s3_website to deploy to s3
 
 ### Later
 - [ ] Take another look at Etienne’s localisation data
-- [ ] Improve the meta descriptions
 - [ ] Sign up for my own Amazon Associates accounts(?)
 - [ ] Check and update the list of adapters
 - [ ] Optimise html, css and js
-- [ ] Redesign the pages to show plugs and sockets on separate lines
 - [ ] Set up Amazon Cloudfront CDN
+- [ ] Redesign the pages to show plugs and sockets on separate lines
 - [ ] Make voltage work for >1 voltage
 - [ ] Stop input field placeholder text including the current country
-- [ ] Remove the need for demonyms
+- [ ] Design the 404
+- [ ] Improve the meta descriptions
 - [ ] Take a look at [Trello](https://trello.com/b/SgejFnT7/what-adapter-do-i-need) for other ideas
