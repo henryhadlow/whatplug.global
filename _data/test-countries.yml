@@ -1,0 +1,149 @@
+- code: BD
+  name: Bangladesh
+  plugs:
+  - C
+  - D
+  - G
+  - K
+  voltages:
+  - 220
+  relevancy-booster: 2
+  globe: asia-australia
+
+- code: BE
+  name: Belgium
+  plugs:
+  - C
+  - E
+  voltages:
+  - 230
+  amazon-tld:
+  - fr
+  alternative-spellings:
+  - België
+  - Belgie
+  - Belgien
+  - Belgique
+  relevancy-booster: 1.5
+  globe: europe-africa
+
+- code: CN
+  name: China
+  plugs:
+  - A
+  - C
+  - I
+  voltages:
+  - 220
+  amazon-tld:
+  - cn
+  relevancy-booster: 3.5
+  globe: asia-australia
+
+- code: EG
+  name: Egypt
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+  relevancy-booster: 1.5
+  globe: europe-africa
+
+- code: FR
+  name: France
+  plugs:
+  - C
+  - E
+  voltages:
+  - 230
+  amazon-tld:
+  - fr
+  alternative-spellings:
+  - République française
+  relevancy-booster: 2.5
+  globe: europe-africa
+
+- code: GB
+  name: UK
+  determiner: the
+  plugs:
+  - G
+  voltages:
+  - 230
+  alternative-spellings:
+  - United Kingdom
+  - Great Britain
+  - England
+  - Scotland
+  - Wales
+  - Northern Ireland
+  - Ulster
+  amazon-tld:
+  - co.uk
+  relevancy-booster: 2.5
+  globe: europe-africa
+
+- code: JP
+  name: Japan
+  plugs:
+  - A
+  - B
+  voltages:
+  - 100
+  amazon-tld:
+  - co.jp
+  alternative-spellings:
+  - Nippon
+  - Nihon
+  - 日本
+  relevancy-booster: 2.5
+  globe: asia-australia
+
+- code: LA
+  name: Laos
+  plugs:
+  - A
+  - B
+  - C
+  - E
+  - F
+  voltages:
+  - 230
+  alternative-spellings:
+  - Lao People's Democratic Republic
+  - Lao PDR
+  globe: asia-australia
+
+- code: KP
+  name: North Korea
+  plugs:
+  - A
+  - C
+  - F
+  voltages:
+  - 220
+  - 110
+  alternative-spellings:
+  - Democratic People's Republic of Korea
+  globe: asia-australia
+
+- code: PE
+  name: Peru
+  plugs:
+  - A
+  - B
+  - C
+  voltages:
+  - 220
+  globe: americas
+
+- code: ZM
+  name: Zambia
+  plugs:
+  - C
+  - D
+  - G
+  voltages:
+  - 230
+  globe: europe-africa

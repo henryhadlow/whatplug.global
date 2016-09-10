@@ -25,8 +25,8 @@
 - [x] Prevent user navigating to /from/x/to/x from the homepage
 - [ ] Prepare to go live!
   - [x] Switch to using system fonts instead of loading Roboto
-  - [ ] Swap the test countries for the real countries
   - [x] Tweak the headline to cover partial matches
+  - [x] Swap the test countries for the real countries
   - [ ] Buy domain whatplug.global
   - [ ] Update or remove CNAME
   - [ ] Set up Google Apps and email
