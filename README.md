@@ -21,7 +21,7 @@
 - [x] Implement type-ahead country selector
 - [x] Rebrand as whatplug.global
 - [x] Make the globe emoji logo depend on the country location
-- [ ] Make upsell items work with Amazon associates
+- [x] Make upsell items work with Amazon associates
 - [ ] Take another look at Etienne’s localisation data
 - [ ] Sign up for my own Amazon Associates accounts
 - [ ] Check and update the list of adapters
