@@ -1,5 +1,20 @@
+{% if page.to.globe %}
+  {% assign globe = page.to.globe %}
+{% else %}
+  {% assign globe = page.from.globe %}
+{% endif %}
+
+{% case globe %}
+  {% when 'europe-africa' %}
+    {% assign emoji = '🌍' %}
+  {% when 'asia-australia' %}
+    {% assign emoji = '🌏' %}
+  {% when 'americas' %}
+    {% assign emoji = '🌎' %}
+{% endcase %}
+
 <header class="wrapper">
   <a href="/" title="Go to the whatplug.global homepage">
-    <span class="emojis">⚡🌍</span> <span class="site-name">whatplug.global</span>
+    <span class="emojis">⚡{{ emoji }}</span> <span class="site-name">whatplug.global</span>
   </a>
 </header>
