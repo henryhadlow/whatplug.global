@@ -5,7 +5,9 @@
     $('select').selectToAutocomplete();
     $('form').submit(function(){
       formData = $(this).serializeArray();
-      console.log(formData);
+
+      $( ".error-message.blank" ).hide();
+      $( ".error-message.blank" ).hide();
 
       function findElement(arr, propName, propValue) {
         for (var i=0; i < arr.length; i++)
@@ -46,10 +48,13 @@
       // Construct the full URL and navigate to it
       if ( origin && destination ) {
         if ( originValue === "" && destinationValue === "" ) {
-          // Show the error state
-          $( ".error-message" ).show();
+          $( ".error-message.blank" ).show();
         } else if ( originURL && destinationURL ) {
-          var navigateTo = "/from/" + originURL + "/to/" + destinationURL;
+          if ( originURL == destinationURL ) {
+            $( ".error-message.match" ).show();
+          } else {
+            var navigateTo = "/from/" + originURL + "/to/" + destinationURL;
+          }
         } else if ( originURL ) {
           var navigateTo = "/from/" + originURL;
         } else if ( destinationURL ) {
@@ -57,15 +62,13 @@
         }
       } else if ( origin ) {
         if ( originValue === "" ) {
-          // Show the error state
-          $( ".error-message" ).show();
+          $( ".error-message.blank" ).show();
         } else if ( originURL && destinationURL ) {
           var navigateTo = "/from/" + originURL + "/to/" + destinationURL;
         }
       } else if ( destination ) {
         if ( destinationValue === "" ) {
-          // Show the error state
-          $( ".error-message" ).show();
+          $( ".error-message.blank" ).show();
         } else if ( originURL && destinationURL ) {
           var navigateTo = "/from/" + originURL + "/to/" + destinationURL;
         }

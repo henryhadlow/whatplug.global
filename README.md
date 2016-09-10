@@ -22,6 +22,7 @@
 - [x] Rebrand as whatplug.global
 - [x] Make the globe emoji logo depend on the country location
 - [x] Make upsell items work with Amazon associates
+- [x] Prevent user navigating to /from/x/to/x from the homepage
 - [ ] Take another look at Etienne’s localisation data
 - [ ] Sign up for my own Amazon Associates accounts
 - [ ] Check and update the list of adapters
