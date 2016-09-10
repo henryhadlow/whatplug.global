@@ -1,12 +1,34 @@
+{% if page.from.amazon-tld %}
+  {% assign amazon-tld = page.from.amazon-tld | first %}
+{% elsif page.to.amazon-tld %}
+  {% assign amazon-tld = page.to.amazon-tld | first %}
+{% else %}
+  {% assign amazon-tld = "com" %}
+{% endif %}
+{% assign amazon-associate-id = site.data.amazon-associates[amazon-tld] %}
+
+{% assign upsell-link-1 = "https://www.amazon."
+  | append: amazon-tld
+  | append: "/dp/"
+  | append: upsell.asin
+  | append: '/'
+%}
+{% if amazon-associate-id %}
+  {% assign upsell-link-2 = "?tag="
+    | append: amazon-associate-id
+  %}
+{% endif %}
+{% assign upsell-link = upsell-link-1 | append: upsell-link-2 %}
+
 <section class="upsell wrapper">
   <h2>{{ upsell.heading }}</h2>
 
   <p>
-    We recommend {{ upsell.determiner }} <a href="{{ upsell.link }}">{{ upsell.name | replace:' ','&nbsp;' | replace_first:'&nbsp;',' ' }}</a>
+    We recommend {{ upsell.determiner }} <a href="{{ upsell-link }}">{{ upsell.name | replace:' ','&nbsp;' | replace_first:'&nbsp;',' ' }}</a>
   </p>
 
   <div class="upsell-image">
-    <a href="{{ upsell.link }}">
+    <a href="{{ upsell-link }}">
       <img src="/img/{{ upsell.name | slugify }}.png" />
     </a>
   </div>
@@ -16,6 +38,6 @@
   </p>
 
   <p class="upsell-link">
-    <a href="{{ upsell.link }}" class="button">Buy on Amazon</a>
+    <a href="{{ upsell-link }}" class="button">Buy on Amazon</a>
   </p>
 </section>
