@@ -28,7 +28,7 @@
   - [x] Tweak the headline to cover partial matches
   - [x] Swap the test countries for the real countries
   - [ ] Buy domain whatplug.global
-  - [ ] Update or remove CNAME
+  - [x] Update or remove CNAME
   - [ ] Set up Google Apps and email
   - [ ] Set up DNS
   - [ ] Set up hosting with Amazon S3
