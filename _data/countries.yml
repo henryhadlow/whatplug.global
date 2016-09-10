@@ -1,3 +1,184 @@
+- code: AF
+  name: Afghanistan
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+  alternative-spellings:
+  - افغانستان
+  globe: asia-australia
+
+- code: AX
+  name: Åland Islands
+  determiner: the
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+  alternative-spellings:
+  - Aaland
+  - Aland
+  - Landskapet Åland
+  relevancy-booster: 0.5
+  globe: europe-africa
+
+- code: AL
+  name: Albania
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  globe: europe-africa
+
+- code: DZ
+  name: Algeria
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  alternative-spellings:
+  - الجزائر
+  globe: europe-africa
+
+- code: AS
+  name: American Samoa
+  plugs:
+  - A
+  - B
+  - F
+  - I
+  voltages:
+  - 120
+  relevancy-booster: 0.5
+  globe: asia-australia
+
+- code: AD
+  name: Andorra
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  amazon-tld:
+  - es
+  relevancy-booster: 0.5
+  globe: europe-africa
+
+- code: AO
+  name: Angola
+  plugs:
+  - C
+  voltages:
+  - 220
+  globe: europe-africa
+
+- code: AI
+  name: Anguilla
+  plugs:
+  - A
+  voltages:
+  - 110
+  relevancy-booster: 0.5
+  globe: americas
+
+- code: AG
+  name: Antigua and Barbuda
+  plugs:
+  - A
+  - B
+  voltages:
+  - 230
+  relevancy-booster: 0.5
+  globe: americas
+
+- code: AR
+  name: Argentina
+  plugs:
+  - I
+  voltages:
+  - 220
+  globe: americas
+
+- code: AM
+  name: Armenia
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  alternative-spellings:
+  - Հայաստան
+  globe: europe-africa
+
+- code: AW
+  name: Aruba
+  plugs:
+  - A
+  - B
+  - F
+  voltages:
+  - 127
+  relevancy-booster: 0.5
+  globe: americas
+
+- code: AU
+  name: Australia
+  plugs:
+  - I
+  voltages:
+  - 230
+  amazon-tld:
+  - com.au
+  relevancy-booster: 1.5
+  globe: asia-australia
+
+- code: AT
+  name: Austria
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  amazon-tld:
+  - de
+  alternative-spellings:
+  - Österreich
+  - Osterreich
+  - Oesterreich
+  globe: europe-africa
+
+- code: AZ
+  name: Azerbaijan
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+  globe: europe-africa
+
+- code: BS
+  name: Bahamas
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+  globe: americas
+
+- code: BH
+  name: Bahrain
+  plugs:
+  - G
+  voltages:
+  - 230
+  alternative-spellings:
+  - البحرين
+  globe: europe-africa
+
 - code: BD
   name: Bangladesh
   plugs:
@@ -7,8 +188,32 @@
   - K
   voltages:
   - 220
+  amazon-tld:
+  - in
   relevancy-booster: 2
+  alternative-spellings:
+  - বাংলাদেশ
   globe: asia-australia
+
+- code: BB
+  name: Barbados
+  plugs:
+  - A
+  - B
+  voltages:
+  - 115
+  globe: americas
+
+- code: BY
+  name: Belarus
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+  alternative-spellings:
+  - Беларусь
+  globe: europe-africa
 
 - code: BE
   name: Belgium
@@ -19,13 +224,259 @@
   - 230
   amazon-tld:
   - fr
+  relevancy-booster: 1.5
   alternative-spellings:
   - België
   - Belgie
   - Belgien
   - Belgique
-  relevancy-booster: 1.5
   globe: europe-africa
+
+- code: BZ
+  name: Belize
+  plugs:
+  - A
+  - B
+  - G
+  voltages:
+  - 110
+  - 220
+  globe: americas
+
+- code: BJ
+  name: Benin
+  plugs:
+  - C
+  - E
+  voltages:
+  - 220
+  globe: europe-africa
+
+- code: BM
+  name: Bermuda
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+  relevancy-booster: 0.5
+  globe: americas
+
+- code: BT
+  name: Bhutan
+  plugs:
+  - C
+  - D
+  - F
+  - G
+  - M
+  voltages:
+  - 230
+  alternative-spellings:
+  - भूटान
+  globe: asia-australia
+
+- code: BO
+  name: Bolivia
+  plugs:
+  - A
+  - C
+  voltages:
+  - 115
+  - 230
+  globe: americas
+
+- code: BA
+  name: Bosnia and Herzegovina
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  alternative-spellings:
+  - BiH
+  - Bosna i Hercegovina
+  - Босна и Херцеговина
+  globe: europe-africa
+
+- code: BW
+  name: Botswana
+  plugs:
+  - D
+  - G
+  - M
+  voltages:
+  - 230
+  globe: europe-africa
+
+- code: BR
+  name: Brazil
+  plugs:
+  - C
+  - N
+  voltages:
+  - 127
+  - 220
+  amazon-tld:
+  - com.br
+  relevancy-booster: 2
+  alternative-spellings:
+  - Brasil
+  globe: americas
+
+- code: VG
+  name: British Virgin Islands
+  determiner: the
+  plugs:
+  - A
+  - B
+  voltages:
+  - 110
+  relevancy-booster: 0.5
+  globe: americas
+
+- code: BN
+  name: Brunei Darussalam
+  plugs:
+  - G
+  voltages:
+  - 240
+  globe: asia-australia
+
+- code: BG
+  name: Bulgaria
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  amazon-tld:
+  - de
+  alternative-spellings:
+  - България
+  globe: europe-africa
+
+- code: BF
+  name: Burkina Faso
+  plugs:
+  - C
+  - E
+  voltages:
+  - 220
+  globe: europe-africa
+
+- code: BI
+  name: Burundi
+  plugs:
+  - C
+  - E
+  voltages:
+  - 220
+  globe: europe-africa
+
+- code: CV
+  name: Cabo Verde
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+  alternative-spellings:
+  - Cape Verde
+  globe: europe-africa
+
+- code: KH
+  name: Cambodia
+  plugs:
+  - A
+  - C
+  - G
+  voltages:
+  - 230
+  alternative-spellings:
+  - កម្ពុជា
+  globe: asia-australia
+
+- code: CM
+  name: Cameroon
+  plugs:
+  - C
+  - E
+  voltages:
+  - 220
+  globe: europe-africa
+
+- code: CA
+  name: Canada
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+  amazon-tld:
+  - ca
+  relevancy-booster: 2
+  globe: americas
+
+- code: BQ
+  name: Caribbean Netherlands
+  determiner: the
+  plugs:
+  - A
+  - B
+  - C
+  - F
+  voltages:
+  - 127
+  alternative-spellings:
+  - Bonaire
+  - Sint Eustatius
+  - Saba
+  - Caribisch Nederland
+  relevancy-booster: 0.5
+  globe: americas
+
+- code: KY
+  name: Cayman Islands
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+  relevancy-booster: 0.5
+  globe: americas
+
+- code: CF
+  name: Central African Republic
+  plugs:
+  - C
+  - E
+  voltages:
+  - 220
+  globe: europe-africa
+
+- code: TD
+  name: Chad
+  plugs:
+  - C
+  - D
+  - E
+  - F
+  voltages:
+  - 220
+  alternative-spellings:
+  - تشاد‎
+  - Tchad
+  globe: europe-africa
+
+- code: CL
+  name: Chile
+  plugs:
+  - C
+  - L
+  voltages:
+  - 220
+  globe: americas
 
 - code: CN
   name: China
@@ -40,6 +491,234 @@
   relevancy-booster: 3.5
   globe: asia-australia
 
+- code: CX
+  name: Christmas Island
+  plugs:
+  - I
+  voltages:
+  - 230
+  amazon-tld:
+  - com.au
+  relevancy-booster: 0.5
+  globe: asia-australia
+
+- code: CC
+  name: Cocos (Keeling) Islands
+  determiner: the
+  plugs:
+  - I
+  voltages:
+  - 230
+  amazon-tld:
+  - com.au
+  relevancy-booster: 0.5
+  globe: asia-australia
+
+- code: CO
+  name: Colombia
+  plugs:
+  - A
+  - B
+  voltages:
+  - 110
+  globe: americas
+
+- code: KM
+  name: Comoros
+  plugs:
+  - C
+  - E
+  voltages:
+  - 220
+  alternative-spellings:
+  - جزر القمر
+  globe: europe-africa
+
+- code: CG
+  name: Republic of the Congo
+  determiner: the
+  plugs:
+  - C
+  - E
+  voltages:
+  - 230
+  alternative-spellings:
+  - Congo Republic
+  - Congo Brazzaville
+  - Repubilika ya Kongo
+  globe: europe-africa
+
+- code: CK
+  name: Cook Islands
+  plugs:
+  - I
+  voltages:
+  - 240
+  amazon-tld:
+  - com.au
+  relevancy-booster: 0.5
+  globe: asia-australia
+
+- code: CR
+  name: Costa Rica
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+  globe: americas
+
+- code: CI
+  name: Côte d'Ivoire
+  plugs:
+  - C
+  - E
+  voltages:
+  - 230
+  alternative-spellings:
+  - Cote dIvoire
+  globe: europe-africa
+
+- code: HR
+  name: Croatia
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  amazon-tld:
+  - de
+  alternative-spellings:
+  - Hrvatska
+  globe: europe-africa
+
+- code: CU
+  name: Cuba
+  plugs:
+  - A
+  - B
+  voltages:
+  - 110
+  globe: americas
+
+- code: CW
+  name: Curaçao
+  plugs:
+  - A
+  - B
+  - C
+  - F
+  voltages:
+  - 127
+  alternative-spellings:
+  - Curacao
+  globe: americas
+
+- code: CY
+  name: Cyprus
+  plugs:
+  - G
+  voltages:
+  - 240
+  amazon-tld:
+  - co.uk
+  alternative-spellings:
+  - Κύπρος
+  - Kýpros
+  - Kıbrıs
+  globe: europe-africa
+
+- code: CZ
+  name: Czech Republic
+  plugs:
+  - C
+  - E
+  voltages:
+  - 230
+  amazon-tld:
+  - de
+  alternative-spellings:
+  - Česká
+  - Ceska
+  globe: europe-africa
+
+- code: CD
+  name: Democratic Republic of Congo
+  determiner: the
+  plugs:
+  - C
+  - D
+  - E
+  voltages:
+  - 220
+  alternative-spellings:
+  - DR Congo
+  - DRC
+  - DROC
+  - Congo-Kinshasa
+  globe: europe-africa
+
+- code: DK
+  name: Denmark
+  plugs:
+  - C
+  - E
+  - F
+  - K
+  voltages:
+  - 230
+  amazon-tld:
+  - co.uk
+  - de
+  relevancy-booster: 1.5
+  alternative-spellings:
+  - Danmark
+  globe: europe-africa
+
+- code: DJ
+  name: Djibouti
+  plugs:
+  - C
+  - E
+  voltages:
+  - 220
+  alternative-spellings:
+  - جيبوتي‎
+  - Jabuuti
+  - Gabuuti
+  globe: europe-africa
+
+- code: DM
+  name: Dominica
+  plugs:
+  - D
+  - G
+  voltages:
+  - 230
+  relevancy-booster: 0.5
+  alternative-spellings:
+  - Dominique
+  globe: americas
+
+- code: DO
+  name: Dominican Republic
+  determiner: the
+  plugs:
+  - A
+  - B
+  voltages:
+  - 110
+  globe: americas
+
+- code: EC
+  name: Ecuador
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+  globe: americas
+
 - code: EG
   name: Egypt
   plugs:
@@ -48,6 +727,131 @@
   voltages:
   - 220
   relevancy-booster: 1.5
+  globe: europe-africa
+
+- code: SV
+  name: El Salvador
+  plugs:
+  - A
+  - B
+  voltages:
+  - 115
+  globe: americas
+
+- code: GQ
+  name: Equatorial Guinea
+  plugs:
+  - C
+  - E
+  voltages:
+  - 220
+  globe: europe-africa
+
+- code: ER
+  name: Eritrea
+  plugs:
+  - C
+  - L
+  voltages:
+  - 230
+  alternative-spellings:
+  - إرتريا
+  - ኤርትራ
+  globe: europe-africa
+
+- code: EE
+  name: Estonia
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  amazon-tld:
+  - de
+  alternative-spellings:
+  - Eesti
+  globe: europe-africa
+
+- code: ET
+  name: Ethiopia
+  plugs:
+  - C
+  - E
+  - F
+  - L
+  voltages:
+  - 220
+  alternative-spellings:
+  - ኢትዮጵያ
+  globe: europe-africa
+
+- code: FK
+  name: Falkland Islands
+  determiner: the
+  plugs:
+  - G
+  voltages:
+  - 240
+  alternative-spellings:
+  - Malvinas
+  relevancy-booster: 0.5
+  globe: americas
+
+- code: FO
+  name: Faroe Islands
+  plugs:
+  - C
+  - E
+  - F
+  - K
+  voltages:
+  - 230
+  amazon-tld:
+  - co.uk
+  - de
+  relevancy-booster: 0.5
+  alternative-spellings:
+  - Føroyar
+  - Færøerne
+  globe: europe-africa
+
+- code: FM
+  name: Federated States of Micronesia
+  determiner: the
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+  amazon-tld:
+  - com.au
+  globe: asia-australia
+
+- code: FJ
+  name: Fiji
+  plugs:
+  - I
+  voltages:
+  - 240
+  amazon-tld:
+  - com.au
+  alternative-spellings:
+  - Viti
+  - फ़िजी
+  globe: asia-australia
+
+- code: FI
+  name: Finland
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  amazon-tld:
+  - co.uk
+  - de
+  alternative-spellings:
+  - Suomi
   globe: europe-africa
 
 - code: FR
@@ -59,9 +863,1787 @@
   - 230
   amazon-tld:
   - fr
+  relevancy-booster: 2.5
   alternative-spellings:
   - République française
+  globe: europe-africa
+
+- code: GF
+  name: French Guiana
+  plugs:
+  - C
+  - D
+  - E
+  voltages:
+  - 220
+  alternative-spellings:
+  - Guiana française
+  globe: americas
+
+- code: PF
+  name: French Polynesia
+  plugs:
+  - C
+  - E
+  voltages:
+  - 220
+  alternative-spellings:
+  - Polynésie française
+  globe: asia-australia
+
+- code: GA
+  name: Gabon
+  plugs:
+  - C
+  voltages:
+  - 220
+  alternative-spellings:
+  - République Gabonaise
+  globe: europe-africa
+
+- code: GM
+  name: Gambia
+  plugs:
+  - G
+  voltages:
+  - 230
+  globe: europe-africa
+
+- code: GE
+  name: Georgia
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+  amazon-tld:
+  - de
+  alternative-spellings:
+  - საქართველო
+  globe: europe-africa
+
+- code: DE
+  name: Germany
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  amazon-tld:
+  - de
+  relevancy-booster: 3
+  alternative-spellings:
+  - Bundesrepublik Deutschland
+  globe: europe-africa
+
+- code: GH
+  name: Ghana
+  plugs:
+  - D
+  - G
+  voltages:
+  - 230
+  globe: europe-africa
+
+- code: GI
+  name: Gibraltar
+  plugs:
+  - C
+  - G
+  voltages:
+  - 240
+  amazon-tld:
+  - co.uk
+  relevancy-booster: 0.5
+  globe: europe-africa
+
+- code: GR
+  name: Greece
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  amazon-tld:
+  - co.uk
+  - de
+  relevancy-booster: 1.5
+  alternative-spellings:
+  - Ελλάδα
+  globe: europe-africa
+
+- code: GL
+  name: Greenland
+  plugs:
+  - C
+  - E
+  - F
+  - K
+  voltages:
+  - 230
+  amazon-tld:
+  - co.uk
+  - de
+  relevancy-booster: 0.5
+  alternative-spellings:
+  - grønland
+  globe: europe-africa
+
+- code: GD
+  name: Grenada
+  plugs:
+  - G
+  voltages:
+  - 230
+  globe: americas
+
+- code: GP
+  name: Guadeloupe
+  plugs:
+  - C
+  - D
+  - E
+  voltages:
+  - 230
+  globe: americas
+
+- code: GU
+  name: Guam
+  plugs:
+  - A
+  - B
+  voltages:
+  - 110
+  globe: asia-australia
+
+- code: GT
+  name: Guatemala
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+  globe: americas
+
+- code: GG
+  name: Guernsey
+  plugs:
+  - G
+  voltages:
+  - 230
+  alternative-spellings:
+  - Channel Islands
+  amazon-tld:
+  - co.uk
+  relevancy-booster: 0.5
+  globe: europe-africa
+
+- code: GN
+  name: Guinea
+  plugs:
+  - C
+  - F
+  - K
+  voltages:
+  - 220
+  globe: europe-africa
+
+- code: GW
+  name: Guinea Bissau
+  plugs:
+  - C
+  voltages:
+  - 220
+  globe: europe-africa
+
+- code: GY
+  name: Guyana
+  plugs:
+  - A
+  - B
+  - D
+  - G
+  voltages:
+  - 240
+  globe: americas
+
+- code: HT
+  name: Haiti
+  plugs:
+  - A
+  - B
+  voltages:
+  - 110
+  globe: americas
+
+- code: HN
+  name: Honduras
+  plugs:
+  - A
+  - B
+  voltages:
+  - 110
+  globe: americas
+
+- code: VA
+  name: Holy See (The Vatican)
+  determiner: the
+  plugs:
+  - C
+  - F
+  - L
+  voltages:
+  - 230
+  amazon-tld:
+  - it
+  relevancy-booster: 0.5
+  globe: europe-africa
+
+- code: HK
+  name: Hong Kong
+  plugs:
+  - D
+  - G
+  voltages:
+  - 220
+  alternative-spellings:
+  - 香港
+  globe: asia-australia
+
+- code: HU
+  name: Hungary
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  amazon-tld:
+  - de
+  alternative-spellings:
+  - Magyarország
+  globe: europe-africa
+
+- code: IS
+  name: Iceland
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  amazon-tld:
+  - co.uk
+  - de
+  alternative-spellings:
+  - Island
+  globe: europe-africa
+
+- code: IN
+  name: India
+  plugs:
+  - C
+  - D
+  - M
+  voltages:
+  - 230
+  amazon-tld:
+  - in
+  relevancy-booster: 3
+  alternative-spellings:
+  - भारत
+  - गणराज्य
+  - Hindustan
+  globe: asia-australia
+
+- code: ID
+  name: Indonesia
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+  - 110
+  relevancy-booster: 2
+  globe: asia-australia
+
+- code: IR
+  name: Iran
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+  alternative-spellings:
+  - Islamic Republic of Iran
+  - ایران
+  globe: europe-africa
+
+- code: IQ
+  name: Iraq
+  plugs:
+  - C
+  - D
+  - G
+  voltages:
+  - 230
+  alternative-spellings:
+  - العراق‎
+  globe: europe-africa
+
+- code: IE
+  name: Ireland
+  plugs:
+  - G
+  voltages:
+  - 230
+  amazon-tld:
+  - co.uk
+  relevancy-booster: 1.2
+  alternative-spellings:
+  - Éire
+  globe: europe-africa
+
+- code: IM
+  name: Isle of Man
+  determiner: the
+  plugs:
+  - C
+  - G
+  voltages:
+  - 240
+  amazon-tld:
+  - co.uk
+  relevancy-booster: 0.5
+  globe: europe-africa
+
+- code: IL
+  name: Israel
+  plugs:
+  - C
+  - H
+  - M
+  voltages:
+  - 230
+  alternative-spellings:
+  - إسرائيل
+  - ישראל
+  globe: europe-africa
+
+- code: IT
+  name: Italy
+  plugs:
+  - C
+  - F
+  - L
+  voltages:
+  - 230
+  amazon-tld:
+  - it
+  relevancy-booster: 2
+  alternative-spellings:
+  - Italia
+  globe: europe-africa
+
+- code: JM
+  name: Jamaica
+  plugs:
+  - A
+  - B
+  voltages:
+  - 110
+  globe: americas
+
+- code: JP
+  name: Japan
+  plugs:
+  - A
+  - B
+  voltages:
+  - 100
+  amazon-tld:
+  - co.jp
   relevancy-booster: 2.5
+  alternative-spellings:
+  - Nippon
+  - Nihon
+  - 日本
+  globe: asia-australia
+
+- code: JE
+  name: Jersey
+  plugs:
+  - G
+  voltages:
+  - 230
+  alternative-spellings:
+  - Channel Islands
+  amazon-tld:
+  - co.uk
+  relevancy-booster: 0.5
+  globe: europe-africa
+
+- code: JO
+  name: Jordan
+  plugs:
+  - B
+  - C
+  - D
+  - F
+  - G
+  - J
+  voltages:
+  - 230
+  alternative-spellings:
+  - الأردن
+  globe: europe-africa
+
+- code: KZ
+  name: Kazakhstan
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+  alternative-spellings:
+  - Қазақстан
+  - Казахстан
+  globe: asia-australia
+
+- code: KE
+  name: Kenya
+  plugs:
+  - G
+  voltages:
+  - 240
+  globe: europe-africa
+
+- code: KI
+  name: Kiribati
+  plugs:
+  - I
+  voltages:
+  - 240
+  globe: asia-australia
+
+- code: KW
+  name: Kuwait
+  plugs:
+  - C
+  - G
+  voltages:
+  - 240
+  alternative-spellings:
+  - الكويت
+  globe: europe-africa
+
+- code: KG
+  name: Kyrgyzstan
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+  alternative-spellings:
+  - Кыргызстан
+  globe: asia-australia
+
+- code: LA
+  name: Laos
+  plugs:
+  - A
+  - B
+  - C
+  - E
+  - F
+  voltages:
+  - 230
+  alternative-spellings:
+  - Lao People's Democratic Republic
+  - Lao PDR
+  globe: asia-australia
+
+- code: LV
+  name: Latvia
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  amazon-tld:
+  - de
+  alternative-spellings:
+  - Latvija
+  globe: europe-africa
+
+- code: LB
+  name: Lebanon
+  plugs:
+  - A
+  - B
+  - C
+  - D
+  - G
+  voltages:
+  - 220
+  alternative-spellings:
+  - لبنان
+  globe: europe-africa
+
+- code: LS
+  name: Lesotho
+  plugs:
+  - M
+  voltages:
+  - 220
+  globe: europe-africa
+
+- code: LR
+  name: Liberia
+  plugs:
+  - A
+  - B
+  - C
+  - E
+  - F
+  voltages:
+  - 120
+  - 220
+  globe: europe-africa
+
+- code: LY
+  name: Libya
+  plugs:
+  - C
+  - D
+  - F
+  - L
+  voltages:
+  - 127
+  - 230
+  alternative-spellings:
+  - Libyan Arab Jamahiriya
+  - ليبيا
+  globe: europe-africa
+
+- code: LI
+  name: Liechtenstein
+  plugs:
+  - C
+  - J
+  voltages:
+  - 230
+  amazon-tld:
+  - de
+  globe: europe-africa
+
+- code: LT
+  name: Lithuania
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+  amazon-tld:
+  - de
+  alternative-spellings:
+  - Lietuva
+  globe: europe-africa
+
+- code: LU
+  name: Luxembourg
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  amazon-tld:
+  - de
+  - fr
+  globe: europe-africa
+
+- code: MO
+  name: Macau
+  plugs:
+  - D
+  - F
+  - G
+  - M
+  voltages:
+  - 220
+  globe: asia-australia
+
+- code: MK
+  name: Macedonia
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  amazon-tld:
+  - it
+  alternative-spellings:
+  - Former Yugoslav Republic of Macedonia
+  - Македонија
+  globe: europe-africa
+
+- code: MG
+  name: Madagascar
+  plugs:
+  - C
+  - D
+  - E
+  - J
+  - K
+  voltages:
+  - 127
+  - 220
+  alternative-spellings:
+  - Madagasikara
+  globe: europe-africa
+
+- code: MW
+  name: Malawi
+  plugs:
+  - G
+  voltages:
+  - 230
+  globe: europe-africa
+
+- code: MY
+  name: Malaysia
+  plugs:
+  - A
+  - C
+  - G
+  - M
+  voltages:
+  - 240
+  globe: asia-australia
+
+- code: MV
+  name: Maldives
+  determiner: the
+  plugs:
+  - A
+  - C
+  - D
+  - G
+  - J
+  - K
+  - L
+  voltages:
+  - 230
+  globe: asia-australia
+
+- code: ML
+  name: Mali
+  plugs:
+  - C
+  - E
+  voltages:
+  - 220
+  globe: europe-africa
+
+- code: MT
+  name: Malta
+  plugs:
+  - G
+  voltages:
+  - 230
+  amazon-tld:
+  - it
+  globe: europe-africa
+
+- code: MH
+  name: Marshall Islands
+  determiner: the
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+  relevancy-booster: 0.5
+  globe: asia-australia
+
+- code: MQ
+  name: Martinique
+  plugs:
+  - C
+  - D
+  - E
+  voltages:
+  - 220
+  globe: americas
+
+- code: MR
+  name: Mauritania
+  plugs:
+  - C
+  voltages:
+  - 220
+  alternative-spellings:
+  - الموريتانية
+  globe: europe-africa
+
+- code: MU
+  name: Mauritius
+  plugs:
+  - C
+  - G
+  voltages:
+  - 230
+  globe: asia-australia
+
+- code: MX
+  name: Mexico
+  plugs:
+  - A
+  - B
+  voltages:
+  - 127
+  amazon-tld:
+  - com.mx
+  relevancy-booster: 1.5
+  alternative-spellings:
+  - Mexicanos
+  globe: americas
+
+- code: MD
+  name: Moldova
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+  amazon-tld:
+  - de
+  globe: europe-africa
+
+- code: MC
+  name: Monaco
+  plugs:
+  - C
+  - D
+  - E
+  - F
+  voltages:
+  - 230
+  amazon-tld:
+  - fr
+  globe: europe-africa
+
+- code: MN
+  name: Mongolia
+  plugs:
+  - C
+  - E
+  voltages:
+  - 220
+  alternative-spellings:
+  - Mongγol
+  - ulus
+  - Монгол
+  - улс
+  globe: asia-australia
+
+- code: ME
+  name: Montenegro
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  amazon-tld:
+  - it
+  globe: europe-africa
+
+- code: MS
+  name: Montserrat
+  plugs:
+  - A
+  - B
+  voltages:
+  - 230
+  relevancy-booster: 0.5
+  globe: americas
+
+- code: MA
+  name: Morocco
+  plugs:
+  - C
+  - E
+  voltages:
+  - 127
+  - 220
+  alternative-spellings:
+  - المغرب
+  globe: europe-africa
+
+- code: MZ
+  name: Mozambique
+  plugs:
+  - C
+  - F
+  - M
+  voltages:
+  - 220
+  alternative-spellings:
+  - Moçambique
+  globe: europe-africa
+
+- code: MM
+  name: Myanmar
+  plugs:
+  - C
+  - D
+  - F
+  - G
+  voltages:
+  - 230
+  alternative-spellings:
+  - Burma
+  globe: asia-australia
+
+- code: NA
+  name: Namibia
+  plugs:
+  - D
+  - M
+  voltages:
+  - 220
+  alternative-spellings:
+  - Namibië
+  globe: europe-africa
+
+- code: NR
+  name: Nauru
+  plugs:
+  - I
+  voltages:
+  - 240
+  relevancy-booster: 0.5
+  alternative-spellings:
+  - Naoero
+  globe: asia-australia
+
+- code: NP
+  name: Nepal
+  plugs:
+  - C
+  - D
+  - M
+  voltages:
+  - 230
+  amazon-tld:
+  - in
+  alternative-spellings:
+  - नेपाल
+  globe: asia-australia
+
+- code: NL
+  name: Netherlands
+  determiner: the
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  alternative-spellings:
+  - Holland
+  - Nederland
+  amazon-tld:
+  - nl
+  relevancy-booster: 1.5
+  globe: europe-africa
+
+- code: NC
+  name: New Caledonia
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+  relevancy-booster: 0.5
+  globe: asia-australia
+
+- code: NZ
+  name: New Zealand
+  plugs:
+  - I
+  voltages:
+  - 230
+  amazon-tld:
+  - com.au
+  alternative-spellings:
+  - Aotearoa
+  globe: asia-australia
+
+- code: NI
+  name: Nicaragua
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+  globe: americas
+
+- code: NE
+  name: Niger
+  plugs:
+  - A
+  - B
+  - C
+  - D
+  - E
+  - F
+  voltages:
+  - 220
+  alternative-spellings:
+  - Nijar
+  globe: europe-africa
+
+- code: NG
+  name: Nigeria
+  plugs:
+  - D
+  - G
+  voltages:
+  - 230
+  relevancy-booster: 1.5
+  alternative-spellings:
+  - Nijeriya
+  - Naíjíríà
+  globe: europe-africa
+
+- code: NU
+  name: Niue
+  plugs:
+  - I
+  voltages:
+  - 230
+  amazon-tld:
+  - com.au
+  relevancy-booster: 0.5
+  globe: asia-australia
+
+- code: NF
+  name: Norfolk Island
+  plugs:
+  - I
+  voltages:
+  - 230
+  amazon-tld:
+  - com.au
+  relevancy-booster: 0.5
+  globe: asia-australia
+
+- code: KP
+  name: North Korea
+  plugs:
+  - A
+  - C
+  - F
+  voltages:
+  - 220
+  - 110
+  alternative-spellings:
+  - Democratic People's Republic of Korea
+  globe: asia-australia
+
+- code: MP
+  name: Northern Mariana Islands
+  determiner: the
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+  relevancy-booster: 0.5
+  globe: asia-australia
+
+- code: NO
+  name: Norway
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  amazon-tld:
+  - co.uk
+  - de
+  relevancy-booster: 1.5
+  alternative-spellings:
+  - Norge
+  - Noreg
+  globe: europe-africa
+
+- code: OM
+  name: Oman
+  plugs:
+  - C
+  - G
+  voltages:
+  - 240
+  alternative-spellings:
+  - عمان
+  globe: europe-africa
+
+- code: PK
+  name: Pakistan
+  plugs:
+  - C
+  - D
+  - G
+  - M
+  voltages:
+  - 230
+  relevancy-booster: 2
+  alternative-spellings:
+  - پاکستان
+  globe: asia-australia
+
+- code: PW
+  name: Palau
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+  relevancy-booster: 0.5
+  globe: asia-australia
+
+- code: PS
+  name: Palestine
+  plugs:
+  - C
+  - H
+  - M
+  voltages:
+  - 230
+  relevancy-booster: 0.5
+  alternative-spellings:
+  - پاکستان
+  - Palestinian Territory, Occupied
+  globe: europe-africa
+
+- code: PA
+  name: Panama
+  plugs:
+  - A
+  - B
+  voltages:
+  - 110
+
+- code: PG
+  name: Papua New Guinea
+  plugs:
+  - I
+  voltages:
+  - 240
+  globe: americas
+
+- code: PY
+  name: Paraguay
+  plugs:
+  - C
+  voltages:
+  - 220
+  globe: americas
+
+- code: PE
+  name: Peru
+  plugs:
+  - A
+  - B
+  - C
+  voltages:
+  - 220
+  globe: americas
+
+- code: PH
+  name: Philippines
+  determiner: the
+  plugs:
+  - A
+  - B
+  - C
+  voltages:
+  - 220
+  relevancy-booster: 1.5
+  alternative-spellings:
+  - Pilipinas
+  globe: asia-australia
+
+- code: PN
+  name: Pitcairn
+  plugs:
+  - I
+  voltages:
+  - 230
+  amazon-tld:
+  - com.au
+  relevancy-booster: 0.5
+  globe: asia-australia
+
+- code: PL
+  name: Poland
+  plugs:
+  - C
+  - E
+  voltages:
+  - 230
+  amazon-tld:
+  - de
+  relevancy-booster: 1.25
+  alternative-spellings:
+  - Polska
+  globe: europe-africa
+
+- code: PT
+  name: Portugal
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  amazon-tld:
+  - es
+  relevancy-booster: 1.5
+  alternative-spellings:
+  - Portuguesa
+  globe: europe-africa
+
+- code: PR
+  name: Puerto Rico
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+  globe: americas
+
+- code: QA
+  name: Qatar
+  plugs:
+  - D
+  - G
+  voltages:
+  - 240
+  alternative-spellings:
+  - قطر
+  globe: europe-africa
+
+- code: RE
+  name: Réunion
+  plugs:
+  - E
+  voltages:
+  - 220
+  amazon-tld:
+  - fr
+  alternative-spellings:
+  - Reunion
+  globe: asia-australia
+
+- code: RO
+  name: Romania
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  amazon-tld:
+  - de
+  alternative-spellings:
+  - Rumania
+  - Roumania
+  - România
+  globe: europe-africa
+
+- code: RU
+  name: Russia
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+  alternative-spellings:
+  - Russian Federation
+  - Rossiya
+  - Российская
+  - Россия
+  amazon-tld:
+  - de
+  relevancy-booster: 2.5
+  globe: europe-africa
+
+- code: RW
+  name: Rwanda
+  plugs:
+  - C
+  - J
+  voltages:
+  - 230
+  globe: europe-africa
+
+- code: BL
+  name: Saint Barthélemy
+  plugs:
+  - E
+  voltages:
+  - 220
+  alternative-spellings:
+  - St. Barthelemy
+  globe: americas
+
+- code: KN
+  name: Saint Kitts and Nevis
+  plugs:
+  - A
+  - B
+  - D
+  - G
+  voltages:
+  - 230
+  alternative-spellings:
+  - St. Kitts and Nevis
+  globe: americas
+
+- code: LC
+  name: Saint Lucia
+  plugs:
+  - G
+  voltages:
+  - 240
+  alternative-spellings:
+  - St. Lucia
+  globe: americas
+
+- code: MF
+  name: Saint Martin
+  plugs:
+  - A
+  - B
+  - C
+  - F
+  voltages:
+  - 110
+  - 220
+  alternative-spellings:
+  - St. Martin
+  globe: americas
+
+- code: PM
+  name: Saint Pierre and Miquelon
+  plugs:
+  - E
+  voltages:
+  - 230
+  alternative-spellings:
+  - St. Pierre and Miquelon
+  globe: americas
+
+- code: VC
+  name: Saint Vincent and the Grenadines
+  plugs:
+  - A
+  - C
+  - E
+  - G
+  - I
+  - K
+  voltages:
+  - 230
+  alternative-spellings:
+  - St. Vincent and the Grenadines
+  globe: americas
+
+- code: WS
+  name: Samoa
+  plugs:
+  - I
+  voltages:
+  - 230
+  globe: asia-australia
+
+- code: SM
+  name: San Marino
+  plugs:
+  - C
+  - F
+  - L
+  voltages:
+  - 230
+  amazon-tld:
+  - it
+  alternative-spellings:
+  - RSM Repubblica
+  globe: europe-africa
+
+- code: ST
+  name: São Tomé and Príncipe
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+  globe: europe-africa
+
+- code: SA
+  name: Saudi Arabia
+  plugs:
+  - G
+  voltages:
+  - 127
+  - 220
+  alternative-spellings:
+  - السعودية
+  globe: europe-africa
+
+- code: SN
+  name: Senegal
+  plugs:
+  - C
+  - D
+  - E
+  - K
+  voltages:
+  - 230
+  alternative-spellings:
+  - Sénégal
+  globe: europe-africa
+
+- code: RS
+  name: Serbia
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  amazon-tld:
+  - de
+  alternative-spellings:
+  - Србија
+  - Srbija
+  globe: europe-africa
+
+- code: SC
+  name: Seychelles
+  plugs:
+  - G
+  voltages:
+  - 240
+  relevancy-booster: 0.5
+  globe: europe-africa
+
+- code: SL
+  name: Sierra Leone
+  plugs:
+  - D
+  - G
+  voltages:
+  - 230
+  globe: europe-africa
+
+- code: SG
+  name: Singapore
+  plugs:
+  - C
+  - G
+  - M
+  voltages:
+  - 230
+  alternative-spellings:
+  - Singapura
+  - சிங்கப்பூர்
+  - குடியரசு
+  - 新加坡共和国
+  globe: asia-australia
+
+- code: SK
+  name: Slovakia
+  plugs:
+  - C
+  - E
+  voltages:
+  - 230
+  amazon-tld:
+  - de
+  alternative-spellings:
+  - Slovenská
+  - Slovensko
+  globe: europe-africa
+
+- code: SI
+  name: Slovenia
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  amazon-tld:
+  - de
+  alternative-spellings:
+  - Slovenija
+  globe: europe-africa
+
+- code: SB
+  name: Solomon Islands
+  determiner: the
+  plugs:
+  - G
+  - I
+  voltages:
+  - 220
+  globe: asia-australia
+
+- code: SO
+  name: Somalia
+  plugs:
+  - C
+  voltages:
+  - 220
+  alternative-spellings:
+  - الصومال
+  globe: europe-africa
+
+- code: ZA
+  name: South Africa
+  plugs:
+  - C
+  - D
+  - M
+  - N
+  voltages:
+  - 230
+  alternative-spellings:
+  - RSA Suid-Afrika
+  globe: europe-africa
+
+- code: KR
+  name: South Korea
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+  alternative-spellings:
+  - Republic of Korea
+  relevancy-booster: 1.5
+  globe: asia-australia
+
+- code: ES
+  name: Spain
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  amazon-tld:
+  - es
+  relevancy-booster: 2
+  alternative-spellings:
+  - España
+  globe: europe-africa
+
+- code: LK
+  name: Sri Lanka
+  plugs:
+  - D
+  - G
+  - M
+  voltages:
+  - 230
+  amazon-tld:
+  - in
+  alternative-spellings:
+  - ශ්‍රී
+  - ලංකා
+  - இலங்கை
+  - Ceylon
+  globe: asia-australia
+
+- code: SD
+  name: Sudan
+  plugs:
+  - C
+  - D
+  voltages:
+  - 230
+  alternative-spellings:
+  - السودان
+  globe: europe-africa
+
+- code: SR
+  name: Suriname
+  plugs:
+  - C
+  - F
+  voltages:
+  - 127
+  alternative-spellings:
+  - शर्नम्
+  - Sarnam
+  - Sranangron
+  globe: asia-australia
+
+- code: SZ
+  name: Swaziland
+  plugs:
+  - M
+  voltages:
+  - 230
+  alternative-spellings:
+  - weSwatini
+  - Swatini
+  - Ngwane
+  globe: europe-africa
+
+- code: SJ
+  name: Svalbard and Jan Mayen
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  amazon-tld:
+  - co.uk
+  - de
+  relevancy-booster: 0.5
+  globe: europe-africa
+
+- code: SE
+  name: Sweden
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  amazon-tld:
+  - co.uk
+  - de
+  relevancy-booster: 1.5
+  alternative-spellings:
+  - Sverige
+  globe: europe-africa
+
+- code: CH
+  name: Switzerland
+  plugs:
+  - C
+  - J
+  voltages:
+  - 230
+  amazon-tld:
+  - de
+  - fr
+  - it
+  relevancy-booster: 1.5
+  alternative-spellings:
+  - Swiss Confederation
+  - Schweiz
+  - Suisse
+  - Svizzera
+  - Svizra
+  globe: europe-africa
+
+- code: SY
+  name: Syria
+  plugs:
+  - C
+  - E
+  - L
+  voltages:
+  - 220
+  alternative-spellings:
+  - Syrian Arab Republic
+  - سورية
+  globe: europe-africa
+
+- code: TW
+  name: Taiwan
+  plugs:
+  - A
+  - B
+  voltages:
+  - 110
+  alternative-spellings:
+  - 台灣
+  - 臺灣
+  globe: asia-australia
+
+- code: TJ
+  name: Tajikistan
+  plugs:
+  - C
+  - F
+  - I
+  voltages:
+  - 220
+  alternative-spellings:
+  - Тоҷикистон
+  - Toçikiston
+  globe: asia-australia
+
+- code: TZ
+  name: Tanzania
+  plugs:
+  - D
+  - G
+  voltages:
+  - 230
+  globe: europe-africa
+
+- code: TH
+  name: Thailand
+  plugs:
+  - A
+  - B
+  - C
+  - F
+  voltages:
+  - 220
+  alternative-spellings:
+  - ประเทศไทย
+  - Prathet Thai
+  globe: asia-australia
+
+- code: TL
+  name: Timor-Leste
+  plugs:
+  - C
+  - E
+  - F
+  - I
+  voltages:
+  - 220
+  globe: asia-australia
+
+- code: TG
+  name: Togo
+  plugs:
+  - C
+  voltages:
+  - 220
+  alternative-spellings:
+  - Togolese
+  globe: europe-africa
+
+- code: TK
+  name: Tokelau
+  plugs:
+  - I
+  voltages:
+  - 230
+  amazon-tld:
+  - com.au
+  relevancy-booster: 0.5
+  globe: asia-australia
+
+- code: TO
+  name: Tonga
+  plugs:
+  - I
+  voltages:
+  - 240
+  globe: asia-australia
+
+- code: TT
+  name: Trinidad and Tobago
+  plugs:
+  - A
+  - B
+  voltages:
+  - 115
+  globe: americas
+
+- code: TN
+  name: Tunisia
+  plugs:
+  - C
+  - E
+  voltages:
+  - 230
+  alternative-spellings:
+  - تونس
+  globe: europe-africa
+
+- code: TR
+  name: Turkey
+  plugs:
+  - C
+  - F
+  voltages:
+  - 230
+  alternative-spellings:
+  - Türkiye
+  - Turkiye
+  globe: europe-africa
+
+- code: TM
+  name: Turkmenistan
+  plugs:
+  - B
+  - C
+  - F
+  voltages:
+  - 220
+  alternative-spellings:
+  - Türkmenistan
+  globe: asia-australia
+
+- code: TC
+  name: Turks and Caicos Islands
+  determiner: the
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+  relevancy-booster: 0.5
+  globe: americas
+
+- code: TV
+  name: Tuvalu
+  plugs:
+  - I
+  voltages:
+  - 220
+  globe: asia-australia
+
+- code: UG
+  name: Uganda
+  plugs:
+  - G
+  voltages:
+  - 240
+  globe: europe-africa
+
+- code: UA
+  name: Ukraine
+  plugs:
+  - C
+  - F
+  voltages:
+  - 220
+  amazon-tld:
+  - de
+  alternative-spellings:
+  - Ukrayina
+  - Україна
+  globe: europe-africa
+
+- code: AE
+  name: UAE
+  determiner: the
+  plugs:
+  - C
+  - D
+  - G
+  voltages:
+  - 220
+  alternative-spellings:
+  - United Arab Emirates
+  - الإمارات
   globe: europe-africa
 
 - code: GB
@@ -84,59 +2666,118 @@
   relevancy-booster: 2.5
   globe: europe-africa
 
-- code: JP
-  name: Japan
+- code: US
+  name: USA
+  determiner: the
   plugs:
   - A
   - B
   voltages:
-  - 100
-  amazon-tld:
-  - co.jp
+  - 120
   alternative-spellings:
-  - Nippon
-  - Nihon
-  - 日本
-  relevancy-booster: 2.5
-  globe: asia-australia
+  - United States of America
+  - America
+  relevancy-booster: 3.5
+  globe: americas
 
-- code: LA
-  name: Laos
+- code: VI
+  name: US Virgin Islands
+  determiner: the
   plugs:
   - A
   - B
+  voltages:
+  - 110
+  relevancy-booster: 0.5
+  globe: americas
+
+- code: UY
+  name: Uruguay
+  plugs:
   - C
+  - F
+  - I
+  - L
+  voltages:
+  - 230
+  globe: americas
+
+- code: UZ
+  name: Uzbekistan
+  plugs:
+  - C
+  - I
+  voltages:
+  - 220
+  alternative-spellings:
+  - Ўзбекистон
+  - O'zbekstan
+  - O‘zbekiston
+  globe: asia-australia
+
+- code: VU
+  name: Vanuatu
+  plugs:
+  - C
+  - G
+  - I
+  voltages:
+  - 220
+  globe: asia-australia
+
+- code: VE
+  name: Venezuela
+  plugs:
+  - A
+  - B
+  voltages:
+  - 120
+  globe: americas
+
+- code: VN
+  name: Vietnam
+  plugs:
+  - A
+  - C
+  - F
+  voltages:
+  - 220
+  relevancy-booster: 1.5
+  alternative-spellings:
+  - Việt Nam
+  globe: asia-australia
+
+- code: WF
+  name: Wallis and Funtuna
+  plugs:
   - E
+  voltages:
+  - 220
+  relevancy-booster: 0.5
+  globe: asia-australia
+
+- code: EH
+  name: Western Sahara
+  plugs:
+  - C
   - F
   voltages:
   - 230
   alternative-spellings:
-  - Lao People's Democratic Republic
-  - Lao PDR
-  globe: asia-australia
+  - لصحراء الغربية
+  globe: europe-africa
 
-- code: KP
-  name: North Korea
+- code: YE
+  name: Yemen
   plugs:
   - A
-  - C
-  - F
+  - D
+  - G
   voltages:
-  - 220
-  - 110
+  - 230
   alternative-spellings:
-  - Democratic People's Republic of Korea
-  globe: asia-australia
-
-- code: PE
-  name: Peru
-  plugs:
-  - A
-  - B
-  - C
-  voltages:
-  - 220
-  globe: americas
+  - اليمن
+  globe: europe-africa
 
 - code: ZM
   name: Zambia
@@ -146,4 +2787,13 @@
   - G
   voltages:
   - 230
+  globe: europe-africa
+
+- code: ZW
+  name: Zimbabwe
+  plugs:
+  - D
+  - G
+  voltages:
+  - 220
   globe: europe-africa
