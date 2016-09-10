@@ -1,16 +1,11 @@
 B009GFPGZY:
-  price:
-  - UK: £1.87 & free UK delivery
   from:
   - G
   to:
   - A
 
 # Universal-except-G to A  - http://www.amazon.co.uk/dp/B013UXQ976/
-
 B013UXQ976:
-  price:
-  - UK: TBD
   from:
   - A
   - B
@@ -27,10 +22,7 @@ B013UXQ976:
   - A
 
 # Universal to B - http://www.amazon.co.uk/dp/B013UXQAUM
-
 B013UXQAUM:
-  price:
-  - UK: TBD
   from:
   - A
   - B
@@ -48,10 +40,7 @@ B013UXQAUM:
   - B
 
 # Universal to CKJN - http://www.amazon.co.uk/dp/B013UXQDQ8
-
 B013UXQDQ8:
-  price:
-  - UK: TBD
   from:
   - A
   - B
@@ -71,11 +60,8 @@ B013UXQDQ8:
   - K
   - N
 
-  # Universal to D - http://www.amazon.co.uk/dp/B013UXQIR2
-
+# Universal to D - http://www.amazon.co.uk/dp/B013UXQIR2
 B013UXQIR2:
-  price:
-  - UK: TBD
   from:
   - A
   - B
@@ -93,10 +79,7 @@ B013UXQIR2:
   - D
 
 # Universal to EF - http://www.amazon.co.uk/dp/B013UXQFH
-
 B013UXQFH:
-  price:
-  - UK: TBD
   from:
   - A
   - B
@@ -115,10 +98,7 @@ B013UXQFH:
   - F
 
 # Universal to G - http://www.amazon.co.uk/dp/B008JCVGYU/
-
 B008JCVGYU:
-  price:
-  - UK: TBD
   from:
   - A
   - B
@@ -136,10 +116,7 @@ B008JCVGYU:
   - G
 
 # Universal to H - http://www.amazon.co.uk/dp/B005JK67US
-
 B005JK67US:
-  price:
-  - UK: TBD
   from:
   - A
   - B
@@ -157,10 +134,7 @@ B005JK67US:
   - H
 
 # Universal to I - http://www.amazon.co.uk/dp/B00472RQAO
-
 B00472RQAO:
-  price:
-  - UK: TBD
   from:
   - A
   - B
@@ -178,10 +152,7 @@ B00472RQAO:
   - I
 
 # Universal to L - http://www.amazon.co.uk/gp/B013UXQ05M/
-
 B013UXQ05M:
-  price:
-  - UK: TBD
   from:
   - A
   - B
@@ -198,11 +169,8 @@ B013UXQ05M:
   to:
   - L
 
-  # Universal to M - http://www.amazon.co.uk/dp/B008JCVGM2/
-
+# Universal to M - http://www.amazon.co.uk/dp/B008JCVGM2/
 B008JCVGM2:
-  price:
-  - UK: TBD
   from:
   - A
   - B
@@ -220,20 +188,14 @@ B008JCVGM2:
   - M
 
 # M to G - http://www.amazon.co.uk/dp/B000OLWRNI
-
 B000OLWRNI:
-  price:
-  - USA: TBD
   from:
   - M
   to:
   - G
 
 # M to CEFJKN - http://www.amazon.com/dp/B009K7V68E/
-
 B009K7V68E:
-  price:
-  - USA: TBD pkus shipping
   from:
   - M
   to:
@@ -245,12 +207,8 @@ B009K7V68E:
   - N
 
 # M to I - http://www.amazon.com/dp/B009KA4HY6
-
 B009KA4HY6:
-  price:
-  - USA: TBD plus shipping
   from:
   - M
   to:
   - I
-
