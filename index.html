@@ -20,8 +20,11 @@ layout: home
       <p>Where are you travelling <strong>to</strong>?</p>
       {% include country-select.html name="destination" %}
 
-      <p class="error-message">
+      <p class="error-message blank">
         Please enter where you’re travelling from and/or where you’re travelling to
+      </p>
+      <p class="error-message match">
+        Please enter different countries for where you’re travelling from and to
       </p>
 
       <p>
