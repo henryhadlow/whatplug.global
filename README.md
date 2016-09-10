@@ -26,7 +26,7 @@
 - [ ] Prepare to go live!
   - [x] Switch to using system fonts instead of loading Roboto
   - [ ] Swap the test countries for the real countries
-  - [ ] Tweak the headline to cover partial matches
+  - [x] Tweak the headline to cover partial matches
   - [ ] Buy domain whatplug.global
   - [ ] Update or remove CNAME
   - [ ] Set up Google Apps and email

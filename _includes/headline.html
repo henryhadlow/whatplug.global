@@ -5,6 +5,11 @@
       You’re all set. Plugs from {{ page.from.determiner }} {{ page.from.name }} work just fine in {{ page.to.determiner }} {{ page.to.name }}
     </h1>
 
+  {% elsif page.plug-match-situation == 'partial-match' %}
+    <h1>
+      Some plugs from {{ page.from.determiner }} {{ page.from.name }} won’t work in {{ page.to.determiner }} {{ page.to.name }}
+    </h1>
+
   {% else %}
     <h1>
       Plugs from {{ page.from.determiner }} {{ page.from.name }} won’t work in {{ page.to.determiner }} {{ page.to.name }}
