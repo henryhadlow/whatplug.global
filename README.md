@@ -19,12 +19,7 @@
 
 - [x] Tweak no-js journey from homepage
 - [x] Improve feedback email content
-- [ ] Optimise html, css and js
-  - [ ] Minify the js using a plugin
-  - [ ] Figure out what js is required for each page type
-  - [ ] Figure out what css is required for each page type
-  - [ ] Inline the css
-  - [ ] Inline the html?
+- [x] Optimise html, css and js
 - [ ] Take another look at Etienne’s localisation data
 - [ ] Sign up for my own Amazon Associates accounts(?)
 - [ ] Check and update the list of adapters

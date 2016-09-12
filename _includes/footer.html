@@ -15,3 +15,17 @@
     </p>
   </div>
 </footer>
+
+{% if page.from and page.to %}
+  <script src="/js/combo.js"></script>
+{% elsif page.url == "/" or page.from or page.to %}
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.11.0/jquery-ui.min.js"></script>
+  {% if page.url == "/" %}
+    <script src="/js/home.js"></script>
+  {% else %}
+  <script src="/js/from-to.js"></script>
+  {% endif %}
+{% endif %}
+
+{% include google-analytics.html %}
