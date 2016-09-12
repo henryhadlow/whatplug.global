@@ -17,21 +17,12 @@
 
 ## To do
 
-### For MVP
-- [x] Implement type-ahead country selector
-- [x] Rebrand as whatplug.global
-- [x] Make the globe emoji logo depend on the country location
-- [x] Make upsell items work with Amazon associates
-- [x] Prevent user navigating to /from/x/to/x from the homepage
-- [x] Prepare to go live!
-- [x] Use gem s3_website to deploy to s3
-
-### Later
+- [x] Tweak no-js journey from homepage
+- [x] Improve feedback email content
+- [x] Optimise html, css and js
 - [ ] Take another look at Etienne’s localisation data
 - [ ] Sign up for my own Amazon Associates accounts(?)
 - [ ] Check and update the list of adapters
-- [ ] Optimise html, css and js
-- [ ] Set up Amazon Cloudfront CDN
 - [ ] Redesign the pages to show plugs and sockets on separate lines
 - [ ] Make voltage work for >1 voltage
 - [ ] Stop input field placeholder text including the current country

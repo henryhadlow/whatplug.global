@@ -4,7 +4,7 @@
     {% unless country.code == page.from.code or country.code == page.to.code %}
       <li>
         <a href="{% case include.list %}
-           {% when "homepage-origins" %}/from/{{ country.name | to_url }}
+           {% when "homepage-destinations" %}/to/{{ country.name | to_url }}
            {% when "origins" %}/from/{{ country.name | to_url }}/to/{{ page.to.name | to_url }}
            {% when "destinations" %}/from/{{ page.from.name | to_url }}/to/{{ country.name | to_url }}
            {% endcase %}

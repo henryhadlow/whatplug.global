@@ -1,8 +1,4 @@
----
-# Only the main Sass file needs front matter (the dashes are enough)
----
 @charset "utf-8";
-
 $site-width: 600px;
 $unit: 5px; // all spacing in multiples of this unit
 
@@ -11,7 +7,6 @@ $unit: 5px; // all spacing in multiples of this unit
 @import "conditionals";  // media query helpers
 @import "css3";          // mixins for CSS properties that require vendor prefixes
 @import "shims";         // ways of normalising properties across browsers
-@import "grid-layout";
 
 @import "reset";
 
@@ -20,11 +15,4 @@ $unit: 5px; // all spacing in multiples of this unit
 @import "typography";
 @import "links";
 @import "buttons";
-@import "errors";
-
 @import "header";
-@import "electricals";
-@import "adapters";
-@import "upsell";
-
-@import "country-select";

@@ -3,7 +3,8 @@
     <hr>
     {% unless include.home %}
       <p>
-        Is there anything wrong with this page? <a href="mailto:{{ site.email }}">Let&nbsp;us&nbsp;know</a>
+        Is there anything wrong with this page?
+        <a href="mailto:{{ site.email }}?subject=Problem%20with%20{{ site.url | remove: "https://" }}{{ page.url }}&body=Hi,%0D%0A%0D%0AI%20noticed%20a%20problem%20with%20{{ site.url | remove: "https://" }}{{ page.url }}.%0D%0A%0D%0A**%20What%20went%20wrong%3F%20**%0D%0A%0D%0A**%20How%20could%20we%20improve%20it%3F%20**%0D%0A%0D%0A">Let&nbsp;us&nbsp;know</a>
       </p>
     {% endunless %}
     <p>
@@ -14,3 +15,17 @@
     </p>
   </div>
 </footer>
+
+{% if page.from and page.to %}
+  <script src="/js/combo.js"></script>
+{% elsif page.url == "/" or page.from or page.to %}
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.11.0/jquery-ui.min.js"></script>
+  {% if page.url == "/" %}
+    <script src="/js/home.js"></script>
+  {% else %}
+  <script src="/js/from-to.js"></script>
+  {% endif %}
+{% endif %}
+
+{% include google-analytics.html %}
