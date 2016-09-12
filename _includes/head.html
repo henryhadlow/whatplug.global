@@ -11,7 +11,20 @@
 
   {% include favicons.html %}
 
-  <link rel="stylesheet" href="{{ "/css/main.css" | prepend: site.baseurl }}">
+  <style type="text/css">
+  {% capture inline_scss %}
+    {% if page.url == "/" %}
+      {% include css/home.scss %}
+    {% elsif page.from and page.to %}
+      {% include css/combo.scss %}
+    {% elsif page.from or page.to %}
+      {% include css/from-to.scss %}
+    {% else %}
+      {% include css/base.scss %}
+    {% endif %}
+  {% endcapture %}
+  {{ inline_scss | scssify }}
+  </style>
 
   <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
 
