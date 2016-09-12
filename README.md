@@ -18,7 +18,7 @@
 ## To do
 
 - [x] Tweak no-js journey from homepage
-- [ ] Improve feedback email content
+- [x] Improve feedback email content
 - [ ] Optimise html, css and js
   - [ ] Minify the js using a plugin
   - [ ] Figure out what js is required for each page type
