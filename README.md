@@ -26,7 +26,6 @@
 - [x] Tweak no-js journey from homepage
 - [x] Improve feedback email content
 - [x] Optimise html, css and js
-- [ ] Randomise the placeholder text using js
 - [x] Update Amazon Associates IDs
 - [x] Add alias for Sao Tome and Principe
 - [x] Add upsell image width and height
