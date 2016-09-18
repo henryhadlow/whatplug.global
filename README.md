@@ -29,6 +29,7 @@
 - [ ] Add alias for Sao Tome and Principe
 - [ ] Add upsell image width and height
 - [ ] Randomise the placeholder text using js
+- [x] Update Amazon Associates IDs
 - [ ] Check the plugs and sockets against Lonely Planet’s data
 - [ ] Take another look at Etienne’s localisation data
 - [ ] Sign up for my own Amazon Associates accounts(?)
