@@ -14,10 +14,10 @@ layout: home
 
   <section class="country-select wrapper">
     <form>
-      <p>What country are you travelling <strong>from</strong>?</p>
+      <label for="input-origin">What country are you travelling <strong>from</strong>?</label>
       {% include country-select.html name="origin" %}
 
-      <p>What country are you travelling <strong>to</strong>?</p>
+      <label for="input-destination">What country are you travelling <strong>to</strong>?</label>
       {% include country-select.html name="destination" %}
 
       <p class="error-message blank">

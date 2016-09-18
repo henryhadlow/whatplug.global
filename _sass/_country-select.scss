@@ -6,6 +6,10 @@
 .country-select {
   display: none;
 }
+label {
+  display: block;
+  @extend %vertical-rhythm;
+}
 
 .ui-autocomplete {
   padding: 0;
