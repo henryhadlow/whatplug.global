@@ -31,6 +31,7 @@
 - [x] Update Amazon Associates IDs
 - [x] Add upsell image width and height
 - [ ] Check the plugs and sockets against Lonely Planet’s data
+- [x] Add 'country' to the name field thing
 - [ ] Take another look at Etienne’s localisation data
 - [ ] Sign up for my own Amazon Associates accounts(?)
 - [ ] Check and update the list of adapters

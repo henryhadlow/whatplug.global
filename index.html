@@ -14,14 +14,14 @@ layout: home
 
   <section class="country-select wrapper">
     <form>
-      <p>Where are you travelling <strong>from</strong>?</p>
+      <p>What country are you travelling <strong>from</strong>?</p>
       {% include country-select.html name="origin" %}
 
-      <p>Where are you travelling <strong>to</strong>?</p>
+      <p>What country are you travelling <strong>to</strong>?</p>
       {% include country-select.html name="destination" %}
 
       <p class="error-message blank">
-        Please enter where you’re travelling from and/or where you’re travelling to
+        Please enter the countries you’re travelling from and/or to
       </p>
       <p class="error-message match">
         Please enter different countries for where you’re travelling from and to
@@ -34,7 +34,7 @@ layout: home
   </section>
 
   <section class="country-list wrapper">
-    <p>Where are you travelling to?</p>
+    <p>What country are you travelling to?</p>
     {% include country-list.html list="homepage-destinations" %}
   </section>
 </div>
