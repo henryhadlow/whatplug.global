@@ -2184,6 +2184,8 @@
   plugs:
   - C
   - F
+  alternative-spellings:
+  - Sao Tome and Principe
   voltages:
   - 220
   globe: europe-africa
