@@ -27,9 +27,9 @@
 - [x] Improve feedback email content
 - [x] Optimise html, css and js
 - [ ] Add alias for Sao Tome and Principe
-- [ ] Add upsell image width and height
 - [ ] Randomise the placeholder text using js
 - [x] Update Amazon Associates IDs
+- [x] Add upsell image width and height
 - [ ] Check the plugs and sockets against Lonely Planet’s data
 - [ ] Take another look at Etienne’s localisation data
 - [ ] Sign up for my own Amazon Associates accounts(?)
