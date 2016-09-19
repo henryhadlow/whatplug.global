@@ -23,11 +23,11 @@
 
 ## To do
 
+- [ ] Redesign the pages to show plugs and sockets on separate lines
+- [ ] Design the 404
 - [ ] Take another look at Etienne’s localisation data
 - [ ] Sign up for my own Amazon Associates accounts(?)
 - [ ] Check and update the list of adapters
-- [ ] Redesign the pages to show plugs and sockets on separate lines
 - [ ] Make voltage work for >1 voltage
-- [ ] Design the 404
 - [ ] Improve the meta descriptions
 - [ ] Take a look at [Trello](https://trello.com/b/SgejFnT7/what-adapter-do-i-need) for other ideas
