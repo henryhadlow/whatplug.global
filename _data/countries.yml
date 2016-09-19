@@ -16,7 +16,7 @@
   - C
   - F
   voltages:
-  - 220
+  - 230
   alternative-spellings:
   - Aaland
   - Aland
@@ -124,6 +124,7 @@
   - 127
   relevancy-booster: 0.5
   globe: americas
+  notes: Aruba mostly uses American type A/B sockets. Some hotels also have European type F sockets.
 
 - code: AU
   name: Australia
@@ -182,6 +183,7 @@
 - code: BD
   name: Bangladesh
   plugs:
+  - A
   - C
   - D
   - G
@@ -285,6 +287,7 @@
   - 115
   - 230
   globe: americas
+  notes: Bolivia mostly uses European type C sockets, although you’ll occasionally encounter American type A sockets.
 
 - code: BA
   name: Bosnia and Herzegovina
@@ -315,7 +318,7 @@
   - C
   - N
   voltages:
-  - 127
+  - 110
   - 220
   amazon-tld:
   - com.br
@@ -323,6 +326,7 @@
   alternative-spellings:
   - Brasil
   globe: americas
+  notes: The electricity supply isn’t standardised in Brazil. If you’re travelling around the country, get a surge protector.
 
 - code: VG
   name: British Virgin Islands
@@ -435,6 +439,7 @@
   - Caribisch Nederland
   relevancy-booster: 0.5
   globe: americas
+  notes: Aruba mostly uses American type A/B sockets. Some hotels also have European type C/F sockets.
 
 - code: KY
   name: Cayman Islands
@@ -613,6 +618,7 @@
   alternative-spellings:
   - Curacao
   globe: americas
+  notes: Curaçao mostly uses American type A/B sockets. Some hotels also have European type C/F sockets.
 
 - code: CY
   name: Cyprus
@@ -674,6 +680,7 @@
   alternative-spellings:
   - Danmark
   globe: europe-africa
+  notes: Denmark has its own type K socket, but you’ll typically be able to find European type C/E/F sockets, too.
 
 - code: DJ
   name: Djibouti
@@ -784,6 +791,7 @@
   alternative-spellings:
   - ኢትዮጵያ
   globe: europe-africa
+  notes: You’ll typically find European type C/E/F sockets but you’ll also find Italian type L – bring an adapter.
 
 - code: FK
   name: Falkland Islands
@@ -1001,7 +1009,6 @@
   name: Guadeloupe
   plugs:
   - C
-  - D
   - E
   voltages:
   - 230
@@ -1102,7 +1109,6 @@
 - code: HK
   name: Hong Kong
   plugs:
-  - D
   - G
   voltages:
   - 220
@@ -1284,7 +1290,6 @@
 - code: JO
   name: Jordan
   plugs:
-  - B
   - C
   - D
   - F
@@ -1295,6 +1300,7 @@
   alternative-spellings:
   - الأردن
   globe: europe-africa
+  notes: Jordan takes a mix-and-match approach to electrical sockets. It appears to depend largely on what the electrician had to hand during installation. Bring an adapter (or several)!
 
 - code: KZ
   name: Kazakhstan
@@ -1377,8 +1383,6 @@
 - code: LB
   name: Lebanon
   plugs:
-  - A
-  - B
   - C
   - D
   - G
@@ -1387,6 +1391,7 @@
   alternative-spellings:
   - لبنان
   globe: europe-africa
+  notes: You’ll typically find European type C sockets but you’ll also find British type G and type D – bring an adapter.
 
 - code: LS
   name: Lesotho
@@ -1463,10 +1468,7 @@
 - code: MO
   name: Macau
   plugs:
-  - D
-  - F
   - G
-  - M
   voltages:
   - 220
   globe: asia-australia
@@ -1499,6 +1501,7 @@
   alternative-spellings:
   - Madagasikara
   globe: europe-africa
+  notes: You’ll typically find European type C/E sockets but several others are used – bring an adapter.
 
 - code: MW
   name: Malawi
@@ -1511,10 +1514,7 @@
 - code: MY
   name: Malaysia
   plugs:
-  - A
-  - C
   - G
-  - M
   voltages:
   - 240
   globe: asia-australia
@@ -1533,6 +1533,7 @@
   voltages:
   - 230
   globe: asia-australia
+  notes: You’ll typically find British type G sockets but many others are used – bring an adapter.
 
 - code: ML
   name: Mali
@@ -1622,7 +1623,6 @@
   name: Monaco
   plugs:
   - C
-  - D
   - E
   - F
   voltages:
@@ -1693,10 +1693,12 @@
 - code: MM
   name: Myanmar
   plugs:
+  - A
   - C
   - D
   - F
   - G
+  - I
   voltages:
   - 230
   alternative-spellings:
@@ -1789,8 +1791,6 @@
 - code: NE
   name: Niger
   plugs:
-  - A
-  - B
   - C
   - D
   - E
@@ -1892,8 +1892,6 @@
   plugs:
   - C
   - D
-  - G
-  - M
   voltages:
   - 230
   relevancy-booster: 2
@@ -1915,8 +1913,6 @@
   name: Palestine
   plugs:
   - C
-  - H
-  - M
   voltages:
   - 230
   relevancy-booster: 0.5
@@ -1932,6 +1928,7 @@
   - B
   voltages:
   - 110
+  - 120
 
 - code: PG
   name: Papua New Guinea
@@ -2024,7 +2021,6 @@
 - code: QA
   name: Qatar
   plugs:
-  - D
   - G
   voltages:
   - 240
@@ -2035,6 +2031,7 @@
 - code: RE
   name: Réunion
   plugs:
+  - C
   - E
   voltages:
   - 220
@@ -2121,8 +2118,6 @@
 - code: MF
   name: Saint Martin
   plugs:
-  - A
-  - B
   - C
   - F
   voltages:
@@ -2146,16 +2141,14 @@
   name: Saint Vincent and the Grenadines
   plugs:
   - A
-  - C
-  - E
+  - B
   - G
-  - I
-  - K
   voltages:
   - 230
   alternative-spellings:
   - St. Vincent and the Grenadines
   globe: americas
+  notes: Saint Vincent and the Grenadines mostly use British type G sockets. Some hotels also have American type A/B sockets.
 
 - code: WS
   name: Samoa
@@ -2193,6 +2186,10 @@
 - code: SA
   name: Saudi Arabia
   plugs:
+  - A
+  - B
+  - C
+  - F
   - G
   voltages:
   - 127
@@ -2200,6 +2197,7 @@
   alternative-spellings:
   - السعودية
   globe: europe-africa
+  notes: European type C/F sockets are the norm, but British type G sockets are also fairly common. Take both adapters just in case. American type A/B sockets are less common.
 
 - code: SN
   name: Senegal
@@ -2249,9 +2247,7 @@
 - code: SG
   name: Singapore
   plugs:
-  - C
   - G
-  - M
   voltages:
   - 230
   alternative-spellings:
@@ -2297,6 +2293,7 @@
   voltages:
   - 220
   globe: asia-australia
+  notes: Most sockets are the Australian type I, but you’ll also encounter some British type G sockets
 
 - code: SO
   name: Somalia
@@ -2478,7 +2475,6 @@
   plugs:
   - C
   - F
-  - I
   voltages:
   - 220
   alternative-spellings:
@@ -2508,6 +2504,7 @@
   - ประเทศไทย
   - Prathet Thai
   globe: asia-australia
+  notes: Thailand also uses type O plugs. They’re not used anywhere else in the world.
 
 - code: TL
   name: Timor-Leste
@@ -2518,7 +2515,10 @@
   - I
   voltages:
   - 220
+  alternative-spellings:
+  - East Timor
   globe: asia-australia
+  notes: Hotels often have Australian type I sockets. Elsewhere European type C, E and F sockets are more common.
 
 - code: TG
   name: Togo
@@ -2584,7 +2584,6 @@
 - code: TM
   name: Turkmenistan
   plugs:
-  - B
   - C
   - F
   voltages:
@@ -2638,8 +2637,6 @@
   name: UAE
   determiner: the
   plugs:
-  - C
-  - D
   - G
   voltages:
   - 220
@@ -2708,7 +2705,7 @@
   name: Uzbekistan
   plugs:
   - C
-  - I
+  - F
   voltages:
   - 220
   alternative-spellings:
@@ -2720,8 +2717,6 @@
 - code: VU
   name: Vanuatu
   plugs:
-  - C
-  - G
   - I
   voltages:
   - 220
@@ -2744,6 +2739,7 @@
   - F
   voltages:
   - 220
+  - 110
   relevancy-booster: 1.5
   alternative-spellings:
   - Việt Nam

@@ -29,12 +29,12 @@
 - [x] Update Amazon Associates IDs
 - [x] Add alias for Sao Tome and Principe
 - [x] Add upsell image width and height
-- [ ] Check the plugs and sockets against Lonely Planet’s data
 - [x] Add 'country' to the name field thing
 - [x] Add `label` to `input` fields
 - [x] Fix the fact that Ireland doesn't show up first in the placeholder
 - [x] Change the copyright to What adapter do I need Ltd
 - [x] Randomise the placeholder text using js
+- [ ] Check the plugs and sockets against Lonely Planet’s data
 - [ ] Take another look at Etienne’s localisation data
 - [ ] Sign up for my own Amazon Associates accounts(?)
 - [ ] Check and update the list of adapters
