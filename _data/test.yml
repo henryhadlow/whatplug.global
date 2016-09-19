@@ -40,30 +40,6 @@
   relevancy-booster: 3.5
   globe: asia-australia
 
-- code: EG
-  name: Egypt
-  plugs:
-  - C
-  - F
-  voltages:
-  - 220
-  relevancy-booster: 1.5
-  globe: europe-africa
-
-- code: FR
-  name: France
-  plugs:
-  - C
-  - E
-  voltages:
-  - 230
-  amazon-tld:
-  - fr
-  alternative-spellings:
-  - République française
-  relevancy-booster: 2.5
-  globe: europe-africa
-
 - code: GB
   name: UK
   determiner: the
@@ -84,49 +60,18 @@
   relevancy-booster: 2.5
   globe: europe-africa
 
-- code: JP
-  name: Japan
+- code: IE
+  name: Ireland
   plugs:
-  - A
-  - B
-  voltages:
-  - 100
-  amazon-tld:
-  - co.jp
-  alternative-spellings:
-  - Nippon
-  - Nihon
-  - 日本
-  relevancy-booster: 2.5
-  globe: asia-australia
-
-- code: LA
-  name: Laos
-  plugs:
-  - A
-  - B
-  - C
-  - E
-  - F
+  - G
   voltages:
   - 230
+  amazon-tld:
+  - co.uk
+  relevancy-booster: 2.5
   alternative-spellings:
-  - Lao People's Democratic Republic
-  - Lao PDR
-  globe: asia-australia
-
-- code: KP
-  name: North Korea
-  plugs:
-  - A
-  - C
-  - F
-  voltages:
-  - 220
-  - 110
-  alternative-spellings:
-  - Democratic People's Republic of Korea
-  globe: asia-australia
+  - Éire
+  globe: europe-africa
 
 - code: PE
   name: Peru

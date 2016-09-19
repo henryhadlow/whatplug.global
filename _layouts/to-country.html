@@ -13,15 +13,15 @@ layout: default
 <div class="secondary">
   <section class="wrapper">
     <h2>Find out if you need a power adapter</h2>
-    <p>Where are you travelling <strong>from</strong>?</p>
 
     <div class="country-select">
       <form>
+        <label for="input-origin">What country are you travelling <strong>from</strong>?</label>
         {% include country-select.html name = "origin" %}
         <input type="hidden" name="destination-url" value="{{ page.to.name | to_url }}">
 
         <p class="error-message blank">
-          Please enter where you’re travelling from
+          Please enter the country you’re travelling from
         </p>
 
         <p>
@@ -31,6 +31,7 @@ layout: default
     </div>
 
     <div class="country-list">
+      <p>What country are you travelling <strong>from</strong>?</p>
       {% include country-list.html list="origins" %}
     </div>
   </section>

@@ -14,14 +14,14 @@ layout: home
 
   <section class="country-select wrapper">
     <form>
-      <p>Where are you travelling <strong>from</strong>?</p>
+      <label for="input-origin">What country are you travelling <strong>from</strong>?</label>
       {% include country-select.html name="origin" %}
 
-      <p>Where are you travelling <strong>to</strong>?</p>
+      <label for="input-destination">What country are you travelling <strong>to</strong>?</label>
       {% include country-select.html name="destination" %}
 
       <p class="error-message blank">
-        Please enter where you’re travelling from and/or where you’re travelling to
+        Please enter the countries you’re travelling from and/or to
       </p>
       <p class="error-message match">
         Please enter different countries for where you’re travelling from and to
@@ -34,23 +34,7 @@ layout: home
   </section>
 
   <section class="country-list wrapper">
-    <p>Where are you travelling to?</p>
+    <p>What country are you travelling to?</p>
     {% include country-list.html list="homepage-destinations" %}
   </section>
 </div>
-
-<script>
-  $( document ).ready(function() {
-    // Randomise which globe is shown in the logo
-    var rand = Math.random();
-
-    if (rand <= 0.333) {
-      var emojis = "⚡🌍"; // europe-africa globe
-    } else if (rand > 0.333 && rand <= 0.667) {
-      var emojis = "⚡🌏"; // asia-australia globe
-    } else {
-      var emojis = "⚡🌎"; // americas globe
-    }
-    $( ".emojis" ).html(emojis);
-  });
-</script>

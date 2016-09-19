@@ -1,8 +1,33 @@
 (function($){
   $(function(){
+
+    // Randomise the placeholders in the type-ahead fields
+    $.fn.random = function() {
+      return this.eq(~~(Math.random() * this.length));
+    }
+    originOptions = $( "select[name='origin']" ).find( "option[value!='']" );
+    destinationOptions = $( "select[name='destination']" ).find( "option[value!='']" );
+
+    if ( originOptions.length && destinationOptions.length ) {
+      randomOrigin = originOptions.random().attr( "value" );
+      destinationOptions = destinationOptions.filter( "[value!='" + randomOrigin + "']" );
+      randomDestination = destinationOptions.random().attr( "value" );
+      $( "select[name='origin']" ).attr( "placeholder", "eg " + randomOrigin );
+      $( "select[name='destination']" ).attr( "placeholder", "eg " + randomDestination );
+    } else if ( originOptions.length ) {
+      randomOrigin = originOptions.random().attr( "value" );
+      $( "select[name='origin']" ).attr( "placeholder", "eg " + randomOrigin );
+    } else if ( destinationOptions.length ) {
+      randomDestination = destinationOptions.random().attr( "value" );
+      $( "select[name='destination']" ).attr( "placeholder", "eg " + randomDestination );
+    }
+
+    // Swap the columns of links for the type-ahead fields
     $(".country-list").hide();
     $(".country-select").show();
     $('select').selectToAutocomplete();
+
+    // Direct the user to the right place when they submit the form
     $('form').submit(function(){
       formData = $(this).serializeArray();
 
@@ -32,7 +57,7 @@
       // If the origin is supplied, look up the originURL
       if (origin) {
         originValue = origin["value"];
-        selectBox = $( this ).find( "select[name='origin']" ),find( "option[name='origin']" );
+        selectBox = $( this ).find( "select[name='origin']" );
         originOption = selectBox.find( "option[value='" + originValue + "']" );
         var originURL = originOption.attr( "data-origin-url" );
       }
