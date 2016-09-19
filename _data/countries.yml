@@ -5,6 +5,8 @@
   - F
   voltages:
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - افغانستان
   globe: asia-australia
@@ -17,6 +19,8 @@
   - F
   voltages:
   - 230
+  hertz:
+  - 50
   alternative-spellings:
   - Aaland
   - Aland
@@ -31,6 +35,8 @@
   - F
   voltages:
   - 230
+  hertz:
+  - 50
   globe: europe-africa
 
 - code: DZ
@@ -40,6 +46,8 @@
   - F
   voltages:
   - 230
+  hertz:
+  - 50
   alternative-spellings:
   - الجزائر
   globe: europe-africa
@@ -53,6 +61,8 @@
   - I
   voltages:
   - 120
+  hertz:
+  - 60
   relevancy-booster: 0.5
   globe: asia-australia
 
@@ -63,6 +73,8 @@
   - F
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - es
   relevancy-booster: 0.5
@@ -74,6 +86,8 @@
   - C
   voltages:
   - 220
+  hertz:
+  - 50
   globe: europe-africa
 
 - code: AI
@@ -82,6 +96,8 @@
   - A
   voltages:
   - 110
+  hertz:
+  - 60
   relevancy-booster: 0.5
   globe: americas
 
@@ -92,6 +108,8 @@
   - B
   voltages:
   - 230
+  hertz:
+  - 60
   relevancy-booster: 0.5
   globe: americas
 
@@ -101,6 +119,8 @@
   - I
   voltages:
   - 220
+  hertz:
+  - 50
   globe: americas
 
 - code: AM
@@ -110,6 +130,8 @@
   - F
   voltages:
   - 230
+  hertz:
+  - 50
   alternative-spellings:
   - Հայաստան
   globe: europe-africa
@@ -122,6 +144,8 @@
   - F
   voltages:
   - 127
+  hertz:
+  - 60
   relevancy-booster: 0.5
   globe: americas
   notes: Aruba mostly uses American type A/B sockets. Some hotels also have European type F sockets.
@@ -132,6 +156,8 @@
   - I
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - com.au
   relevancy-booster: 1.5
@@ -144,6 +170,8 @@
   - F
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - de
   alternative-spellings:
@@ -159,6 +187,8 @@
   - F
   voltages:
   - 220
+  hertz:
+  - 50
   globe: europe-africa
 
 - code: BS
@@ -168,6 +198,8 @@
   - B
   voltages:
   - 120
+  hertz:
+  - 60
   globe: americas
 
 - code: BH
@@ -176,6 +208,8 @@
   - G
   voltages:
   - 230
+  hertz:
+  - 50
   alternative-spellings:
   - البحرين
   globe: europe-africa
@@ -190,6 +224,8 @@
   - K
   voltages:
   - 220
+  hertz:
+  - 50
   amazon-tld:
   - in
   relevancy-booster: 2
@@ -204,6 +240,8 @@
   - B
   voltages:
   - 115
+  hertz:
+  - 50
   globe: americas
 
 - code: BY
@@ -213,6 +251,8 @@
   - F
   voltages:
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - Беларусь
   globe: europe-africa
@@ -224,6 +264,8 @@
   - E
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - fr
   relevancy-booster: 1.5
@@ -243,6 +285,8 @@
   voltages:
   - 110
   - 220
+  hertz:
+  - 60
   globe: americas
 
 - code: BJ
@@ -252,6 +296,8 @@
   - E
   voltages:
   - 220
+  hertz:
+  - 50
   globe: europe-africa
 
 - code: BM
@@ -261,6 +307,8 @@
   - B
   voltages:
   - 120
+  hertz:
+  - 60
   relevancy-booster: 0.5
   globe: americas
 
@@ -274,6 +322,8 @@
   - M
   voltages:
   - 230
+  hertz:
+  - 50
   alternative-spellings:
   - भूटान
   globe: asia-australia
@@ -286,6 +336,8 @@
   voltages:
   - 115
   - 230
+  hertz:
+  - 50
   globe: americas
   notes: Bolivia mostly uses European type C sockets, although you’ll occasionally encounter American type A sockets.
 
@@ -296,6 +348,8 @@
   - F
   voltages:
   - 230
+  hertz:
+  - 50
   alternative-spellings:
   - BiH
   - Bosna i Hercegovina
@@ -310,6 +364,8 @@
   - M
   voltages:
   - 230
+  hertz:
+  - 50
   globe: europe-africa
 
 - code: BR
@@ -320,6 +376,8 @@
   voltages:
   - 110
   - 220
+  hertz:
+  - 60
   amazon-tld:
   - com.br
   relevancy-booster: 2
@@ -336,6 +394,8 @@
   - B
   voltages:
   - 110
+  hertz:
+  - 60
   relevancy-booster: 0.5
   globe: americas
 
@@ -345,6 +405,8 @@
   - G
   voltages:
   - 240
+  hertz:
+  - 50
   globe: asia-australia
 
 - code: BG
@@ -354,6 +416,8 @@
   - F
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - de
   alternative-spellings:
@@ -367,6 +431,8 @@
   - E
   voltages:
   - 220
+  hertz:
+  - 50
   globe: europe-africa
 
 - code: BI
@@ -376,6 +442,8 @@
   - E
   voltages:
   - 220
+  hertz:
+  - 50
   globe: europe-africa
 
 - code: CV
@@ -385,6 +453,8 @@
   - F
   voltages:
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - Cape Verde
   globe: europe-africa
@@ -397,6 +467,8 @@
   - G
   voltages:
   - 230
+  hertz:
+  - 50
   alternative-spellings:
   - កម្ពុជា
   globe: asia-australia
@@ -408,6 +480,8 @@
   - E
   voltages:
   - 220
+  hertz:
+  - 50
   globe: europe-africa
 
 - code: CA
@@ -417,6 +491,8 @@
   - B
   voltages:
   - 120
+  hertz:
+  - 60
   amazon-tld:
   - ca
   relevancy-booster: 2
@@ -432,6 +508,8 @@
   - F
   voltages:
   - 127
+  hertz:
+  - 60
   alternative-spellings:
   - Bonaire
   - Sint Eustatius
@@ -448,6 +526,8 @@
   - B
   voltages:
   - 120
+  hertz:
+  - 60
   relevancy-booster: 0.5
   globe: americas
 
@@ -458,6 +538,8 @@
   - E
   voltages:
   - 220
+  hertz:
+  - 50
   globe: europe-africa
 
 - code: TD
@@ -469,6 +551,8 @@
   - F
   voltages:
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - تشاد‎
   - Tchad
@@ -481,6 +565,8 @@
   - L
   voltages:
   - 220
+  hertz:
+  - 50
   globe: americas
 
 - code: CN
@@ -491,6 +577,8 @@
   - I
   voltages:
   - 220
+  hertz:
+  - 50
   amazon-tld:
   - cn
   relevancy-booster: 3.5
@@ -502,6 +590,8 @@
   - I
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - com.au
   relevancy-booster: 0.5
@@ -514,6 +604,8 @@
   - I
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - com.au
   relevancy-booster: 0.5
@@ -526,6 +618,8 @@
   - B
   voltages:
   - 110
+  hertz:
+  - 60
   globe: americas
 
 - code: KM
@@ -535,6 +629,8 @@
   - E
   voltages:
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - جزر القمر
   globe: europe-africa
@@ -547,6 +643,8 @@
   - E
   voltages:
   - 230
+  hertz:
+  - 50
   alternative-spellings:
   - Congo Republic
   - Congo Brazzaville
@@ -559,6 +657,8 @@
   - I
   voltages:
   - 240
+  hertz:
+  - 50
   amazon-tld:
   - com.au
   relevancy-booster: 0.5
@@ -571,6 +671,8 @@
   - B
   voltages:
   - 120
+  hertz:
+  - 60
   globe: americas
 
 - code: CI
@@ -580,6 +682,8 @@
   - E
   voltages:
   - 230
+  hertz:
+  - 50
   alternative-spellings:
   - Cote dIvoire
   globe: europe-africa
@@ -591,6 +695,8 @@
   - F
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - de
   alternative-spellings:
@@ -604,6 +710,8 @@
   - B
   voltages:
   - 110
+  hertz:
+  - 60
   globe: americas
 
 - code: CW
@@ -615,6 +723,8 @@
   - F
   voltages:
   - 127
+  hertz:
+  - 60
   alternative-spellings:
   - Curacao
   globe: americas
@@ -626,6 +736,8 @@
   - G
   voltages:
   - 240
+  hertz:
+  - 50
   amazon-tld:
   - co.uk
   alternative-spellings:
@@ -641,6 +753,8 @@
   - E
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - de
   alternative-spellings:
@@ -657,6 +771,8 @@
   - E
   voltages:
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - DR Congo
   - DRC
@@ -673,6 +789,8 @@
   - K
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - co.uk
   - de
@@ -689,6 +807,8 @@
   - E
   voltages:
   - 220
+  hertz:
+  - 60
   alternative-spellings:
   - جيبوتي‎
   - Jabuuti
@@ -702,6 +822,8 @@
   - G
   voltages:
   - 230
+  hertz:
+  - 50
   relevancy-booster: 0.5
   alternative-spellings:
   - Dominique
@@ -715,6 +837,8 @@
   - B
   voltages:
   - 110
+  hertz:
+  - 60
   globe: americas
 
 - code: EC
@@ -724,6 +848,8 @@
   - B
   voltages:
   - 120
+  hertz:
+  - 60
   globe: americas
 
 - code: EG
@@ -733,6 +859,8 @@
   - F
   voltages:
   - 220
+  hertz:
+  - 50
   relevancy-booster: 1.5
   globe: europe-africa
 
@@ -743,6 +871,8 @@
   - B
   voltages:
   - 115
+  hertz:
+  - 60
   globe: americas
 
 - code: GQ
@@ -752,6 +882,8 @@
   - E
   voltages:
   - 220
+  hertz:
+  - 50
   globe: europe-africa
 
 - code: ER
@@ -761,6 +893,8 @@
   - L
   voltages:
   - 230
+  hertz:
+  - 50
   alternative-spellings:
   - إرتريا
   - ኤርትራ
@@ -773,6 +907,8 @@
   - F
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - de
   alternative-spellings:
@@ -788,6 +924,8 @@
   - L
   voltages:
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - ኢትዮጵያ
   globe: europe-africa
@@ -800,6 +938,8 @@
   - G
   voltages:
   - 240
+  hertz:
+  - 50
   alternative-spellings:
   - Malvinas
   relevancy-booster: 0.5
@@ -814,6 +954,8 @@
   - K
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - co.uk
   - de
@@ -831,6 +973,8 @@
   - B
   voltages:
   - 120
+  hertz:
+  - 60
   amazon-tld:
   - com.au
   globe: asia-australia
@@ -841,6 +985,8 @@
   - I
   voltages:
   - 240
+  hertz:
+  - 50
   amazon-tld:
   - com.au
   alternative-spellings:
@@ -855,6 +1001,8 @@
   - F
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - co.uk
   - de
@@ -869,6 +1017,8 @@
   - E
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - fr
   relevancy-booster: 2.5
@@ -884,6 +1034,8 @@
   - E
   voltages:
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - Guiana française
   globe: americas
@@ -895,6 +1047,8 @@
   - E
   voltages:
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - Polynésie française
   globe: asia-australia
@@ -905,6 +1059,8 @@
   - C
   voltages:
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - République Gabonaise
   globe: europe-africa
@@ -915,6 +1071,8 @@
   - G
   voltages:
   - 230
+  hertz:
+  - 50
   globe: europe-africa
 
 - code: GE
@@ -924,6 +1082,8 @@
   - F
   voltages:
   - 220
+  hertz:
+  - 50
   amazon-tld:
   - de
   alternative-spellings:
@@ -937,6 +1097,8 @@
   - F
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - de
   relevancy-booster: 3
@@ -951,6 +1113,8 @@
   - G
   voltages:
   - 230
+  hertz:
+  - 50
   globe: europe-africa
 
 - code: GI
@@ -960,6 +1124,8 @@
   - G
   voltages:
   - 240
+  hertz:
+  - 50
   amazon-tld:
   - co.uk
   relevancy-booster: 0.5
@@ -972,6 +1138,8 @@
   - F
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - co.uk
   - de
@@ -989,6 +1157,8 @@
   - K
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - co.uk
   - de
@@ -1003,6 +1173,8 @@
   - G
   voltages:
   - 230
+  hertz:
+  - 50
   globe: americas
 
 - code: GP
@@ -1012,6 +1184,8 @@
   - E
   voltages:
   - 230
+  hertz:
+  - 50
   globe: americas
 
 - code: GU
@@ -1021,6 +1195,8 @@
   - B
   voltages:
   - 110
+  hertz:
+  - 60
   globe: asia-australia
 
 - code: GT
@@ -1030,6 +1206,8 @@
   - B
   voltages:
   - 120
+  hertz:
+  - 60
   globe: americas
 
 - code: GG
@@ -1038,6 +1216,8 @@
   - G
   voltages:
   - 230
+  hertz:
+  - 50
   alternative-spellings:
   - Channel Islands
   amazon-tld:
@@ -1053,6 +1233,8 @@
   - K
   voltages:
   - 220
+  hertz:
+  - 50
   globe: europe-africa
 
 - code: GW
@@ -1061,6 +1243,8 @@
   - C
   voltages:
   - 220
+  hertz:
+  - 50
   globe: europe-africa
 
 - code: GY
@@ -1072,6 +1256,8 @@
   - G
   voltages:
   - 240
+  hertz:
+  - 60
   globe: americas
 
 - code: HT
@@ -1081,6 +1267,8 @@
   - B
   voltages:
   - 110
+  hertz:
+  - 60
   globe: americas
 
 - code: HN
@@ -1090,6 +1278,8 @@
   - B
   voltages:
   - 110
+  hertz:
+  - 60
   globe: americas
 
 - code: VA
@@ -1101,6 +1291,8 @@
   - L
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - it
   relevancy-booster: 0.5
@@ -1112,6 +1304,8 @@
   - G
   voltages:
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - 香港
   globe: asia-australia
@@ -1123,6 +1317,8 @@
   - F
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - de
   alternative-spellings:
@@ -1136,6 +1332,8 @@
   - F
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - co.uk
   - de
@@ -1151,6 +1349,8 @@
   - M
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - in
   relevancy-booster: 3
@@ -1168,6 +1368,8 @@
   voltages:
   - 220
   - 110
+  hertz:
+  - 50
   relevancy-booster: 2
   globe: asia-australia
 
@@ -1178,6 +1380,8 @@
   - F
   voltages:
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - Islamic Republic of Iran
   - ایران
@@ -1191,6 +1395,8 @@
   - G
   voltages:
   - 230
+  hertz:
+  - 50
   alternative-spellings:
   - العراق‎
   globe: europe-africa
@@ -1201,6 +1407,8 @@
   - G
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - co.uk
   relevancy-booster: 2.5
@@ -1216,6 +1424,8 @@
   - G
   voltages:
   - 240
+  hertz:
+  - 50
   amazon-tld:
   - co.uk
   relevancy-booster: 0.5
@@ -1229,6 +1439,8 @@
   - M
   voltages:
   - 230
+  hertz:
+  - 50
   alternative-spellings:
   - إسرائيل
   - ישראל
@@ -1242,6 +1454,8 @@
   - L
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - it
   relevancy-booster: 2
@@ -1256,6 +1470,8 @@
   - B
   voltages:
   - 110
+  hertz:
+  - 50
   globe: americas
 
 - code: JP
@@ -1265,6 +1481,9 @@
   - B
   voltages:
   - 100
+  hertz:
+  - 50
+  - 60
   amazon-tld:
   - co.jp
   relevancy-booster: 2.5
@@ -1280,6 +1499,8 @@
   - G
   voltages:
   - 230
+  hertz:
+  - 50
   alternative-spellings:
   - Channel Islands
   amazon-tld:
@@ -1297,6 +1518,8 @@
   - J
   voltages:
   - 230
+  hertz:
+  - 50
   alternative-spellings:
   - الأردن
   globe: europe-africa
@@ -1309,6 +1532,8 @@
   - F
   voltages:
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - Қазақстан
   - Казахстан
@@ -1320,6 +1545,8 @@
   - G
   voltages:
   - 240
+  hertz:
+  - 50
   globe: europe-africa
 
 - code: KI
@@ -1328,6 +1555,8 @@
   - I
   voltages:
   - 240
+  hertz:
+  - 50
   globe: asia-australia
 
 - code: KW
@@ -1337,6 +1566,8 @@
   - G
   voltages:
   - 240
+  hertz:
+  - 50
   alternative-spellings:
   - الكويت
   globe: europe-africa
@@ -1348,6 +1579,8 @@
   - F
   voltages:
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - Кыргызстан
   globe: asia-australia
@@ -1362,6 +1595,8 @@
   - F
   voltages:
   - 230
+  hertz:
+  - 50
   alternative-spellings:
   - Lao People's Democratic Republic
   - Lao PDR
@@ -1374,6 +1609,8 @@
   - F
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - de
   alternative-spellings:
@@ -1388,6 +1625,8 @@
   - G
   voltages:
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - لبنان
   globe: europe-africa
@@ -1399,6 +1638,8 @@
   - M
   voltages:
   - 220
+  hertz:
+  - 50
   globe: europe-africa
 
 - code: LR
@@ -1412,6 +1653,9 @@
   voltages:
   - 120
   - 220
+  hertz:
+  - 50
+  - 60
   globe: europe-africa
 
 - code: LY
@@ -1424,6 +1668,8 @@
   voltages:
   - 127
   - 230
+  hertz:
+  - 50
   alternative-spellings:
   - Libyan Arab Jamahiriya
   - ليبيا
@@ -1436,6 +1682,8 @@
   - J
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - de
   globe: europe-africa
@@ -1447,6 +1695,8 @@
   - F
   voltages:
   - 220
+  hertz:
+  - 50
   amazon-tld:
   - de
   alternative-spellings:
@@ -1460,6 +1710,8 @@
   - F
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - de
   - fr
@@ -1471,6 +1723,8 @@
   - G
   voltages:
   - 220
+  hertz:
+  - 50
   globe: asia-australia
 
 - code: MK
@@ -1480,6 +1734,8 @@
   - F
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - it
   alternative-spellings:
@@ -1498,6 +1754,8 @@
   voltages:
   - 127
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - Madagasikara
   globe: europe-africa
@@ -1509,6 +1767,8 @@
   - G
   voltages:
   - 230
+  hertz:
+  - 50
   globe: europe-africa
 
 - code: MY
@@ -1517,6 +1777,8 @@
   - G
   voltages:
   - 240
+  hertz:
+  - 50
   globe: asia-australia
 
 - code: MV
@@ -1532,6 +1794,8 @@
   - L
   voltages:
   - 230
+  hertz:
+  - 50
   globe: asia-australia
   notes: You’ll typically find British type G sockets but many others are used – bring an adapter.
 
@@ -1542,6 +1806,8 @@
   - E
   voltages:
   - 220
+  hertz:
+  - 50
   globe: europe-africa
 
 - code: MT
@@ -1550,6 +1816,8 @@
   - G
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - it
   globe: europe-africa
@@ -1562,6 +1830,8 @@
   - B
   voltages:
   - 120
+  hertz:
+  - 60
   relevancy-booster: 0.5
   globe: asia-australia
 
@@ -1573,6 +1843,8 @@
   - E
   voltages:
   - 220
+  hertz:
+  - 50
   globe: americas
 
 - code: MR
@@ -1581,6 +1853,8 @@
   - C
   voltages:
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - الموريتانية
   globe: europe-africa
@@ -1592,6 +1866,8 @@
   - G
   voltages:
   - 230
+  hertz:
+  - 50
   globe: asia-australia
 
 - code: MX
@@ -1601,6 +1877,8 @@
   - B
   voltages:
   - 127
+  hertz:
+  - 60
   amazon-tld:
   - com.mx
   relevancy-booster: 1.5
@@ -1615,6 +1893,8 @@
   - F
   voltages:
   - 220
+  hertz:
+  - 50
   amazon-tld:
   - de
   globe: europe-africa
@@ -1627,6 +1907,8 @@
   - F
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - fr
   globe: europe-africa
@@ -1638,6 +1920,8 @@
   - E
   voltages:
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - Mongγol
   - ulus
@@ -1652,6 +1936,8 @@
   - F
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - it
   globe: europe-africa
@@ -1663,6 +1949,8 @@
   - B
   voltages:
   - 230
+  hertz:
+  - 60
   relevancy-booster: 0.5
   globe: americas
 
@@ -1674,6 +1962,8 @@
   voltages:
   - 127
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - المغرب
   globe: europe-africa
@@ -1686,6 +1976,8 @@
   - M
   voltages:
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - Moçambique
   globe: europe-africa
@@ -1701,6 +1993,8 @@
   - I
   voltages:
   - 230
+  hertz:
+  - 50
   alternative-spellings:
   - Burma
   globe: asia-australia
@@ -1712,6 +2006,8 @@
   - M
   voltages:
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - Namibië
   globe: europe-africa
@@ -1722,6 +2018,8 @@
   - I
   voltages:
   - 240
+  hertz:
+  - 50
   relevancy-booster: 0.5
   alternative-spellings:
   - Naoero
@@ -1735,6 +2033,8 @@
   - M
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - in
   alternative-spellings:
@@ -1749,6 +2049,8 @@
   - F
   voltages:
   - 230
+  hertz:
+  - 50
   alternative-spellings:
   - Holland
   - Nederland
@@ -1764,6 +2066,8 @@
   - F
   voltages:
   - 220
+  hertz:
+  - 50
   relevancy-booster: 0.5
   globe: asia-australia
 
@@ -1773,6 +2077,8 @@
   - I
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - com.au
   alternative-spellings:
@@ -1786,6 +2092,8 @@
   - B
   voltages:
   - 120
+  hertz:
+  - 60
   globe: americas
 
 - code: NE
@@ -1797,6 +2105,8 @@
   - F
   voltages:
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - Nijar
   globe: europe-africa
@@ -1808,6 +2118,8 @@
   - G
   voltages:
   - 230
+  hertz:
+  - 50
   relevancy-booster: 1.5
   alternative-spellings:
   - Nijeriya
@@ -1820,6 +2132,8 @@
   - I
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - com.au
   relevancy-booster: 0.5
@@ -1831,6 +2145,8 @@
   - I
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - com.au
   relevancy-booster: 0.5
@@ -1845,6 +2161,8 @@
   voltages:
   - 220
   - 110
+  hertz:
+  - 60
   alternative-spellings:
   - Democratic People's Republic of Korea
   globe: asia-australia
@@ -1857,6 +2175,8 @@
   - B
   voltages:
   - 120
+  hertz:
+  - 60
   relevancy-booster: 0.5
   globe: asia-australia
 
@@ -1867,6 +2187,8 @@
   - F
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - co.uk
   - de
@@ -1883,6 +2205,8 @@
   - G
   voltages:
   - 240
+  hertz:
+  - 50
   alternative-spellings:
   - عمان
   globe: europe-africa
@@ -1894,6 +2218,8 @@
   - D
   voltages:
   - 230
+  hertz:
+  - 50
   relevancy-booster: 2
   alternative-spellings:
   - پاکستان
@@ -1906,6 +2232,8 @@
   - B
   voltages:
   - 120
+  hertz:
+  - 60
   relevancy-booster: 0.5
   globe: asia-australia
 
@@ -1915,6 +2243,8 @@
   - C
   voltages:
   - 230
+  hertz:
+  - 50
   relevancy-booster: 0.5
   alternative-spellings:
   - پاکستان
@@ -1929,6 +2259,8 @@
   voltages:
   - 110
   - 120
+  hertz:
+  - 60
 
 - code: PG
   name: Papua New Guinea
@@ -1936,6 +2268,8 @@
   - I
   voltages:
   - 240
+  hertz:
+  - 50
   globe: americas
 
 - code: PY
@@ -1944,6 +2278,8 @@
   - C
   voltages:
   - 220
+  hertz:
+  - 50
   globe: americas
 
 - code: PE
@@ -1954,6 +2290,8 @@
   - C
   voltages:
   - 220
+  hertz:
+  - 60
   globe: americas
 
 - code: PH
@@ -1965,6 +2303,8 @@
   - C
   voltages:
   - 220
+  hertz:
+  - 60
   relevancy-booster: 1.5
   alternative-spellings:
   - Pilipinas
@@ -1976,6 +2316,8 @@
   - I
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - com.au
   relevancy-booster: 0.5
@@ -1988,6 +2330,8 @@
   - E
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - de
   relevancy-booster: 1.25
@@ -2002,6 +2346,8 @@
   - F
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - es
   relevancy-booster: 1.5
@@ -2016,6 +2362,8 @@
   - B
   voltages:
   - 120
+  hertz:
+  - 60
   globe: americas
 
 - code: QA
@@ -2024,6 +2372,8 @@
   - G
   voltages:
   - 240
+  hertz:
+  - 50
   alternative-spellings:
   - قطر
   globe: europe-africa
@@ -2035,6 +2385,8 @@
   - E
   voltages:
   - 220
+  hertz:
+  - 50
   amazon-tld:
   - fr
   alternative-spellings:
@@ -2048,6 +2400,8 @@
   - F
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - de
   alternative-spellings:
@@ -2063,6 +2417,8 @@
   - F
   voltages:
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - Russian Federation
   - Rossiya
@@ -2080,6 +2436,8 @@
   - J
   voltages:
   - 230
+  hertz:
+  - 50
   globe: europe-africa
 
 - code: BL
@@ -2088,6 +2446,8 @@
   - E
   voltages:
   - 220
+  hertz:
+  - 60
   alternative-spellings:
   - St. Barthelemy
   globe: americas
@@ -2101,6 +2461,8 @@
   - G
   voltages:
   - 230
+  hertz:
+  - 60
   alternative-spellings:
   - St. Kitts and Nevis
   globe: americas
@@ -2111,6 +2473,8 @@
   - G
   voltages:
   - 240
+  hertz:
+  - 50
   alternative-spellings:
   - St. Lucia
   globe: americas
@@ -2123,6 +2487,8 @@
   voltages:
   - 110
   - 220
+  hertz:
+  - 60
   alternative-spellings:
   - St. Martin
   globe: americas
@@ -2133,6 +2499,8 @@
   - E
   voltages:
   - 230
+  hertz:
+  - 50
   alternative-spellings:
   - St. Pierre and Miquelon
   globe: americas
@@ -2145,6 +2513,8 @@
   - G
   voltages:
   - 230
+  hertz:
+  - 50
   alternative-spellings:
   - St. Vincent and the Grenadines
   globe: americas
@@ -2156,6 +2526,8 @@
   - I
   voltages:
   - 230
+  hertz:
+  - 50
   globe: asia-australia
 
 - code: SM
@@ -2166,6 +2538,8 @@
   - L
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - it
   alternative-spellings:
@@ -2181,6 +2555,8 @@
   - Sao Tome and Principe
   voltages:
   - 220
+  hertz:
+  - 50
   globe: europe-africa
 
 - code: SA
@@ -2194,6 +2570,8 @@
   voltages:
   - 127
   - 220
+  hertz:
+  - 60
   alternative-spellings:
   - السعودية
   globe: europe-africa
@@ -2207,6 +2585,8 @@
   - E
   - K
   voltages:
+  hertz:
+  - 50
   - 230
   alternative-spellings:
   - Sénégal
@@ -2219,6 +2599,8 @@
   - F
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - de
   alternative-spellings:
@@ -2232,6 +2614,8 @@
   - G
   voltages:
   - 240
+  hertz:
+  - 50
   relevancy-booster: 0.5
   globe: europe-africa
 
@@ -2242,6 +2626,8 @@
   - G
   voltages:
   - 230
+  hertz:
+  - 50
   globe: europe-africa
 
 - code: SG
@@ -2250,6 +2636,8 @@
   - G
   voltages:
   - 230
+  hertz:
+  - 50
   alternative-spellings:
   - Singapura
   - சிங்கப்பூர்
@@ -2264,6 +2652,8 @@
   - E
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - de
   alternative-spellings:
@@ -2278,6 +2668,8 @@
   - F
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - de
   alternative-spellings:
@@ -2292,6 +2684,8 @@
   - I
   voltages:
   - 220
+  hertz:
+  - 50
   globe: asia-australia
   notes: Most sockets are the Australian type I, but you’ll also encounter some British type G sockets
 
@@ -2301,6 +2695,8 @@
   - C
   voltages:
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - الصومال
   globe: europe-africa
@@ -2314,6 +2710,8 @@
   - N
   voltages:
   - 230
+  hertz:
+  - 50
   alternative-spellings:
   - RSA Suid-Afrika
   globe: europe-africa
@@ -2325,6 +2723,8 @@
   - F
   voltages:
   - 220
+  hertz:
+  - 60
   alternative-spellings:
   - Republic of Korea
   relevancy-booster: 1.5
@@ -2337,6 +2737,8 @@
   - F
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - es
   relevancy-booster: 2
@@ -2352,6 +2754,8 @@
   - M
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - in
   alternative-spellings:
@@ -2368,6 +2772,8 @@
   - D
   voltages:
   - 230
+  hertz:
+  - 50
   alternative-spellings:
   - السودان
   globe: europe-africa
@@ -2379,6 +2785,8 @@
   - F
   voltages:
   - 127
+  hertz:
+  - 60
   alternative-spellings:
   - शर्नम्
   - Sarnam
@@ -2391,6 +2799,8 @@
   - M
   voltages:
   - 230
+  hertz:
+  - 50
   alternative-spellings:
   - weSwatini
   - Swatini
@@ -2404,6 +2814,8 @@
   - F
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - co.uk
   - de
@@ -2417,6 +2829,8 @@
   - F
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - co.uk
   - de
@@ -2432,6 +2846,8 @@
   - J
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - de
   - fr
@@ -2453,6 +2869,8 @@
   - L
   voltages:
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - Syrian Arab Republic
   - سورية
@@ -2465,6 +2883,8 @@
   - B
   voltages:
   - 110
+  hertz:
+  - 60
   alternative-spellings:
   - 台灣
   - 臺灣
@@ -2477,6 +2897,8 @@
   - F
   voltages:
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - Тоҷикистон
   - Toçikiston
@@ -2489,6 +2911,8 @@
   - G
   voltages:
   - 230
+  hertz:
+  - 50
   globe: europe-africa
 
 - code: TH
@@ -2500,6 +2924,8 @@
   - F
   voltages:
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - ประเทศไทย
   - Prathet Thai
@@ -2515,6 +2941,8 @@
   - I
   voltages:
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - East Timor
   globe: asia-australia
@@ -2526,6 +2954,8 @@
   - C
   voltages:
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - Togolese
   globe: europe-africa
@@ -2536,6 +2966,8 @@
   - I
   voltages:
   - 230
+  hertz:
+  - 50
   amazon-tld:
   - com.au
   relevancy-booster: 0.5
@@ -2547,6 +2979,8 @@
   - I
   voltages:
   - 240
+  hertz:
+  - 50
   globe: asia-australia
 
 - code: TT
@@ -2556,6 +2990,8 @@
   - B
   voltages:
   - 115
+  hertz:
+  - 60
   globe: americas
 
 - code: TN
@@ -2565,6 +3001,8 @@
   - E
   voltages:
   - 230
+  hertz:
+  - 50
   alternative-spellings:
   - تونس
   globe: europe-africa
@@ -2576,6 +3014,8 @@
   - F
   voltages:
   - 230
+  hertz:
+  - 50
   alternative-spellings:
   - Türkiye
   - Turkiye
@@ -2588,6 +3028,8 @@
   - F
   voltages:
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - Türkmenistan
   globe: asia-australia
@@ -2600,6 +3042,8 @@
   - B
   voltages:
   - 120
+  hertz:
+  - 60
   relevancy-booster: 0.5
   globe: americas
 
@@ -2609,6 +3053,8 @@
   - I
   voltages:
   - 220
+  hertz:
+  - 50
   globe: asia-australia
 
 - code: UG
@@ -2617,6 +3063,8 @@
   - G
   voltages:
   - 240
+  hertz:
+  - 50
   globe: europe-africa
 
 - code: UA
@@ -2626,6 +3074,8 @@
   - F
   voltages:
   - 220
+  hertz:
+  - 50
   amazon-tld:
   - de
   alternative-spellings:
@@ -2640,6 +3090,8 @@
   - G
   voltages:
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - United Arab Emirates
   - الإمارات
@@ -2652,6 +3104,8 @@
   - G
   voltages:
   - 230
+  hertz:
+  - 50
   alternative-spellings:
   - United Kingdom
   - Great Britain
@@ -2673,6 +3127,8 @@
   - B
   voltages:
   - 120
+  hertz:
+  - 50
   alternative-spellings:
   - United States of America
   - America
@@ -2687,6 +3143,8 @@
   - B
   voltages:
   - 110
+  hertz:
+  - 60
   relevancy-booster: 0.5
   globe: americas
 
@@ -2699,6 +3157,8 @@
   - L
   voltages:
   - 230
+  hertz:
+  - 50
   globe: americas
 
 - code: UZ
@@ -2708,6 +3168,8 @@
   - F
   voltages:
   - 220
+  hertz:
+  - 50
   alternative-spellings:
   - Ўзбекистон
   - O'zbekstan
@@ -2720,6 +3182,8 @@
   - I
   voltages:
   - 220
+  hertz:
+  - 50
   globe: asia-australia
 
 - code: VE
@@ -2729,6 +3193,8 @@
   - B
   voltages:
   - 120
+  hertz:
+  - 60
   globe: americas
 
 - code: VN
@@ -2740,6 +3206,8 @@
   voltages:
   - 220
   - 110
+  hertz:
+  - 50
   relevancy-booster: 1.5
   alternative-spellings:
   - Việt Nam
@@ -2773,6 +3241,8 @@
   - G
   voltages:
   - 230
+  hertz:
+  - 50
   alternative-spellings:
   - اليمن
   globe: europe-africa
@@ -2785,6 +3255,8 @@
   - G
   voltages:
   - 230
+  hertz:
+  - 50
   globe: europe-africa
 
 - code: ZW
@@ -2794,4 +3266,6 @@
   - G
   voltages:
   - 220
+  hertz:
+  - 50
   globe: europe-africa
