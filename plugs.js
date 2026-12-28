@@ -3,28 +3,12 @@
 // Which other socket types a plug fits, besides its own
 const alsoFits = {
   A: ["B"],
-  C: ["E", "F", "H", "J", "K", "L", "N"],
-  E: ["C", "K"], // C isn't strictly true, but covers edge cases like Réunion to Belgium
-  F: ["C", "K"],
+  C: ["E", "F", "H", "J", "K", "L", "N", "O"],
+  // Almost all modern E and F plugs are a hybrid that fits both sockets.
+  // C isn't strictly true, but countries listed with C usually have E or F too.
+  E: ["C", "F", "K"],
+  F: ["C", "E", "K"],
 };
-
-// Adapters you can buy, as [plugs they accept, sockets they go into]. The first match wins.
-const adapters = [
-  ["G", "A"],
-  ["ABCDEFHJKLN", "A"],
-  ["ABCDEFGHJKLN", "B"],
-  ["ABCDEFGHJKLN", "CJKN"],
-  ["ABCDEFGHJKLN", "D"],
-  ["ABCDEFGHJKLN", "EF"],
-  ["ABCDEFGHJKLN", "G"],
-  ["ABCDEFGHJKLN", "H"],
-  ["ABCDEFGHJKLN", "I"],
-  ["ABCDEFGHJKLN", "L"],
-  ["ABCDEFGHJKLN", "M"],
-  ["M", "G"],
-  ["M", "CEFJKN"],
-  ["M", "I"],
-];
 
 const fits = (plug, socket) => plug === socket || (alsoFits[plug] || []).includes(socket);
 
@@ -32,22 +16,14 @@ export function compare(from, to) {
   const pairs = from.plugs.flatMap((plug) => to.plugs.map((socket) => [plug, socket]));
   const mismatches = pairs.filter(([plug, socket]) => !fits(plug, socket));
 
-  const needed = new Map();
-  for (const [plug, socket] of mismatches) {
-    const adapter = adapters.find(([plugs, sockets]) => plugs.includes(plug) && sockets.includes(socket));
-    if (!adapter) continue;
-    if (!needed.has(adapter)) needed.set(adapter, { from: new Set(), to: new Set() });
-    needed.get(adapter).from.add(plug);
-    needed.get(adapter).to.add(socket);
-  }
-
   let match = "partial-match";
   if (mismatches.length === 0) match = "exact-match";
   else if (mismatches.length === pairs.length) match = "no-match";
 
   return {
     match,
-    adapters: [...needed.values()].map((a) => ({ from: [...a.from], to: [...a.to] })),
+    plugs: [...new Set(mismatches.map(([plug]) => plug))],
+    sockets: [...new Set(mismatches.map(([, socket]) => socket))],
   };
 }
 

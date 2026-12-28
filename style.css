@@ -140,7 +140,7 @@ body {
   }
 }
 
-p, blockquote, pre, ul, ol, dl, figure, label, .upsell-image, .home header .emojis {
+p, blockquote, pre, ul, ol, dl, figure, label, .home header .emojis {
   padding-top: 15px;
 }
 
@@ -377,6 +377,7 @@ header .emojis:before, header .site-name:before {
 }
 
 .electricals-inner div {
+  flex-shrink: 0;
   padding-right: 30px;
 }
 @media (min-width: 551px) {
@@ -495,37 +496,6 @@ header .emojis:before, header .site-name:before {
   .plugs.seven {
     min-width: 910px;
   }
-}
-@media (min-width: 551px) {
-  .upsell p {
-    max-width: calc(100% - 220px);
-    float: left;
-  }
-}
-
-.upsell-image {
-  display: block;
-}
-@media (min-width: 551px) {
-  .upsell-image {
-    float: right;
-    padding-bottom: 30px;
-  }
-}
-
-.upsell-image img {
-  max-width: 200px;
-  max-height: 200px;
-  display: block;
-  margin: 0 auto;
-}
-
-.upsell-link {
-  clear: both;
-}
-
-li.adapter {
-  margin-bottom: 15px;
 }
 
 label {

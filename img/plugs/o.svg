@@ -1,0 +1,21 @@
+<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
+	 width="100px" height="200px" viewBox="0 0 100 200" enable-background="new 0 0 100 200" xml:space="preserve">
+<rect x="32" y="113.999" fill="#FFFFFF" width="4" height="156.001"/>
+<rect x="36" y="113.999" fill="#EBEBEB" width="4" height="156.001"/>
+<rect x="28" y="108.999" fill="#FFFFFF" width="8" height="20"/>
+<rect x="36" y="108.999" fill="#EBEBEB" width="8" height="20"/>
+<g>
+	<rect x="28" y="113.999" fill="#919191" width="6" height="2"/>
+	<rect x="38" y="113.999" fill="#919191" width="6" height="2"/>
+	<rect x="28" y="118.999" fill="#919191" width="6" height="2"/>
+	<rect x="38" y="118.999" fill="#919191" width="6" height="2"/>
+	<rect x="28" y="123.999" fill="#919191" width="6" height="2"/>
+	<rect x="38" y="123.999" fill="#919191" width="6" height="2"/>
+</g>
+<path fill="#FFFFFF" d="M36,48H18C8,48,0,56,0,66c0,14,10,45,30,45h6V48z"/>
+<path fill="#EBEBEB" d="M36,48h18c10,0,18,8,18,18c0,14-10,45-30,45h-6V48z"/>
+<path fill="#AF933D" d="M36,90.5c-2.762,0-5,2.238-5,5s2.238,5,5,5V90.5z"/>
+<path fill="#736421" d="M41,95.5c0-2.762-2.238-5-5-5v10C38.762,100.5,41,98.262,41,95.5z"/>
+<circle fill="#AF933D" cx="17" cy="67" r="5"/>
+<circle fill="#736421" cx="55" cy="67" r="5"/>
+</svg>

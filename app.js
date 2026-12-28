@@ -46,23 +46,21 @@ const converterAdvice = `
   <p>You don’t need a voltage converter if everything you plan to take is marked ‘Input: 100&ndash;240V’.</p>
   <p>Laptop and phone chargers are usually OK. Hairdryers are often voltage-specific.</p>`;
 
-function adapterList(adapters) {
-  if (adapters.length === 0) return "";
-  const buttons = adapters.map(({ from, to }) => {
-    const name = `${from.join(", ")} to ${to.join(", ")} adapter`;
-    const query = `travel adapter type ${from.join(" ")} plug to type ${to.join(" ")} socket`;
-    return `<li class="adapter"><a class="button" href="https://www.google.com/search?${new URLSearchParams({ q: query })}">${name}</a></li>`;
-  });
+const types = (letters) => `type ${new Intl.ListFormat("en-GB", { type: "disjunction" }).format(letters)}`;
+
+function adapterAdvice(from, to, { plugs, sockets }) {
+  if (sockets.length === 0) return "";
+  const query = `travel adapter ${from.name} to ${to.name}`;
   return `
     <section class="adapters wrapper">
-      <h2>${adapters.length === 1 ? "Here’s the adapter you need" : "Here are the adapters you need"}</h2>
-      <p>Search for ${adapters.length === 1 ? "it" : "them"} online</p>
-      <ul>${buttons.join("")}</ul>
+      <h2>Take a travel adapter</h2>
+      <p>You need one that accepts ${types(plugs)} plugs and fits ${types(sockets)} sockets.</p>
+      <p><a class="button" href="https://www.google.com/search?${new URLSearchParams({ q: query })}">Search for adapters</a></p>
     </section>`;
 }
 
 function comboPage(from, to) {
-  const { match, adapters } = compare(from, to);
+  const { match, ...mismatches } = compare(from, to);
   const headlines = {
     "exact-match": `You’re all set. Plugs from ${named(from)} work just fine in ${named(to)}`,
     "partial-match": `Plugs from ${named(from)} won’t always work in ${named(to)}`,
@@ -84,7 +82,7 @@ function comboPage(from, to) {
       ${headline(headlines[match])}
       ${electricals(pictures(from, "plugs", true) + pictures(to, "sockets", true))}
     </div>
-    <div class="secondary">${adapterList(adapters)}${converter}</div>`;
+    <div class="secondary">${adapterAdvice(from, to, mismatches)}${converter}</div>`;
 }
 
 function countryPage(country, direction) {
