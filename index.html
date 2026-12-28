@@ -1,40 +1,28 @@
----
-layout: home
----
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <title>whatplug.global</title>
+  <meta name="description" content="whatplug.global is the best place to find out about plugs, sockets and power adapters around the world.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#005ea5">
+  <link rel="icon" href="favicon.ico">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+  <main id="page"></main>
 
-<div class="lede">
-  <header class="wrapper">
-    <span class="emojis">⚡🌍</span>
-    <h1>{{ site.title }}</h1>
-  </header>
+  <footer>
+    <div class="wrapper">
+      <hr>
+      <p>Made by <a href="https://manofscience.co.uk">Henry Hadlow</a> and <a href="https://twitter.com/ejhp">@ejhp</a></p>
+      <p>We last checked our plug and voltage data in 2016, so check with your hotel or airline if it matters.</p>
+    </div>
+  </footer>
 
-  <section class="headline wrapper">
-    <p>{{ site.description }}</p>
-  </section>
-
-  <section class="country-select wrapper">
-    <form>
-      <label for="input-origin">What country are you travelling <strong>from</strong>?</label>
-      {% include country-select.html name="origin" %}
-
-      <label for="input-destination">What country are you travelling <strong>to</strong>?</label>
-      {% include country-select.html name="destination" %}
-
-      <p class="error-message blank">
-        Please enter the countries you’re travelling from and/or to
-      </p>
-      <p class="error-message match">
-        Please enter different countries for where you’re travelling from and to
-      </p>
-
-      <p>
-        <input type="submit" class="button" value="Go">
-      </p>
-    </form>
-  </section>
-
-  <section class="country-list wrapper">
-    <p>What country are you travelling to?</p>
-    {% include country-list.html list="homepage-destinations" %}
-  </section>
-</div>
+  <noscript><p class="wrapper">You’ll need to turn on JavaScript to look up plugs.</p></noscript>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
