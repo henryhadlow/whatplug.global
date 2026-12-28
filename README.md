@@ -2,33 +2,22 @@
 
 'You need an adapter to use plugs from the UK in Tuvalu'
 
-## Set up
+Plain HTML, CSS and JavaScript, with no build step. One page works out the answer for any pair of countries.
 
-* `rbenv install` – if this doesn't work, [install rbenv](https://github.com/rbenv/rbenv/#homebrew-on-mac-os-x)
-* `bundle install` – if this doesn't work, `gem install bundler`
+- `countries.js` – each country's plugs and voltages
+- `plugs.js` – which plugs fit which sockets
+- `app.js` – the pages
+- `combobox.js` – the country search field
+- `img/plugs`, `img/sockets` – the drawings
 
-## Running the app
+## Previewing
 
-`jekyll serve --verbose --incremental --host=0.0.0.0`, then browse to [localhost:4000](http://localhost:4000)
+```
+python3 -m http.server 8000
+```
 
-**This will take upwards of 40 minutes** for the complete list of countries.
+Then browse to [localhost:8000](http://localhost:8000), or straight to a pair, like [UK to Tuvalu](http://localhost:8000/?from=uk&to=tuvalu).
 
-## What's going on?
+## Deploying
 
-[Jekyll](http://jekyllrb.com/docs/home/) is a static site generator. It takes the files and folders in the root of this project, processes them and outputs into `_site`.
-
-## Pushing to s3
-
-`s3_website push --force` – s3_website doesn’t handle large lists of files very well
-
-## To do
-
-- [ ] Improve the meta descriptions
-- [ ] Design the 404 – basically the homepage again
-- [ ] Redesign the pages to show plugs and sockets on separate lines
-- [ ] Add fancy adapters and other upsell items
-- [ ] Take another look at Etienne’s localisation data
-- [ ] Sign up for my own Amazon Associates accounts(?)
-- [ ] Check and update the list of adapters
-- [ ] Make voltage work for >1 voltage
-- [ ] Take a look at [Trello](https://trello.com/b/SgejFnT7/what-adapter-do-i-need) for other ideas
+Push to `master`, and GitHub Pages publishes it.
